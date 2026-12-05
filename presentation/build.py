@@ -11,6 +11,7 @@ source=source.replace(r'\input{figures/spatial-orbit}',r'\paragraph{Figure 1. A 
 source=re.sub(r'\\begin\{theorem\}\[([^\]]+)\]',lambda m:r'\paragraph{Theorem. '+m[1]+'}',source).replace(r'\end{theorem}','').replace(r'\begin{proof}',r'\paragraph{Proof.}').replace(r'\end{proof}','')
 source=re.sub(r'\\label\{[^}]+\}','',source)
 source=source.replace(r'\begin{align}',r'\[\begin{aligned}').replace(r'\end{align}',r'\end{aligned}\]').replace(r'\begin{align*}',r'\[\begin{aligned}').replace(r'\end{align*}',r'\end{aligned}\]')
-text=subprocess.run(['pandoc','-f','latex','-t','gfm+tex_math_dollars','--wrap=none','--citeproc','--bibliography=refs.bib','-M','reference-section-title=References'],cwd=paper,input=source,text=True,capture_output=True,check=True).stdout
+text=subprocess.run(['pandoc','-f','latex','-t','gfm+tex_math_dollars','--wrap=none','--citeproc','-M','link-citations=true','--bibliography=refs.bib','-M','reference-section-title=References'],cwd=paper,input=source,text=True,capture_output=True,check=True).stdout
+text=re.sub(r'\$\$(.*?)\$\$',lambda m:'\n\n```math\n'+m[1].strip()+'\n```\n\n',text,flags=re.S)
 text=text.replace('figures/slit_screen.png','../paper/figures/slit_screen.png')
 (here/'ARGUMENT.md').write_text('# Frame Dragging, Spin, and the Conditions of Observation\n\n**Transport, Registered History, and Observable Correlations in the Thalion**  \nScott Allen Cave · Center of Recursive Inquiry · December 5, 2026\n\nGitHub reading edition. The [typesetting sources](../paper/main.tex) and [Overleaf archive](../dist/frame-dragging-spin-observation-overleaf.zip) are authoritative for equation layout and numbering. Copyright © 2026 Rook Services Inc. All rights reserved.\n\n'+text)
