@@ -1,6 +1,6 @@
 # Frame Dragging, Spin, and the Conditions of Observation
 
-Reserved Zenodo DOI: [10.5281/zenodo.24868800](https://doi.org/10.5281/zenodo.24868800).
+DOI : [10.5281/zenodo.24868800](https://doi.org/10.5281/zenodo.24868800).
 
 **Transport, Registered History, and Observable Correlations in the Thalion**  
 Scott Allen Cave · Center of Recursive Inquiry (CoRI) · December 5, 2026
