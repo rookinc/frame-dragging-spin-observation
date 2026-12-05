@@ -1,0 +1,126 @@
+{
+  "certificate_id": "native_orbit19_four_flux_scaling_001",
+  "certificate_sha256": "f95e81ebfe404b30bcba3c5be7b47d058795577d9dbdc1f035c582cae8ca8b92",
+  "audit_pass": true,
+  "checks": {
+    "incidence_shapes": true,
+    "chain_complex": true,
+    "PA_symmetric": true,
+    "PA_idempotent": true,
+    "PA_rank": true,
+    "PB_symmetric": true,
+    "PB_idempotent": true,
+    "PB_rank": true,
+    "PCedge_symmetric": true,
+    "PCedge_idempotent": true,
+    "PCedge_rank": true,
+    "source_sectors_orthogonal": true,
+    "PA_harmonic": true,
+    "PB_harmonic": true,
+    "PCedge_coexact_lambda10": true,
+    "action_shapes": true,
+    "action_permutations": true,
+    "action_signs": true,
+    "480_distinct_actions": true,
+    "identity_present": true,
+    "generated_products_present": true,
+    "finite_group_generated": true,
+    "PA_invariant_all480": true,
+    "PB_invariant_all480": true,
+    "PCedge_invariant_all480": true,
+    "signed_B2_equivariance_all480": true,
+    "PA_irreducible_character": true,
+    "PB_irreducible_character": true,
+    "PCedge_irreducible_character": true,
+    "cross_to_four_Hom_dimension_one": true,
+    "stored_orbit_matches_group_seed": true,
+    "no_opposite_sign_same_tag": true,
+    "signed_orbit_equivariant_all480": true,
+    "orbit_records_are_face_local_distinct_inputs": true,
+    "integer_accumulator_safe": true,
+    "projected_kernel_norm_squared_three_quarters": true,
+    "DDstar_equals_three_sixteenths_PCedge": true
+  },
+  "source_repository": "rookinc/native-g60-hodge-mechanics",
+  "source_commit": "36d83d8a3a6a74a46a9f9a4bbd5c17d204d1e0c1",
+  "source_files": [
+    {
+      "path": "artifacts/npy/native_g60_harmonic_1_form_basis_004.npz",
+      "size_bytes": 89466,
+      "git_blob_sha1": "c3346c0b7506934672f0df2bc77dfcd937c67e39",
+      "sha256": "92bd9cbbf8f40306eebcef2a72c41eef017229565515fec46888771e929d8fdc"
+    },
+    {
+      "path": "artifacts/npy/native_g60_six_flux_channel_resolution_014.npz",
+      "size_bytes": 69576,
+      "git_blob_sha1": "c80e767bf5be2954f80d800eb7f25c2870dc75e7",
+      "sha256": "3572b0c64a906ac8bbde015a3311c425272094938580b8aea9de09f308fdb732"
+    },
+    {
+      "path": "artifacts/npy/native_g60_signed_cochain_actions_005.npz",
+      "size_bytes": 86125,
+      "git_blob_sha1": "ca29c34aaa6001c72f53d75c782698575591a7c0",
+      "sha256": "dc7eafc829d31d64182cca9c209e0929dbb20e8f65ee64d1595a237eaf3cd402"
+    },
+    {
+      "path": "artifacts/npy/native_g60_unique_four_flux_response_016.npz",
+      "size_bytes": 60974,
+      "git_blob_sha1": "ed99aceac669f5107f3fb60ab9a67d227a40b8fb",
+      "sha256": "bc390b95be7dddcef6b734badd5d40c21d732cf0183aa2e38d98ffc5355842a2"
+    },
+    {
+      "path": "data/imported/project45/native_g60_B1_vertex_edge_004.csv",
+      "size_bytes": 15361,
+      "git_blob_sha1": "8cd6b7417977c9130e7ccfb43c35a0ee2536a377",
+      "sha256": "9a3db57bb31a3e9ab31a5dfb969697ccdca685e8bcafa19bde51a9349b81093c"
+    },
+    {
+      "path": "data/imported/project45/native_g60_B2_edge_face_004.csv",
+      "size_bytes": 5519,
+      "git_blob_sha1": "09b57a72ca992c50aea52dc0033f45dc2fa01b0a",
+      "sha256": "1ed06f750330b53e238331eef1c12879c6b94fa74c7c06bb32368b62dafa20b8"
+    }
+  ],
+  "group_order": 480,
+  "group_generator_indices": [
+    1,
+    2,
+    3,
+    8
+  ],
+  "projector_denominators": {
+    "PA": 160,
+    "PB": 60,
+    "PCedge": 60
+  },
+  "projector_ranks": {
+    "PA": 6,
+    "PB": 6,
+    "PCedge": 4
+  },
+  "character_norms": {
+    "PA": "1",
+    "PB": "1",
+    "PCedge": "1"
+  },
+  "Hom_dimension": "1",
+  "signed_orbit_size": 480,
+  "unsigned_tag_count": 480,
+  "seed_stabilizer_size": 1,
+  "projected_kernel_frobenius_norm_squared": "3/4",
+  "norm_contraction_numerator": 432000,
+  "norm_contraction_denominator": 576000,
+  "DDstar_scalar_on_PCedge": "3/16",
+  "nonzero_singular_values": "sqrt(3)/4, multiplicity 4",
+  "minimum_norm_inverse_gain": "4/sqrt(3)",
+  "coefficient_magnitude_relative_to_unit_Frobenius_intertwiner": "sqrt(3)/2",
+  "exact_sign_claim": false,
+  "numerical_crosscheck_only": {
+    "archive_unit_channel_frobenius_norm": 1.0000000000000002,
+    "projected_orbit_norm_squared": 0.7499999999999999,
+    "coefficient_against_archived_unit_channel": -0.8660254037844389,
+    "maximum_proportionality_residual": 4.440892098500626e-16,
+    "sign_status": "negative in the archived positive-largest-entry convention; the exact magnitude proof does not certify a canonical sign"
+  },
+  "boundary": "Exact certificate for the explicitly specified signed orbit and coexact edge sectors. No physical units, Lorentz identification, or preferred canonical intertwiner sign is derived."
+}

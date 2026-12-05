@@ -1,0 +1,8 @@
+pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)
+pdfLaTeX in -draftmode -no-shell-escape -halt-on-error, BibTeX 0.99d with unsrtnat, then two further non-rendering pdfLaTeX passes.
+Exit codes: 0, 0, 0, 0.
+Final pass: no undefined control sequences, unresolved references or citations, duplicate labels, or overfull boxes.
+Bibliography: 35 cited keys. TeX reachability and ZIP byte checks: run package.py --check.
+The shell-escape notice is expected. The figure is PNG and uses no converter.
+A local font map and LaTeX format were prepared from the installed distribution for this check.
+No PDF generated or inspected. No Overleaf build performed.

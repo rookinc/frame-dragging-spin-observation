@@ -1,0 +1,6 @@
+name = "thalion"
+version = "0.4.0"
+defaultTargets = ["Thalion"]
+
+[[lean_lib]]
+name = "Thalion"

@@ -1,0 +1,224 @@
+{
+  "all_checks_pass": true,
+  "artifact_id": "thalion_finite_witness_001",
+  "audit_pass": true,
+  "checks": {
+    "action_convention": {
+      "cases": 32,
+      "passed": true
+    },
+    "base_frame": {
+      "cases": 1,
+      "passed": true
+    },
+    "beta_invariance": {
+      "cases": 128,
+      "passed": true
+    },
+    "dihedral_group": {
+      "cases": 1,
+      "passed": true
+    },
+    "fixed_frame_relative_flip": {
+      "cases": 16,
+      "passed": true
+    },
+    "formal_flux_decoder_formula": {
+      "cases": 4,
+      "passed": true
+    },
+    "formal_flux_equivariance": {
+      "cases": 32,
+      "passed": true
+    },
+    "formal_flux_generators": {
+      "cases": 12,
+      "passed": true
+    },
+    "formal_flux_quadratures": {
+      "cases": 4,
+      "passed": true
+    },
+    "formal_flux_roundtrip": {
+      "cases": 4,
+      "passed": true
+    },
+    "frame_covariance": {
+      "cases": 64,
+      "passed": true
+    },
+    "frame_domain": {
+      "cases": 1,
+      "passed": true
+    },
+    "group_closure": {
+      "cases": 64,
+      "passed": true
+    },
+    "group_inverses": {
+      "cases": 8,
+      "passed": true
+    },
+    "joint_involution": {
+      "cases": 16,
+      "passed": true
+    },
+    "joint_transition": {
+      "cases": 16,
+      "passed": true
+    },
+    "named_generators": {
+      "cases": 4,
+      "passed": true
+    },
+    "parity_blindness": {
+      "cases": 16,
+      "passed": true
+    },
+    "payload_domain": {
+      "cases": 16,
+      "passed": true
+    },
+    "ready_receiver": {
+      "cases": 8,
+      "passed": true
+    },
+    "state_domain": {
+      "cases": 1,
+      "passed": true
+    },
+    "triple_orbits": {
+      "cases": 1,
+      "passed": true
+    },
+    "unique_frame_transport": {
+      "cases": 8,
+      "passed": true
+    },
+    "visible_observer": {
+      "cases": 4,
+      "passed": true
+    }
+  },
+  "failures": [],
+  "mathematical_scope": "Exhaustive exact checks of the declared four-state D8 witness, its controlled two-unit encounter, the held-frame relative-bit interface, and an abstract two-dimensional compass code. This does not replay native G60/G9000 matrices, select the native product-preparation candidate, or verify a physical occurrence law.",
+  "native_matrices_replayed": false,
+  "observations": {
+    "flux_orientation": "r(c,d)=(-d,c); Q(c,d)=(d,-c)=r^-1",
+    "formal_flux_code": [
+      {
+        "decoded": [
+          0,
+          0
+        ],
+        "quadratures": [
+          1,
+          0
+        ],
+        "state": [
+          0,
+          0
+        ]
+      },
+      {
+        "decoded": [
+          1,
+          0
+        ],
+        "quadratures": [
+          0,
+          1
+        ],
+        "state": [
+          1,
+          0
+        ]
+      },
+      {
+        "decoded": [
+          0,
+          1
+        ],
+        "quadratures": [
+          -1,
+          0
+        ],
+        "state": [
+          0,
+          1
+        ]
+      },
+      {
+        "decoded": [
+          1,
+          1
+        ],
+        "quadratures": [
+          0,
+          -1
+        ],
+        "state": [
+          1,
+          1
+        ]
+      }
+    ],
+    "reference_scope": "Fixed quadrature references; their signed readings are not D8-invariant.",
+    "state_order": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "triple_orbit_sizes": [
+      8,
+      8
+    ]
+  },
+  "schema_version": 1,
+  "source_hash_algorithm": "sha256",
+  "source_hash_scope": "Python implementation and independent verifier files; no native matrix archive.",
+  "source_hashes": {
+    "thalion/__init__.py": "5d1445c7f9b91184c206bf59f726877b2a7f5af0a979dbe4e308f638de030ea2",
+    "thalion/__main__.py": "680a3bac5de82f95934764106059cf7e28d3f4c30080bf2722fc130086231d2b",
+    "thalion/finite.py": "350bf608c7e636831cc431bd502b35653a81d75009cd61530f5f3f49a1d40ef1",
+    "verification/__init__.py": "f6073d20f1dbed96274b7c9a6b8c209cc97cf56a2a9013c728128ed79f58907a",
+    "verification/run_audit.py": "465d192368f4eb35e6321223ba90a278ad9b3e842bb192d5ebdce08cbc5428c5"
+  },
+  "tested_counts": {
+    "action_convention_checks": 32,
+    "admissible_triples": 16,
+    "beta_invariance_checks": 128,
+    "fixed_frame_relative_flip_checks": 16,
+    "formal_flux_codewords": 4,
+    "formal_flux_decoder_formula_checks": 4,
+    "formal_flux_equivariance_checks": 32,
+    "formal_flux_generator_checks": 12,
+    "formal_flux_quadrature_checks": 4,
+    "formal_flux_roundtrip_checks": 4,
+    "frame_covariance_checks": 64,
+    "frames": 8,
+    "group_elements": 8,
+    "group_inverse_checks": 8,
+    "group_product_checks": 64,
+    "joint_involution_checks": 16,
+    "joint_states": 16,
+    "local_states": 4,
+    "parity_fiber_checks": 16,
+    "ready_receiver_readout_checks": 8,
+    "triple_orbits": 2,
+    "unique_frame_transport_checks": 8
+  }
+}

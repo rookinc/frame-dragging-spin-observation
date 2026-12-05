@@ -1,0 +1,28 @@
+{
+  "input_sha256": "b37313b135495752b11e525bb61979163fdf54aec4be4f5d027dcee64c9efc21",
+  "actors": 240,
+  "ordered_products": 57600,
+  "start_end_phase_cells": 14400,
+  "actors_per_cell": 1,
+  "stabilizer_zero_phase_and_index": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      5
+    ]
+  ],
+  "minimum_supplement_alphabet": 4,
+  "fixed_width_bits": 2,
+  "augmented_transitive_action_free": true
+}

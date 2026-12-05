@@ -1,0 +1,7 @@
+Pinned source 5221a4a656649c868d88b5ea14e1c1c17fc3f162 contains byte-identical original PR10 checker, Lean module and receipt.
+Lean (version 4.16.0, x86_64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+$ python3 scripts/verify_bounded_swap.py --check --lean
+PASS bounded swap 1680 receipt classifications
+107811b16b215cfb30f5bb98bd83cf4e47455094673b8fb589b14d8a0f66e86b  scripts/verify_bounded_swap.py
+1dc279fa578812d9e287e98b9a925f2b6659cb7ee42ac1671adb6860980c55c9  lean/Thalion/BoundedSwap.lean
+43d43f0839685ca7d2d8ff087aead55a00a0610049628206e84e129cdfb14df2  artifacts/json/bounded_swap_certificate_001.json

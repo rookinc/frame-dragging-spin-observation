@@ -1,0 +1,3 @@
+input b37313b135495752b11e525bb61979163fdf54aec4be4f5d027dcee64c9efc21
+PASS: regular degree-60 kernel order 60; four normal-kernel cosets exhaust 240 actors. Each coset sends each start bijectively onto vertices; stabilizer in rotation-index coordinates {0: 0, 2: 2, 1: 3, 3: 5}
+For actual index, (start,end,residue) gives unique actor, single start/end omits two bits under all H240. Input rows are graph automorphisms, no edge walk or physical implementation follows.

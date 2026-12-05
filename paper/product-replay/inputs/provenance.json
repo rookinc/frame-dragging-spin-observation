@@ -1,0 +1,44 @@
+{
+  "B2.csv": {
+    "canonical_path": "data/imported/project45/native_g60_B2_edge_face_004.csv",
+    "commit": "4769486d7785c21530716d89e253f966f1dc5ab9",
+    "git_blob": "09b57a72ca992c50aea52dc0033f45dc2fa01b0a",
+    "repo": "rookinc/native-g60-hodge-mechanics",
+    "sha256": "1ed06f750330b53e238331eef1c12879c6b94fa74c7c06bb32368b62dafa20b8"
+  },
+  "attachment.json": {
+    "canonical_path": "artifacts/exposure/v4_g15_k5_attachment_026.v1.json",
+    "commit": "3eb16c2f583e36611622cd62a155b8603cac4151",
+    "git_blob": "465b1485b0b4e27b029c95f5629b3c1fa1a383e6",
+    "repo": "rookinc/02-cmb",
+    "sha256": "422827b093a9e25b5d33410c431ddfe861a511e6e4712177d03ea52238a97387"
+  },
+  "g60-native.json": {
+    "canonical_path": "sources/upstream/g60_native_generator_input_bundle_001.v1.json",
+    "commit": "e1bf21ca3ab700f69432852436f092442f8b46bd",
+    "git_blob": "107556fd25f98ad17ec9e998b86365da152e917f",
+    "repo": "rookinc/order-4-dodecahedral-residue",
+    "sha256": "d9ad376911b03cad2aa0f9214b5372de78135ca6fa3b72e56da5f3478f9771ee"
+  },
+  "history-873a.json": {
+    "canonical_path": "artifacts/provenance/project41_phase_indexed_history_c2_bundle_201h873a.v1.json",
+    "commit": "e1bf21ca3ab700f69432852436f092442f8b46bd",
+    "git_blob": "2b1ddb3ea64ceef08b546842c248ea79cdb7c083",
+    "repo": "rookinc/order-4-dodecahedral-residue",
+    "sha256": "c329d71a17a15e3e35cec8cb18d0445957c17c47f556cb5077eaebdac692bde6"
+  },
+  "signed-actions.npz": {
+    "canonical_path": "artifacts/npy/native_g60_signed_cochain_actions_005.npz",
+    "commit": "4769486d7785c21530716d89e253f966f1dc5ab9",
+    "git_blob": "ca29c34aaa6001c72f53d75c782698575591a7c0",
+    "repo": "rookinc/native-g60-hodge-mechanics",
+    "sha256": "dc7eafc829d31d64182cca9c209e0929dbb20e8f65ee64d1595a237eaf3cd402"
+  },
+  "surface.json": {
+    "canonical_path": "data/imported/project45/native_g60_surface_orientation_004.json",
+    "commit": "4769486d7785c21530716d89e253f966f1dc5ab9",
+    "git_blob": "c4eb30da6899ee18643fa21fe3bcab08710e9a35",
+    "repo": "rookinc/native-g60-hodge-mechanics",
+    "sha256": "b7671045c8dee327d9f02d6a04c5707231f46815e05596b2b1074bed564b2ae8"
+  }
+}

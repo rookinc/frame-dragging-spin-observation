@@ -1,0 +1,250 @@
+{
+  "artifact_id": "pulse_calibration_certificate_001",
+  "calibration": "single codeword depending only on port alignment",
+  "checker_sha256": "42260c92de7f57de0657b592dd4a1b3f067f9aec080b01cbfd08e97f1b3c5e3f",
+  "checks_passed": true,
+  "convention": "sign of plus registration time minus minus registration time",
+  "one_hit_truth_table": {
+    "count_decoders_per_encoder": 4,
+    "encoder_results": [
+      {
+        "code_for_unswapped_and_swapped": [
+          false,
+          false
+        ],
+        "port_sign_table": null,
+        "valid_count_decoders": 0,
+        "valid_port_decoders": 0
+      },
+      {
+        "code_for_unswapped_and_swapped": [
+          false,
+          true
+        ],
+        "port_sign_table": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "valid_count_decoders": 0,
+        "valid_port_decoders": 1
+      },
+      {
+        "code_for_unswapped_and_swapped": [
+          true,
+          false
+        ],
+        "port_sign_table": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "valid_count_decoders": 0,
+        "valid_port_decoders": 1
+      },
+      {
+        "code_for_unswapped_and_swapped": [
+          true,
+          true
+        ],
+        "port_sign_table": null,
+        "valid_count_decoders": 0,
+        "valid_port_decoders": 0
+      }
+    ],
+    "known_alignment_tables_unswapped_then_swapped": [
+      [
+        1,
+        -1
+      ],
+      [
+        -1,
+        1
+      ]
+    ],
+    "port_decoders_per_encoder": 16,
+    "port_table_index": "2 * encoded_alignment + first_port_flag"
+  },
+  "physical_propagation_model_tested": false,
+  "samples": {
+    "arrival_seconds": [
+      "0",
+      "1/1208925819614629174706176",
+      "1/1000000000",
+      "1/1000000",
+      "1/1000",
+      "1/8",
+      "1/3",
+      "1/2",
+      "604462909807314587353089/1208925819614629174706176",
+      "3/4",
+      "1",
+      "2"
+    ],
+    "cases": 4198,
+    "count_histogram": {
+      "0": 1246,
+      "1": 1396,
+      "2": 1556
+    },
+    "distinct_early_boundary_cases": 264,
+    "distinct_late_boundary_cases": 264,
+    "tie_cases": 326
+  },
+  "window": "min(plus,minus) <= deadline < max(plus,minus)",
+  "witnesses": {
+    "after_both": [
+      {
+        "calibrated_read": null,
+        "count": 2,
+        "deadline_seconds": "1/2",
+        "minus_seconds": "3/8",
+        "plus_seconds": "1/8",
+        "sign": -1,
+        "swap": false,
+        "terminal_flags": [
+          true,
+          true
+        ]
+      },
+      {
+        "calibrated_read": null,
+        "count": 2,
+        "deadline_seconds": "1/2",
+        "minus_seconds": "1/8",
+        "plus_seconds": "3/8",
+        "sign": 1,
+        "swap": false,
+        "terminal_flags": [
+          true,
+          true
+        ]
+      }
+    ],
+    "before_both": [
+      {
+        "calibrated_read": null,
+        "count": 0,
+        "deadline_seconds": "1/16",
+        "minus_seconds": "3/8",
+        "plus_seconds": "1/8",
+        "sign": -1,
+        "swap": false,
+        "terminal_flags": [
+          false,
+          false
+        ]
+      },
+      {
+        "calibrated_read": null,
+        "count": 0,
+        "deadline_seconds": "1/16",
+        "minus_seconds": "1/8",
+        "plus_seconds": "3/8",
+        "sign": 1,
+        "swap": false,
+        "terminal_flags": [
+          false,
+          false
+        ]
+      }
+    ],
+    "count_only_same_known_alignment": [
+      {
+        "calibrated_read": -1,
+        "count": 1,
+        "deadline_seconds": "1/4",
+        "minus_seconds": "3/8",
+        "plus_seconds": "1/8",
+        "sign": -1,
+        "swap": false,
+        "terminal_flags": [
+          true,
+          false
+        ]
+      },
+      {
+        "calibrated_read": 1,
+        "count": 1,
+        "deadline_seconds": "1/4",
+        "minus_seconds": "1/8",
+        "plus_seconds": "3/8",
+        "sign": 1,
+        "swap": false,
+        "terminal_flags": [
+          false,
+          true
+        ]
+      }
+    ],
+    "early_boundary": {
+      "calibrated_read": -1,
+      "count": 1,
+      "deadline_seconds": "1/8",
+      "minus_seconds": "3/8",
+      "plus_seconds": "1/8",
+      "sign": -1,
+      "swap": false,
+      "terminal_flags": [
+        true,
+        false
+      ]
+    },
+    "late_boundary": {
+      "calibrated_read": null,
+      "count": 2,
+      "deadline_seconds": "3/8",
+      "minus_seconds": "3/8",
+      "plus_seconds": "1/8",
+      "sign": -1,
+      "swap": false,
+      "terminal_flags": [
+        true,
+        true
+      ]
+    },
+    "simultaneous_at_deadline": {
+      "calibrated_read": null,
+      "count": 2,
+      "deadline_seconds": "1/4",
+      "minus_seconds": "1/4",
+      "plus_seconds": "1/4",
+      "sign": 0,
+      "swap": false,
+      "terminal_flags": [
+        true,
+        true
+      ]
+    },
+    "unknown_alignment_same_port_flags": [
+      {
+        "calibrated_read": -1,
+        "count": 1,
+        "deadline_seconds": "1/4",
+        "minus_seconds": "3/8",
+        "plus_seconds": "1/8",
+        "sign": -1,
+        "swap": false,
+        "terminal_flags": [
+          true,
+          false
+        ]
+      },
+      {
+        "calibrated_read": 1,
+        "count": 1,
+        "deadline_seconds": "1/4",
+        "minus_seconds": "1/8",
+        "plus_seconds": "3/8",
+        "sign": 1,
+        "swap": true,
+        "terminal_flags": [
+          true,
+          false
+        ]
+      }
+    ]
+  }
+}

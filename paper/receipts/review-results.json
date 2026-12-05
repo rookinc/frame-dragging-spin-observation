@@ -1,0 +1,16 @@
+{
+  "independent_counterchecks": "passed",
+  "signed_native_actor_columns": 5760,
+  "changed_patterns_at_equal_bound": 10,
+  "CHSH_operator_norm": "2*sqrt(41)/5",
+  "maximally_mixed_CHSH": "2/9",
+  "fixed_j1_Bob_outcomes_for_i0_and_i2": [
+    -1,
+    1
+  ],
+  "ideal_double_plus_probabilities": [
+    "1/2",
+    "1/2"
+  ],
+  "draws": 0
+}

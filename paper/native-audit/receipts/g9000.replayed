@@ -1,0 +1,42 @@
+{
+  "sha256": "f95e81ebfe404b30bcba3c5be7b47d058795577d9dbdc1f035c582cae8ca8b92",
+  "vertices": 9000,
+  "cycles": 450,
+  "paired_rank_mod101": 8,
+  "nonzero_vertices": 600,
+  "runs": [
+    {
+      "steps": 0,
+      "id": 848,
+      "frame": 0,
+      "pair": [
+        16,
+        8
+      ],
+      "edge0": "0",
+      "norm_squared": "0"
+    },
+    {
+      "steps": 5,
+      "id": 16,
+      "frame": 0,
+      "pair": [
+        0,
+        16
+      ],
+      "edge0": "1/30",
+      "norm_squared": "1/30"
+    },
+    {
+      "steps": 15,
+      "id": 524,
+      "frame": 0,
+      "pair": [
+        8,
+        44
+      ],
+      "edge0": "-1/30",
+      "norm_squared": "1/30"
+    }
+  ]
+}

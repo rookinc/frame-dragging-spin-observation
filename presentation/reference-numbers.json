@@ -1,0 +1,21 @@
+{
+  "sec:recovery": "2",
+  "thm:recovery": "1",
+  "thm:graph": "2",
+  "sec:timing": "3",
+  "sec:native": "4",
+  "sec:nativephase": "4.1",
+  "eq:phasecompletion": "4.1",
+  "sec:nativeflux": "5",
+  "sec:clock-projection": "5.1",
+  "fig:spatial-phase-orbit": "1",
+  "sec:productplane": "5.2",
+  "sec:quat": "5.3",
+  "sec:coherent": "6",
+  "eq:relative": "2",
+  "fig:slits": "2",
+  "sec:analyzers": "7",
+  "sec:physical": "8",
+  "eq:clockspin": "3",
+  "sec:native-phase-coordinate": "B"
+}

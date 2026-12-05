@@ -1,0 +1,1 @@
+PASS independent rational column-projection and 480-row signed orbit sum; all 360 factor and response coordinates agree; norm squared = 3/81920

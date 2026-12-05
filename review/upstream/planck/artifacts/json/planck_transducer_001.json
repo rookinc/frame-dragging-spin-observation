@@ -1,0 +1,393 @@
+{
+  "apparatus": {
+    "carried_bit_initial": 0,
+    "carrier_update": "retained XOR departure native color",
+    "coupling": "thalion.finite.xor_couple",
+    "elapsed_counter_initial": 0,
+    "elapsed_update": "scripts.verify_g9000_elapsed.advance",
+    "finite_receiver_scope": "The declared XOR encounter; no native matrix identification.",
+    "joint_decoder": "thalion.finite.restore(sender_visible, receiver_visible)",
+    "local_transition": "thalion.finite.r",
+    "native_digit_projection": "(current native color, carried bit)",
+    "native_transport": "scripts.verify_g9000_elapsed.transport",
+    "observer": "thalion.finite.observe",
+    "receiver_initial_state": [
+      0,
+      0
+    ],
+    "receiver_sampling": "A fresh ready receiver at each sampled terminal read.",
+    "remainder_counter_initial": 0
+  },
+  "artifact_id": "planck_transducer_001",
+  "authenticated_input": {
+    "actual_sha256": "f95e81ebfe404b30bcba3c5be7b47d058795577d9dbdc1f035c582cae8ca8b92",
+    "expected_sha256": "f95e81ebfe404b30bcba3c5be7b47d058795577d9dbdc1f035c582cae8ca8b92",
+    "path": "verification/data/g9000/orbit19_exact_certificate.json"
+  },
+  "bounds": {
+    "elapsed_steps_inclusive": [
+      0,
+      20
+    ],
+    "initialized_elapsed_modulus": 20,
+    "native_period": 20,
+    "phase_modulus": 4
+  },
+  "checks_passed": true,
+  "counts": {
+    "carry_and_remainder_decodes": 189000,
+    "durations_per_start": 21,
+    "elapsed_counter_decodes": 189000,
+    "joint_readout_reconstructions": 189000,
+    "native_and_finite_transitions": 180000,
+    "native_digit_comparisons": 189000,
+    "native_starts": 9000,
+    "sample_external_rational_labels": 27,
+    "sample_rows": 9,
+    "zero_vs_twenty_aliases": 9000
+  },
+  "external_scale_labels": {
+    "computation": "exact Fraction(elapsed_steps) * step_duration",
+    "conclusion": "Different external scale labels leave the native receipt unchanged.",
+    "labels_attached_after_execution": true,
+    "step_durations": [
+      {
+        "denominator": 2,
+        "numerator": 1
+      },
+      {
+        "denominator": 1,
+        "numerator": 1
+      },
+      {
+        "denominator": 1,
+        "numerator": 2
+      }
+    ],
+    "supplied_to_native_readout": false,
+    "supplied_to_native_transition": false,
+    "three_step_labels": {
+      "1": "3",
+      "1/2": "3/2",
+      "2": "6"
+    },
+    "unit": "one declared reference time unit; no physical value is assigned"
+  },
+  "receiver_only_collision": {
+    "declared_coordinate": "elapsed_steps / 2 in a declared reference unit",
+    "elapsed_steps": [
+      2,
+      3
+    ],
+    "exact_coordinates": [
+      "1",
+      "3/2"
+    ],
+    "joint_readouts": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "limitation": "Outside this window the local readout reconstructs phase modulo four.",
+    "receiver_visible": [
+      1,
+      1
+    ],
+    "reconstruction": "elapsed_steps = 2 * receiver_visible + sender_visible",
+    "sender_states": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "valid_count_window": [
+      0,
+      3
+    ]
+  },
+  "replay_row_encoding": "start:u16be, elapsed_steps:u8, native_endpoint:u16be, visible:u8, retained:u8, receiver_visible:u8, residue_mod10:u8, elapsed_mod20:u8, phase:u8",
+  "replay_sha256": "2b4d991d5668685a36a18dd1c2708f9f6a8d04adfe428a3abe6534274894903e",
+  "sample_start": 0,
+  "samples": [
+    {
+      "elapsed_steps_external_harness": 0,
+      "external_duration_labels": {
+        "1": "0",
+        "1/2": "0",
+        "2": "0"
+      },
+      "joint_readout_receiver_then_sender": [
+        0,
+        0
+      ],
+      "reconstructed_phase": 0,
+      "terminal": {
+        "elapsed_mod20": 0,
+        "native_endpoint": 0,
+        "receiver": [
+          0,
+          0
+        ],
+        "residue_mod10": 0,
+        "sender": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "elapsed_steps_external_harness": 1,
+      "external_duration_labels": {
+        "1": "1",
+        "1/2": "1/2",
+        "2": "2"
+      },
+      "joint_readout_receiver_then_sender": [
+        0,
+        1
+      ],
+      "reconstructed_phase": 1,
+      "terminal": {
+        "elapsed_mod20": 1,
+        "native_endpoint": 2280,
+        "receiver": [
+          0,
+          0
+        ],
+        "residue_mod10": 1,
+        "sender": [
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "elapsed_steps_external_harness": 2,
+      "external_duration_labels": {
+        "1": "2",
+        "1/2": "1",
+        "2": "4"
+      },
+      "joint_readout_receiver_then_sender": [
+        1,
+        0
+      ],
+      "reconstructed_phase": 2,
+      "terminal": {
+        "elapsed_mod20": 2,
+        "native_endpoint": 4088,
+        "receiver": [
+          1,
+          0
+        ],
+        "residue_mod10": 2,
+        "sender": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "elapsed_steps_external_harness": 3,
+      "external_duration_labels": {
+        "1": "3",
+        "1/2": "3/2",
+        "2": "6"
+      },
+      "joint_readout_receiver_then_sender": [
+        1,
+        1
+      ],
+      "reconstructed_phase": 3,
+      "terminal": {
+        "elapsed_mod20": 3,
+        "native_endpoint": 5408,
+        "receiver": [
+          1,
+          0
+        ],
+        "residue_mod10": 3,
+        "sender": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "elapsed_steps_external_harness": 4,
+      "external_duration_labels": {
+        "1": "4",
+        "1/2": "2",
+        "2": "8"
+      },
+      "joint_readout_receiver_then_sender": [
+        0,
+        0
+      ],
+      "reconstructed_phase": 0,
+      "terminal": {
+        "elapsed_mod20": 4,
+        "native_endpoint": 7200,
+        "receiver": [
+          0,
+          0
+        ],
+        "residue_mod10": 4,
+        "sender": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "elapsed_steps_external_harness": 5,
+      "external_duration_labels": {
+        "1": "5",
+        "1/2": "5/2",
+        "2": "10"
+      },
+      "joint_readout_receiver_then_sender": [
+        0,
+        1
+      ],
+      "reconstructed_phase": 1,
+      "terminal": {
+        "elapsed_mod20": 5,
+        "native_endpoint": 480,
+        "receiver": [
+          0,
+          0
+        ],
+        "residue_mod10": 5,
+        "sender": [
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "elapsed_steps_external_harness": 10,
+      "external_duration_labels": {
+        "1": "10",
+        "1/2": "5",
+        "2": "20"
+      },
+      "joint_readout_receiver_then_sender": [
+        1,
+        0
+      ],
+      "reconstructed_phase": 2,
+      "terminal": {
+        "elapsed_mod20": 10,
+        "native_endpoint": 488,
+        "receiver": [
+          1,
+          0
+        ],
+        "residue_mod10": 0,
+        "sender": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "elapsed_steps_external_harness": 15,
+      "external_duration_labels": {
+        "1": "15",
+        "1/2": "15/2",
+        "2": "30"
+      },
+      "joint_readout_receiver_then_sender": [
+        1,
+        1
+      ],
+      "reconstructed_phase": 3,
+      "terminal": {
+        "elapsed_mod20": 15,
+        "native_endpoint": 8,
+        "receiver": [
+          1,
+          0
+        ],
+        "residue_mod10": 5,
+        "sender": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "elapsed_steps_external_harness": 20,
+      "external_duration_labels": {
+        "1": "20",
+        "1/2": "10",
+        "2": "40"
+      },
+      "joint_readout_receiver_then_sender": [
+        0,
+        0
+      ],
+      "reconstructed_phase": 0,
+      "terminal": {
+        "elapsed_mod20": 0,
+        "native_endpoint": 0,
+        "receiver": [
+          0,
+          0
+        ],
+        "residue_mod10": 0,
+        "sender": [
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "schema_version": 1,
+  "scope": {
+    "floating_point_used": false,
+    "interpretation": "Exact bounded replay of existing transport, registration and readout. External rational labels are apparatus conventions; they supply no physical length, tick, energy or gravity law.",
+    "native_coupling_matrices_replayed": false,
+    "native_incidence_transport_replayed": true,
+    "new_transducer_rule_introduced": false,
+    "physical_planck_calibration_derived": false,
+    "physical_quantization_derived": false
+  },
+  "source_hashes": {
+    "scripts/explore_planck_transducer.py": "bc3fb4018366190df51f5a2e0c9528213898d7b226127c43b6be83c9f0497b29",
+    "scripts/verify_g9000_elapsed.py": "929411f5cac3863762435aac0fa5aef9cccddf45eebfb1dc1a7e41a4746822ec",
+    "thalion/__init__.py": "5d1445c7f9b91184c206bf59f726877b2a7f5af0a979dbe4e308f638de030ea2",
+    "thalion/finite.py": "350bf608c7e636831cc431bd502b35653a81d75009cd61530f5f3f49a1d40ef1",
+    "verification/data/g9000/orbit19_exact_certificate.json": "f95e81ebfe404b30bcba3c5be7b47d058795577d9dbdc1f035c582cae8ca8b92"
+  },
+  "zero_vs_twenty_alias": {
+    "conclusion": "This finite terminal receipt does not recover absolute elapsed steps.",
+    "elapsed_steps": [
+      0,
+      20
+    ],
+    "identical_terminal": {
+      "elapsed_mod20": 0,
+      "native_endpoint": 0,
+      "receiver": [
+        0,
+        0
+      ],
+      "residue_mod10": 0,
+      "sender": [
+        0,
+        0
+      ]
+    }
+  }
+}

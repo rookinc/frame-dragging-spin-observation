@@ -1,0 +1,72 @@
+{
+  "checked_changes_at_equality": 6224,
+  "inputs": "Illustrative schedules, integer ticks except exact single-run fractions; no samples",
+  "minimal_above_margin_collision": [
+    "10>00",
+    "10>00"
+  ],
+  "one_event_scale_1_and_2": {
+    "different_labels": [
+      1,
+      2
+    ],
+    "unchanged_ports": [
+      0,
+      1
+    ]
+  },
+  "prepared_clock": [
+    {
+      "n": 0,
+      "phase": 0,
+      "receiver_sender": [
+        0,
+        0
+      ]
+    },
+    {
+      "n": 1,
+      "phase": 1,
+      "receiver_sender": [
+        0,
+        1
+      ]
+    },
+    {
+      "n": 2,
+      "phase": 2,
+      "receiver_sender": [
+        1,
+        0
+      ]
+    },
+    {
+      "n": 3,
+      "phase": 3,
+      "receiver_sender": [
+        1,
+        1
+      ]
+    },
+    {
+      "n": 4,
+      "phase": 0,
+      "receiver_sender": [
+        0,
+        0
+      ]
+    }
+  ],
+  "single_deadline": "1/4",
+  "single_flags": [
+    "10",
+    "10",
+    "01"
+  ],
+  "swap_deadlines_1_through_4": [
+    "00>01",
+    "01>01",
+    "11>01",
+    "11>11"
+  ]
+}

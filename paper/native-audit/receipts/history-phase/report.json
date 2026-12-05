@@ -1,0 +1,328 @@
+{
+  "D8_orbit_common_fixedpoint_profiles": [
+    {
+      "2": 30
+    },
+    {
+      "0": 30
+    }
+  ],
+  "H0_actual_indices": [
+    0,
+    7,
+    325,
+    326
+  ],
+  "checks": {
+    "13824_integer_dihedral_associativity_witnesses": true,
+    "256_target_word_resolutions": true,
+    "28800_residual_odd_anticommutations": true,
+    "32_factorizations_per_residual": true,
+    "512_twisted_carry_identities": true,
+    "83_involutions_480_ordered_factorizations": true,
+    "D8_common_fixedpoint_profiles": true,
+    "D8_conjugacy_orbits_30_30": true,
+    "G24_derived_equals_phase_kernel": true,
+    "Gamma0_is_D8_times_C2": true,
+    "H0_fixed_space_dimension1": true,
+    "H0_order4_four_disjoint_cosets": true,
+    "actual_indices_are_0_through_479": true,
+    "algebraic_kernel_assignment_rho_z_a": true,
+    "all_230400_native_products_match_model": true,
+    "all_230400_phase_plane_products_match": true,
+    "all_256_constructed_representation_products": true,
+    "all_companions_square_to_a": true,
+    "all_fifteen_residuals_share_winding_census": true,
+    "all_native_rows_are_sixty_point_bijections": true,
+    "all_recorded_orders_independently_reproduced": true,
+    "all_residual_odd_dimensions_28": true,
+    "all_residuals_have_phase_exponent2": true,
+    "binary_alternating_commutator_pairing": true,
+    "bounded_odd_residual_lifts_distinguish_same_endpoint": true,
+    "central_slot_halfturn_collapses_reflections_faithful": true,
+    "central_twist_all_products": true,
+    "central_twist_exchanges_D8_orbits": true,
+    "central_twist_is_involutive": true,
+    "central_twist_preserves_all_residuals": true,
+    "constructed_deck_is_minus_square_reflection": true,
+    "constructed_representation_faithful_order16": true,
+    "constructed_rho_minusI": true,
+    "constructed_s_reverses_J": true,
+    "corrupted_native_correspondence_detected": true,
+    "dihedral_core_order8_center_rho": true,
+    "eight_factorizations_per_parent": true,
+    "finite_quarter_turn_corruption_detected": true,
+    "four_parent_endpoints_in_256_target_rows": true,
+    "four_surface_vectors_span_only_two_real_dimensions": true,
+    "g_has_native_parent_cycle_type": true,
+    "global_center_is_exactly_identity_and_deck": true,
+    "input_sha256_matches_frozen_native_certificate": true,
+    "k_is_homomorphism_on_G24": true,
+    "named_commutator_witness_matches_indices": true,
+    "native_commutator_is_rho": true,
+    "native_permutations_are_distinct": true,
+    "normalizer_kernel_is_exponent_two_order16": true,
+    "normalizer_order96": true,
+    "ordered_pair_orbits_four_times120": true,
+    "parent_g_square_is_rho_and_fourth_is_identity": true,
+    "phase_fibres_all_size60": true,
+    "phase_image_on_Gamma0_has_order8": true,
+    "phase_kernel_is_native_A5": true,
+    "phase_kernel_is_perfect": true,
+    "phase_plane_identifies_a_rho_and_forgets_z": true,
+    "primitive_lift_residual_N2_congruence": true,
+    "qH_matches_native_fixedpoint_classifier": true,
+    "reference_bijection_is_complete": true,
+    "relation_registration_register_order8": true,
+    "rho_has_four_fixed_points_28_exchanges": true,
+    "sixty_distinct_D8s": true,
+    "sixty_parents_fifteen_residuals": true,
+    "surface_kernel_exactly_deck": true,
+    "surface_permutation_module_not_mixed_carrier": true,
+    "surface_rotation_has_period_four": true,
+    "surface_stabilizers_have_period_two": true,
+    "surface_vector_stabilizer_exact_H0": true,
+    "target_winding_census_32_96_96_32": true,
+    "triple_type_census_480_340_180": true,
+    "twenty_companions_generate_orientation_subgroup": true,
+    "two_external_central_generators": true
+  },
+  "constructed_representation": {
+    "mixed_representation_rho_trace": -4,
+    "surface_permutation_rho_trace": 0,
+    "surface_vector_span_rank": 2,
+    "surface_vectors": [
+      [
+        0,
+        0,
+        -1,
+        1
+      ],
+      [
+        1,
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        -1
+      ],
+      [
+        -1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "z_slot_classification": [
+      {
+        "choice": "half_turn",
+        "image_order": 8
+      },
+      {
+        "choice": "reflection_0",
+        "image_order": 16
+      },
+      {
+        "choice": "reflection_1",
+        "image_order": 16
+      },
+      {
+        "choice": "reflection_2",
+        "image_order": 16
+      },
+      {
+        "choice": "reflection_3",
+        "image_order": 16
+      }
+    ]
+  },
+  "counts": {
+    "D8_conjugacy_orbit_sizes": [
+      30,
+      30
+    ],
+    "Gamma0_order": 16,
+    "companion_group_order": 240,
+    "dihedral_subgroups": 60,
+    "integer_associativity_witnesses": 13824,
+    "integer_carry_checks": 512,
+    "native_products": 230400,
+    "nonidentity_involutions": 83,
+    "normalizer_kernel_order": 16,
+    "normalizer_order": 96,
+    "ordered_involution_pairs": 480,
+    "pair_conjugacy_orbit_sizes": [
+      120,
+      120,
+      120,
+      120
+    ],
+    "phase_kernel_order": 60,
+    "phase_plane_products": 230400,
+    "residual_odd_dimension": 28,
+    "rho_parents": 60,
+    "rho_residuals": 15,
+    "sparse_anticommutation_checks": 28800,
+    "target_word_count": 256
+  },
+  "four_cosets_actual_indices": [
+    [
+      0,
+      7,
+      325,
+      326
+    ],
+    [
+      4,
+      5,
+      322,
+      327
+    ],
+    [
+      1,
+      2,
+      323,
+      324
+    ],
+    [
+      3,
+      6,
+      320,
+      321
+    ]
+  ],
+  "input": {
+    "degree": 60,
+    "path": "inputs/native_g60_fiber_product_isomorphism_044.json",
+    "permutation_count": 480,
+    "sha256": "b37313b135495752b11e525bb61979163fdf54aec4be4f5d027dcee64c9efc21"
+  },
+  "negative_controls": {
+    "damaged_correspondence_detected_at_pair": [
+      1,
+      2
+    ],
+    "naive_unsigned_phase_addition_rejected": true
+  },
+  "not_verified_here": [
+    "Native graph-adjacency identification and exhaustive enumeration of Aut(G60) from graph edges.",
+    "Original Project 41 201AJ quotient/action-to-history producer and 201H873A-878A full common-generator provenance.",
+    "Original registered-history complex and cellular 201EI/201EK producers.",
+    "An independently selected native four-dimensional history carrier and its simultaneous intertwiner with X12 V_star.",
+    "The full balanced-release 41/82-step path, which is cited from its source report.",
+    "A physical action functional, physical phase readout, action-scale calibration, or universality test."
+  ],
+  "proof_boundary": "Infinite-group, valuation, nonsplitting, and descent assertions are proved in the manuscript; bounded finite tests are not substitutes for those proofs.",
+  "selected_elements": {
+    "a_deck": {
+      "actual_index": 326,
+      "flip": 0,
+      "rotation": 2,
+      "s5_permutation": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "g": {
+      "actual_index": 5,
+      "flip": 0,
+      "rotation": 3,
+      "s5_permutation": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ]
+    },
+    "rho_1": {
+      "actual_index": 2,
+      "flip": 0,
+      "rotation": 2,
+      "s5_permutation": [
+        2,
+        3,
+        0,
+        1,
+        4
+      ]
+    },
+    "s": {
+      "actual_index": 1,
+      "flip": 1,
+      "rotation": 0,
+      "s5_permutation": [
+        3,
+        2,
+        1,
+        0,
+        4
+      ]
+    },
+    "t": {
+      "actual_index": 4,
+      "flip": 1,
+      "rotation": 1,
+      "s5_permutation": [
+        0,
+        3,
+        2,
+        1,
+        4
+      ]
+    },
+    "z_relation": {
+      "actual_index": 324,
+      "flip": 0,
+      "rotation": 0,
+      "s5_permutation": [
+        2,
+        3,
+        0,
+        1,
+        4
+      ]
+    }
+  },
+  "status": "pass",
+  "surface_generator_permutations": {
+    "a": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "r": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "s": [
+      2,
+      1,
+      0,
+      3
+    ],
+    "z": [
+      2,
+      3,
+      0,
+      1
+    ]
+  },
+  "target_word_windings": {
+    "-3": 32,
+    "-1": 96,
+    "1": 96,
+    "3": 32
+  },
+  "test_count": 72
+}

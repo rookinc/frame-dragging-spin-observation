@@ -1,0 +1,12 @@
+PASS check_cover.py
+PASS check_phase_fibres.py
+PASS orbit19 source reconstruction
+PASS phase verifier (72 exact checks)
+PASS mixed verifier (87 exact checks)
+PASS audit.py
+PASS replay_nrr043.py
+PASS witness
+PASS g9000
+PASS calibration
+PASS ref
+PASS all

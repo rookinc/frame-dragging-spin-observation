@@ -1,0 +1,21 @@
+[lean] Native G9000 orbit replay matches the embedded Lean data and receipt.
+[lean] Native G9000 elapsed replay matches the all-residue receipt.
+[lean] Existing transducer replay and external calibration labels match their receipt.
+[lean] Native G9000 replay matches the receipt for initial frame and color.
+[lean] Growing history family replay matches the independent receipt.
+[lean] Finite observer replay matches its receipt.
+[lean] Exact AU signal replay matches its receipt.
+[lean] The swapped-port replay matches its receipt.
+[lean] The pulse calibration replay matches its receipt.
+[lean] Lean (version 4.16.0, x86_64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+[lean] Checking Thalion.CrownCut.
+[lean] Checking Thalion.DeckFluxReadout.
+[lean] Fresh build passed; collecting transitive axiom dependencies.
+[lean] Executed seven tape traces; outputs and costs match the independent count oracle.
+[lean] Executed eleven guard scenarios; outcomes, costs, and timeout cases match independent formulas.
+[lean] Executed 44 polynomial-guard scenarios; cutoffs, finite tables, restoration results, costs, and timeout cases passed independent checks.
+[lean] The uniform history program and measured traces match the binary oracle.
+[lean] 5144 swapped-port outcomes agree with the tick oracle.
+[lean] 2662 pulse outcomes agree with the exact tick oracle.
+[ok] Fresh build and axiom audit match the committed Lean receipt.
+[ok] 1191 explicit theorems; 3216 safe declarations audited.

@@ -1,0 +1,243 @@
+{
+  "source_status": "Pinned GitHub file payloads matched their returned Git blob IDs; per-file SHA-256 retained here. Python replay output only. The Lean audit is recorded separately.",
+  "sources": {
+    "a1": {
+      "repository": "rookinc/thalion",
+      "pinned_commit": "01057adf4457074e2c440836070e0e129a72bcbc",
+      "files": {
+        "paper/historical-recovery/README.md": {
+          "sha256": "0bc677677a07eaada81178f53f7b735b6061f44dbe1cff067dab4f451e15fc30",
+          "git_blob": "8444b4875f12adc686db8ce6ba9ccf914c044238"
+        },
+        "paper/historical-recovery/appendices/A_decoder_domains.tex": {
+          "sha256": "6f84aa4507dba5d9ddc3798b06914d463096018b5b47c169268e7e223f5a967a",
+          "git_blob": "51dae487a22693a56a630a78f9675a904563dbcc"
+        },
+        "paper/historical-recovery/frontmatter/abstract.tex": {
+          "sha256": "1ef6b15cee19e088c85d1ad25ca73706d6b0813911decbae0201b0340c24298f",
+          "git_blob": "6ea130840d4334f366dc59eb92125042f23b8ba5"
+        },
+        "paper/historical-recovery/frontmatter/title.tex": {
+          "sha256": "b03cd094a6ab88ebbae02afb68b90b55e8dea47d12bebb87abda4ca6551ac789",
+          "git_blob": "3e38eec6131782d07c2dd97ebe3dfa8a643cce5c"
+        },
+        "paper/historical-recovery/main.tex": {
+          "sha256": "30f138231729ee3653c6b96426c123b45644446156b765cdc135b46e796f8afd",
+          "git_blob": "39215eb2eb3ec5995c83607ea5b3441ce63b7852"
+        },
+        "paper/historical-recovery/manuscript.md": {
+          "sha256": "f90c18d6bef4a43d5ae423889a293e54046ff6bd9315d7d9d095b6dc48495e8d",
+          "git_blob": "f5997a6a374c272a407e3d878ec72c62f55a5db0"
+        },
+        "paper/historical-recovery/preamble.tex": {
+          "sha256": "04daa2194f61a359ae3556260a15010215b7984e0a85970558fca700abc46390",
+          "git_blob": "ff7650a467a9b339194b6fbcf870f31be692fee2"
+        },
+        "paper/historical-recovery/refs.bib": {
+          "sha256": "40e1d5550faa405032b4f6e182a6464d1858ce06eba61dd13979cf9829c14d6d",
+          "git_blob": "b60a2336d923c680d7c3200032157fb8f474e575"
+        },
+        "paper/historical-recovery/sections/03_recovery_task.tex": {
+          "sha256": "c835b7c6c395f5a2a1ea57672621e98741e1c17ff4ac614ea469bd04adcf78ea",
+          "git_blob": "d335324551642a3340f0735ef682ee19765996a3"
+        },
+        "paper/historical-recovery/sections/04_recovery_criterion.tex": {
+          "sha256": "ce712ff83ddd0b15a69c7c86e6b2bdad81020fa42c492688b501fa07d0642144",
+          "git_blob": "46ad082a78dec40af0e6c3f7812e7c6b2a7135c9"
+        },
+        "paper/historical-recovery/sections/05_additional_record.tex": {
+          "sha256": "d608518642779b8d28f746fbb8f5f1951185f3be5a0c12d6925e36e119b05403",
+          "git_blob": "8c77a6254f5c755a7cc3f9afb4f5a77f46f932e5"
+        },
+        "paper/historical-recovery/sections/11_quantitative_recovery.tex": {
+          "sha256": "c2ca9ddfa6d9ead4e3283a0b6568391ebf31e9fd181e5e072cebfbb15f9b61a4",
+          "git_blob": "5936bc2e037e1fab4a14dd55ff6b0f14e30ffcfb"
+        },
+        "paper/historical-recovery/sections/12_interpretation.tex": {
+          "sha256": "36d83f460f2bf57d451841b1ccb47244eb0806fff6355acb7ae125de15175678",
+          "git_blob": "539c91e6aaeae812ce5cccc22c8e48632c4e1477"
+        },
+        "paper/historical-recovery/sections/13_conclusion.tex": {
+          "sha256": "a7fa640aab435eb69b83f8aa03546c30d11f4c85c36eb887e51ccbf07b36630e",
+          "git_blob": "4115eec456cd9490de48e1d3953319ff13a5ff54"
+        },
+        "paper/historical-recovery/sources/house_style_provenance.json": {
+          "sha256": "1c3cb5b7a98491d0e03b276a54e90647b77eca97f882e3efc1038c5a90f06a10",
+          "git_blob": "0086b40b5543fa34ea6acfdcc31a9c69a328ddad"
+        }
+      }
+    },
+    "p8": {
+      "repository": "rookinc/thalion",
+      "pinned_commit": "fc5f413782b622b69c707c446968ef4c716f4a1b",
+      "files": {
+        "artifacts/json/pulse_calibration_certificate_001.json": {
+          "sha256": "d54953703749248e8ffc809ae3f0aee635502706f6b053ed531f0bf3cb6e97f6",
+          "git_blob": "504f29f87e801efdb3da36f92da0a76833f2f612"
+        },
+        "docs/PULSE_CALIBRATION.md": {
+          "sha256": "0fe6304fb7cd389a0bd81f72aa76ff3ef10dc607c95fe99af4bd801b1989efef",
+          "git_blob": "2080555a898bef8b7aac24c55f0b2acdee4df372"
+        },
+        "lean/Thalion/PulseCalibration.lean": {
+          "sha256": "da35d1a8c5676cf4ed2b99d04b39ccb5595343b018f539e77219b635ad40f795",
+          "git_blob": "3e8c9b8d72b7460d063d12857980c7e82155fe28"
+        },
+        "lean/Thalion/PulseObstruction.lean": {
+          "sha256": "a1dbc30708705f41c3bcdaa811f6bf44b853ce5ecf7ce712ab8e0962392929fb",
+          "git_blob": "72b8a7ada3087b75b8e982ac1534d86f7348e469"
+        },
+        "lean/Thalion/PulseReference.lean": {
+          "sha256": "d34beb46feaad724d9ce66a8d11dcd577a2b7834ab629cee95939bca8d7cc03e",
+          "git_blob": "cb0b441926fd5a31a9416ff979e483e0b0f41350"
+        },
+        "lean/Thalion/PulseWindow.lean": {
+          "sha256": "e3986b8a09debd5a795d1ea27bc050df63dd7e5192ffb7fd90a34f0d59dd2d2f",
+          "git_blob": "319ad7a1865e24abcc203f94cd677eea358e51aa"
+        },
+        "scripts/verify_pulse_calibration.py": {
+          "sha256": "42260c92de7f57de0657b592dd4a1b3f067f9aec080b01cbfd08e97f1b3c5e3f",
+          "git_blob": "068b9538e9a8bafa720b235fa8f3f8e7bb16ff68"
+        }
+      },
+      "argv": [
+        "python3",
+        "scripts/verify_pulse_calibration.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stdout": "PASS pulse calibration, 4198 rational cases, 4 binary encoders, 2 admit port decoding, 0 admit count-only decoding\n"
+    },
+    "p9": {
+      "repository": "rookinc/thalion",
+      "pinned_commit": "3eb90795815fb7a1899ce05f0726e139a2f663fc",
+      "files": {
+        "artifacts/json/swapped_ports_certificate_001.json": {
+          "sha256": "2e745130520313057ee67359c6b8ec10618ccdaec96b0c39bb4a4ca02b1b9e47",
+          "git_blob": "bdc11924c343df175c0812d962ff2457e43830f6"
+        },
+        "docs/PULSE_CALIBRATION.md": {
+          "sha256": "1b409ad1ec34dad1fc69b8df9787cf41dca99806bd54bedfe969274d83f22abe",
+          "git_blob": "19e4b72f0f8bc565f32161d94cd9b5b197a878c2"
+        },
+        "docs/SWAPPED_PORTS.md": {
+          "sha256": "869e2bc043bccb573618d4c442a7ad36055925b1061017bcceca1684f938db89",
+          "git_blob": "59cd3dc9f88cb514c5785647b4b29c82c2e4bda6"
+        },
+        "lean/Thalion/SwapCalibration.lean": {
+          "sha256": "a2be40b2e02ba9f1d0416da1126f8e3e73ae18df33660f446b18cf1f0cbaf1ff",
+          "git_blob": "dea76b520328d0efbd1ea16bc7b0100b5d628ef5"
+        },
+        "lean/Thalion/SwapExamples.lean": {
+          "sha256": "df36471da84e0fd93ad09ab93728908cb404de96b6a9ec4c3c58c07f33ea2312",
+          "git_blob": "2c1bf9299dc845ca1732c5836be9a6559d4b937a"
+        },
+        "lean/Thalion/SwapGeometry.lean": {
+          "sha256": "3df48e1bd4ffc30d869078834723f6d867f498f3c36672c89816c82bdfb1392e",
+          "git_blob": "fd1cc5c92d5fe00f5f0076e5dbe91079e3aafd3d"
+        },
+        "lean/Thalion/SwapRecovery.lean": {
+          "sha256": "6075bde6acd93568b8fbd7f49c4abdb496302d70323fadd7103da3056eb90b84",
+          "git_blob": "cabee238408436501eee9296bf940d34d8b3ee28"
+        },
+        "lean/Thalion/SwapWindow.lean": {
+          "sha256": "810d2b283ac8f8f080ad72a512dabde0dfcbf85b0e33f6c786da81455a719cc2",
+          "git_blob": "92ff92de4f3c65726306efbe545cf3076fff6e35"
+        },
+        "scripts/verify_swapped_ports.py": {
+          "sha256": "ac46666d30d90d5b5d4d686ebab744c07719a49d5fe437d26389f01fcea1ca48",
+          "git_blob": "6496a8ecc67cb24c2b7908583e3eff257a3c73cc"
+        }
+      },
+      "argv": [
+        "python3",
+        "scripts/verify_swapped_ports.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stdout": "PASS swapped ports, 6260 rational cases, 2560 decoded, 2848 opposite-order collisions, 852 ties\n"
+    },
+    "p10": {
+      "repository": "rookinc/thalion",
+      "pinned_commit": "a363794b8e434b4f734b9f29e7a9625d0e6cbd01",
+      "files": {
+        "artifacts/json/bounded_swap_certificate_001.json": {
+          "sha256": "43d43f0839685ca7d2d8ff087aead55a00a0610049628206e84e129cdfb14df2",
+          "git_blob": "afee339c0e706aee386012f8cb45aa49a830f40c"
+        },
+        "docs/BOUNDED_SWAP.md": {
+          "sha256": "02f08ab0053b469a0c9bf630fffc67f62a649c70a47cc3ae7f2c207fde1241a8",
+          "git_blob": "7ae85fb7e1f45c24d933f95c6f3ab6a34d62957a"
+        },
+        "docs/SWAPPED_PORTS.md": {
+          "sha256": "f6335245904cc3a2dbd9e16317eaeed2460e4cb8b9e0ed548b995106e170f3a0",
+          "git_blob": "6273478ce992d19b62bd74c59324724e343fb69f"
+        },
+        "lean/Thalion/BoundedSwap.lean": {
+          "sha256": "1dc279fa578812d9e287e98b9a925f2b6659cb7ee42ac1671adb6860980c55c9",
+          "git_blob": "f3a8121d5e34429d9d5c18ba8ebebcdb5ffbc299"
+        },
+        "scripts/verify_bounded_swap.py": {
+          "sha256": "107811b16b215cfb30f5bb98bd83cf4e47455094673b8fb589b14d8a0f66e86b",
+          "git_blob": "b57f41400159e86108e0817bcdc7c475f2aa196c"
+        }
+      },
+      "argv": [
+        "python3",
+        "scripts/verify_bounded_swap.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stdout": "PASS bounded swap 1680 receipt classifications\n"
+    },
+    "planck": {
+      "repository": "rookinc/thalion",
+      "pinned_commit": "5221a4a656649c868d88b5ea14e1c1c17fc3f162",
+      "files": {
+        "artifacts/json/planck_transducer_001.json": {
+          "sha256": "0e25a495c0425ebabd2d29aa1fec2f1df585c32de92d6f96b418ea8cef71b67d",
+          "git_blob": "90199d907cfd76a06266724351e46cb413ac70f5"
+        },
+        "docs/PLANCK_TRANSDUCER.md": {
+          "sha256": "6d700b8dc869192f898aefe2d72ded82192b387127750fc93c680a2d7cb3d552",
+          "git_blob": "f5362061189f148f8583ecb66536a828a75450e4"
+        },
+        "lean/Thalion/AlternatingClock.lean": {
+          "sha256": "9def600efac9b0211b006ce4738557b2f4a42d1ff966262838a4df647c4008d1",
+          "git_blob": "015ac6d3e8d55d154807a200fc1ba7c5d4d557a7"
+        },
+        "lean/Thalion/PlanckTransducer.lean": {
+          "sha256": "91fb13b9fa922fe2fd14490972c63d24818b151add30e809d25aeb4fad8436f8",
+          "git_blob": "319da809080f8ff0109b4f6d715c81691a783948"
+        },
+        "scripts/explore_planck_transducer.py": {
+          "sha256": "bc3fb4018366190df51f5a2e0c9528213898d7b226127c43b6be83c9f0497b29",
+          "git_blob": "4efb952ebd2f33211d7bb98a9f76e08ee0ed5340"
+        },
+        "scripts/verify_g9000_elapsed.py": {
+          "sha256": "929411f5cac3863762435aac0fa5aef9cccddf45eebfb1dc1a7e41a4746822ec",
+          "git_blob": "7558dec0877460045f1e09b7f44558748cb230e6"
+        },
+        "thalion/__init__.py": {
+          "sha256": "5d1445c7f9b91184c206bf59f726877b2a7f5af0a979dbe4e308f638de030ea2",
+          "git_blob": "393520b5a2dfc11904b290ec32cb687ea57801a6"
+        },
+        "thalion/finite.py": {
+          "sha256": "350bf608c7e636831cc431bd502b35653a81d75009cd61530f5f3f49a1d40ef1",
+          "git_blob": "44a4dd2c08e1677b296e7a74792daa2ace990778"
+        },
+        "verification/data/g9000/orbit19_exact_certificate.json": {
+          "sha256": "f95e81ebfe404b30bcba3c5be7b47d058795577d9dbdc1f035c582cae8ca8b92",
+          "git_blob": "8594edbf5bfde93ca1f59b69bb1127e78db47adf"
+        }
+      },
+      "argv": [
+        "python3",
+        "scripts/explore_planck_transducer.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stdout": "PASS existing transducer: 189000 native digit/readout checks, 9000 zero/twenty aliases, exact rational labels 1/2, 1, 2.\nNative incidence transport replay only; no native coupling-matrix replay or physical Planck calibration.\n"
+    }
+  }
+}

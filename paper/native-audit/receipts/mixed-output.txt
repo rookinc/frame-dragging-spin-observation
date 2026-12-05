@@ -1,0 +1,32 @@
+VERIFICATION: PASS
+SCOPE: reconstructed finite model, not original native-connection replay
+section_count: 12
+edge_count: 60
+triangle_count: 160
+twisted_count: 72
+flat_count: 88
+product_group_order: 48
+cross_factor_comparisons: 48
+group_product_comparisons: 2304
+mixed_rank: 4
+wrong_projector_rank: 6
+factor_algebra_dimensions: [4, 4]
+factor_commutant_dimensions: [4, 4]
+joint_algebra_dimension: 16
+joint_commutant_dimension: 1
+sector_dimensions: [1, 1, 2, 2, 2, 4]
+adjacency_eigenvalues_multiplicities: {'10': 1, '-2': 5, '0': 6}
+closure_incidence_eigenvalues_multiplicities: {'36': 1, '-12': 1, '4': 2, '-6': 4, '-2': 4}
+registration_count: 960
+collision_template_matches: 1
+distinct_graph_compatible_projectors: 160
+registrations_per_projector: 6
+bare_graph_automorphism_count: 46080
+decorated_model_automorphism_count: 48
+projector_stabilizer_count: 288
+constant_zero_fixed_template_matches: 0
+triangle_edge_system_rank: 49
+triangle_edge_system_nullity: 11
+checks_passed: 87
+original_connection_replayed: false
+external_S3_crosswalk_certified: false

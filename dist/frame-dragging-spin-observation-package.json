@@ -1,0 +1,11 @@
+{
+  "reachable_tex_files": 21,
+  "citation_keys": 35,
+  "labels": 19,
+  "graphics": [
+    "figures/slit_screen.png"
+  ],
+  "zip_sha256": "dfb7e16aee3f0527cbd67e375fafbb16ec5083de7fe71ae9f1b61c4a49d10fdf",
+  "files": 161,
+  "status": "passed"
+}

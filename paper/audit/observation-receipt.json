@@ -1,0 +1,8 @@
+{
+  "triangle_symbols": 3,
+  "full_access_symbols": 2,
+  "self_loop": "impossible",
+  "equal_law_success": "1/2",
+  "whole_transcript_success": "1",
+  "overlap_success": "3/4"
+}

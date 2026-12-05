@@ -1,0 +1,84 @@
+\section{A native cyclic coordinate and its exact observation cost}
+\label{sec:native-phase-coordinate}
+
+We can give the comparison equation a concrete source and target. On the
+pinned native spatial carrier $P=\{0,\ldots,29\}\times\{0,\ldots,59\}$,
+a pair represents ordered roots modulo simultaneous application of the native
+deck permutation $a$ (index 326). The twisted exchange is
+$T[x,y]=[c y,x]$, with $c$ the permutation at index 65. Its square is the
+induced operation $B[x,y]=[c x,c y]$. Thus $B$ below acts on pairs. The
+original permutations $a,c$, the induced $B$, and a central history
+operator have distinct domains. The archived incidence certificate and
+\texttt{G9000Geometry} give $T^2=B$, $T^4=1$, and $Bp\ne p$ for every
+pair. There are 450 cycles of length four. This spatial period coexists with
+period twenty for the five-frame machine $F(k,p)=(k+1\bmod 5,Tp)$.
+
+\paragraph{Choose the reference.}
+Within each cycle choose the point $p_0$ with least row-major index $60u+v$.
+For $p=T^k p_0$, $0\leq k<4$, set $\Phi(p)=i^k$. The row order belongs to
+the pinned labelling. A relabelling can change the origin. There are four
+possible choices in each cycle before fixing that convention. The direction
+of $T$ is held fixed. The reference gives the exact identities
+\[
+    \Phi(Tp)=i\Phi(p),\qquad \Phi(Bp)=-\Phi(p).
+\]
+The first is an explicit intertwiner for this generator and its powers.
+It does not assign transports to every graph edge. For any readout $O$ with
+$O(Bp)=O(p)$, the second identity produces two inputs with equal observation
+and opposite requested phase. No image decoder exists. On the first cycle
+the successive pairs are $(0,0),(8,0),(8,8),(0,8)$ and the phase sequence is
+$1,i,-1,-i$. The first and third pairs give the same unordered deck class.
+
+\paragraph{Exactly one supplemental bit.}
+If $O$ has precisely the deck-pair fibers, each fiber contains two phases.
+The high bit of $k$, zero on $0,1$ and one on $2,3$, takes opposite values on
+deck mates. Retaining it alongside $O$ suffices, and the collision rules out a
+singleton supplemental alphabet. This statement requires an encoder with
+access to the labelled phase or a mechanism that supplies the same distinction.
+There is also a sensor that never evaluates the requested phase. Record whether the row index of $p$ is less than that of $Bp$. If the receipt contains the smaller row and that comparison bit, the decoder takes the stored row when the bit is one and its deck mate otherwise. This reconstructs the full labelled pair. An arbitrary readout which merges several deck classes can require more.
+A separate implementation adds a mutable XOR bit to the alternating native
+five-frame walk. The departure color and that bit transform by the registered
+turn $r$ and implement the same quarter-turn action on their four-state
+code. The static per-cycle reference and the mutable register have different
+access requirements.
+
+\paragraph{What the comparison preserves.}
+On states $(v,b)$ of the four-state machine, send $(0,0),(1,0),(0,1),(1,1)$
+to $1,i,-1,-i$. The existing $r$ acts by multiplication by $i$ and its
+reflection $j$ acts by conjugation. Conjugation is real-linear. It does not
+give a one-dimensional complex-linear representation of the entire dihedral
+group. Inversion of $r$ changes every complete state and gives the same
+one-bit visible readout as $r$. For an involutive source generator $h$ any
+map $p$ with $p(hs)=i p(s)$ into the Gaussian integer plane is identically
+zero, since $p(s)=-p(s)$. The cyclic comparison succeeds for $T$ precisely
+because it supplies an order-four action and a reference. None of these
+constructions specifies a complex propagation amplitude, a detection rule,
+an $SU(2)$ action, or a gravitational source law.
+
+\paragraph{How to test other edges.}
+Choose reversible paths $P_x$ from a root source fiber to $F_x$ and $Q_x$
+from a root target fiber to $S_x$. A root map $K$ defines
+$\Phi_x=Q_x K P_x^{-1}$. For any admitted edge with maps $T_e,R_e$,
+\[
+  \Phi_yT_e=R_e\Phi_x
+  \quad\Longleftrightarrow\quad
+  K(P_y^{-1}T_eP_x)=(Q_y^{-1}R_eQ_x)K .
+\]
+The equivalence follows by composing with $Q_y^{-1}$ at the output and $P_x$
+at the input. Testing such comparisons for every generating edge proves
+compatibility for their composites. The equation exposes exactly which native
+actions and target transports are still needed for a larger correspondence.
+
+\paragraph{A closed-path obstruction at a common detector.}
+The coordinate that yields this comparison also limits its optical use. If
+an edge carries the scalar $\Phi(q)/\Phi(p)$, these factors cancel pairwise
+along any composite path. Two paths with the same labelled source and target
+therefore supply the same scalar. Every closed lifted path has unit scalar
+holonomy. For the single-generator native walk this holds for both directions,
+since $T^{-1}=T^3$. A two-step path closes in the deck quotient but lifts from
+$p$ to $Bp$, where the chart has opposite sign. Reading the same unresolved
+quotient label gives no rule for combining amplitudes at its two distinct
+lifts. A predicted interference change requires a coherent identification
+there or another path-dependent transport, interaction, or propagation term.
+\paragraph{Proof dependencies and limits.}
+The repository extensions \texttt{FrameSpinObservation.lean} and \texttt{FrameSpinNative.lean} use Lean 4.16.0 and its bundled libraries. The supplement maps each theorem to its namespace, hypotheses and audited dependencies. Reversible edges and their inverse laws, the existing signed-incidence table, and the specified readout are explicit inputs. Supplemental-alphabet existence can use classical choice. The integer-mass support proof applies also to indicators of positive support, so it does not require a rational probability law in the experimental application. The finite stochastic optimal-success formula, the complex Hilbert-space expansion, the native permutation and matrix computations, and the Kerr calculation have separate mathematical proofs or executable checks. They are not presented as Lean theorems. No quantum or gravitational premise is introduced as a Lean axiom.

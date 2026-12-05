@@ -1,0 +1,5 @@
+'Thalion.SpatialPhaseCorollaries.common_lifted_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thalion.SpatialPhaseCorollaries.lifted_loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thalion.SpatialPhaseCorollaries.projected_two_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thalion.SpatialPhaseCorollaries.rank_bit_flips' depends on axioms: [propext, Quot.sound]
+'Thalion.SpatialPhaseCorollaries.row_bit_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]

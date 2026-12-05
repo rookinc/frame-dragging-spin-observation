@@ -1,0 +1,25 @@
+{
+  "artifact_id": "bounded_swap_certificate_001",
+  "cases": 1680,
+  "checker_sha256": "107811b16b215cfb30f5bb98bd83cf4e47455094673b8fb589b14d8a0f66e86b",
+  "deadline": [
+    0,
+    6
+  ],
+  "epsilon": [
+    0,
+    4
+  ],
+  "flag_patterns": 16,
+  "gap_floor": [
+    1,
+    3
+  ],
+  "lean_sha256": "1dc279fa578812d9e287e98b9a925f2b6659cb7ee42ac1671adb6860980c55c9",
+  "outcomes_sha256": "3bfcbf156807070964f9092469ee9a03806836418d718579a88f6fa45850996f",
+  "row_order": [
+    "plus earlier",
+    "minus earlier",
+    "tie"
+  ]
+}

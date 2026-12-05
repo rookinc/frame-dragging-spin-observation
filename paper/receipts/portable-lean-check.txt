@@ -1,0 +1,14 @@
+info: frameSpinCheck: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+Lean (version 4.16.0, x86_64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+✔ [2/11] Built Thalion.G9000OrbitData
+✔ [3/11] Built Thalion.Distinction
+✔ [4/11] Built Thalion.Encounter
+✔ [5/11] Built Thalion.AlternatingClock
+✔ [6/11] Built Thalion.G9000Geometry
+✔ [7/11] Built Thalion.G9000Clock
+✔ [8/11] Built Thalion.FrameSpinObservation
+✔ [9/11] Built Thalion.FrameSpinNative
+✔ [10/11] Built Thalion
+Build completed successfully.
+New extension, 105 safe declarations audited.

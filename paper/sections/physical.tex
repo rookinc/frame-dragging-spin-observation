@@ -1,0 +1,48 @@
+\section{What would identify a rotating source or a physical spin?}
+\label{sec:physical}
+
+\subsection{One clock and a guided circular route}
+
+Consider two pulses emitted at the same event, guided in opposite directions around a stationary, reciprocal, evacuated circular path. A clock attached to the guide at the emitter compares the two returns. This idealization neglects mirror delays, dispersion and backscatter. It needs no synchronization of remote clocks. Write $+$ for increasing azimuth in a fixed orientation, and choose $t$ in seconds in a stationary chart adapted to the guide. Along the circle write
+\[
+ ds^2=A\,dt^2+2B\,dt\,d\phi+C\,d\phi^2,
+ \qquad A<0,\quad C>0.
+\]
+The coefficients are constant on the circle. Solving the null quadratic and taking the future root gives $dt=(-B/A)d\phi+(\sqrt{B^2-AC}/(-A))|d\phi|$. The even term cancels between the routes. The coordinate and clock differences are therefore
+\[
+ \Delta t=t_+-t_-=-4\pi B/A,\qquad
+ y=\Delta\tau=\sqrt{-A}\,\Delta t/c=4\pi B/(c\sqrt{-A}).
+\]
+These equations specialize the stationary Sagnac integral of Costa and Nat\'ario \cite{costa2021}, Sec.~2.1. The pulses are constrained to a guide. Freely orbiting test masses obey a different equation.
+
+Prescribe the exterior Kerr metric in Boyer--Lindquist coordinates with source mass $M$, signed axial angular momentum $J$, and a guide held at fixed equatorial coordinate radius $r>2GM/c^2$ and fixed azimuth relative to infinity. This is an accelerated apparatus. Set $f=1-2GM/(c^2r)$. The equatorial coefficients needed for this observer are $A=-c^2 f$ and $B=-2GJ/(c^2r)$. The resulting signed proper delay is
+\begin{equation}
+ y_K(J)=-\frac{8\pi GJ}{c^4r\sqrt f}.
+ \label{eq:clockspin}
+\end{equation}
+In this prescribed geometry it is exact. Its leading weak-field value is $-8\pi GJ/(c^4r)$. Here $GJ/(c^4r)$ has units of seconds. To apply the formula to a material source requires a justified exterior approximation, including bounds on multipoles and other nonreciprocal delays. A clock comparison alone does not supply the radius convention or angular momentum.
+
+With orientation fixed, source reversal $J\mapsto-J$ flips $y_K$ and $J=0$ yields zero for this static apparatus. Reversing the oriented route reverses the sign of its odd integral. Exchanging the route labels changes the reported sign without changing either return event. Steering the pulses through different physical ports is a separate intervention. If the apparatus rotates at angular rate $\Omega$ relative to the given chart, use $\phi'=\phi-\Omega t$ and the new worldline $\phi'=\mathrm{const}$. Its coefficients are $A'=A+2\Omega B+\Omega^2 C$, $B'=B+\Omega C$. Timelikeness requires $A'<0$. A passive rewrite of the original static worldline leaves its proper-time readings unchanged.
+
+\paragraph{An exact collision on the signed-delay record.}
+Even when $M$ and $r$ are fixed, a zero-spin Schwarzschild source and a moving apparatus can give the same $y$. For that second history
+\[
+ y_0(\Omega)=\frac{4\pi r^2\Omega}{c^2\sqrt{f-(r\Omega/c)^2}} .
+\]
+For any real target $y$ let $k=yc/(4\pi r)$ and set $r\Omega/c=\sqrt f\, k/\sqrt{1+k^2}$. This timelike worldline gives $y_0(\Omega)=y$. Taking $y=y_K(J)\ne0$ produces opposite answers to the question of source spin on the same signed-delay observation, including the same $M$ and $r$ if supplied. Taking $M=0$ in the rotating-apparatus formula also recovers the ordinary flat-spacetime Sagnac effect. The collision concerns a contract retaining the signed delay. A fuller record may include independent inertial tracking of the guide, the separate absolute return times or other metric measurements. The proof makes no claim of equality of such records.
+
+For scale, prescribe $M=2.0\times10^{30}\,\mathrm{kg}$, $J=10^{41}\,\mathrm{kg\,m^2\,s^{-1}}$, $r=10^7\,\mathrm m$, $c=299792458\,\mathrm{m\,s^{-1}}$, and $G=6.67430\times10^{-11}\,\mathrm{m^3\,kg^{-1}\,s^{-2}}$ independently of the output. Equation~\eqref{eq:clockspin} gives $y_K\simeq-2.08\,\mathrm{ns}$. An apparatus rotating near $-1.49\times10^{-7}\,\mathrm{rad\,s^{-1}}$ around the zero-spin source has the same delay. These illustrative SI inputs describe no actual instrument at that radius. In an experiment the mass, geometry, attitude, angular rate, write latency and propagation asymmetries would require calibration and uncertainties. At fixed $M,r$, an absolute delay uncertainty $u$ contributes $c^4r\sqrt f\,u/(8\pi G)$ to the uncertainty of an inferred $J$ under the static Kerr model.
+
+The directional latch can receive tick encodings of these arrivals only after a clock origin, tick length, quantization rule, write delays and routing have been specified. A one-port receipt can certify an order under the timing hypotheses. It carries no general magnitude estimate. A measured $y$ with the static Kerr contract determines $J=-yc^4r\sqrt f/(8\pi G)$. The identification is conditional on that contract and on exclusion or independent measurement of nuisance delays. Numerical equality with a chosen Thalion delay supplies no law from native transport to $J$.
+
+\subsection{Different records in three physical experiments}
+
+In a spin-$1/2$ model the internal state is a positive trace-one operator $\rho$ on $\mathbb C^2$. A preparation specifies $\rho$. An active rotation through $\theta$ about the unit vector $\mathbf n$ is represented by $U=\exp[-i\theta\,\mathbf n\cdot\boldsymbol\sigma/2]$. A calibrated ideal analyzer along the unit vector $\mathbf m$ returns $b=\pm1$ with probability $\operatorname{tr}(U\rho U^\dagger P_b)$, where $P_b=(I+b\mathbf m\cdot\boldsymbol\sigma)/2$ and $\boldsymbol\sigma$ is the Pauli triple. Changing the basis of every component consistently leaves these probabilities invariant. At $2\pi$, $U=-I$ leaves $\rho$ unchanged. Rotating only one arm in a coherent interferometer introduces a relative sign in its amplitude. Werner and colleagues \cite{werner1975} observed this comparison through neutron precession in a magnetic field. Source angular momentum, a neutron's intrinsic spin, the magnetic interaction and the orientation of a detector have separate experimental roles. A discrete internal sign could enter this equation only through a specified representation, a preparation, a controlled coupling and a readout.
+
+Brady and Haldar \cite{brady2021} calculate coincidence probabilities for interfering photons with specified propagation in a classical spacetime. For identical Gaussian packets, a balanced splitter, calibrated relative delay $s$, fixed visibility $0<V\le1$ and inverse time scale $\sigma>0$, their model has
+\[
+ p_c(s)=\tfrac12[1-V\exp(-\sigma^2s^2/2)] .
+\]
+A single zero-bias setting produces identical Bernoulli laws for the two signs of $s$, as do any fixed number of independent repetitions at that setting. A known relative bias $b\ne0$ yields distinct laws for $s$ and $-s$ when $s\ne0$, since $(b+s)^2-(b-s)^2=4bs$. This separates a specified pair at the ensemble level. The two settings with biases $0$ and $b$ identify any finite signed delay from their exact probabilities when $V$ and $\sigma$ are known, by recovering both squares and subtracting them. Counting noise, bandwidth, clock calibration and nonidentical packets affect an actual estimate. This is a two-photon model with a coincidence readout. The flat-space double-slit intensity in this paper requires neither source spin nor a coincidence detector.
+
+Gravity Probe B measured orbital gyroscope drift with a guide-star reference \cite{everitt2011}. That observation probes a different frame-dragging effect. The electromagnetic relative phase for a charged particle in the Aharonov--Bohm analysis \cite{aharonov1959} likewise depends on a specified coupling and apparatus. None of these experiments tests whether a native edge implements the proposed transport on physical states. An implementable comparison needs an independently specified source-to-edge coupling, a physical reference, and a preparation and readout model that predicts the measured distribution before comparison with data.

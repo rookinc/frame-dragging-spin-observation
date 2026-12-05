@@ -1,0 +1,21 @@
+{
+  "audit": "NRR-043",
+  "status": "spatial_quarter_turn_intertwiner",
+  "seed": [
+    0,
+    0
+  ],
+  "K_order": 240,
+  "lift_rank": 8,
+  "lift_norm": 0.08322055207870327,
+  "lift_smallest_singular_value": 0.029422908354469646,
+  "F_intertwining_max_abs": 0.0,
+  "K_covariance_max_abs": 5.204170427930421e-18,
+  "odd_history_max_abs": 0.0,
+  "Q2_plus_identity_max_abs": 0.0,
+  "Q10_plus_identity_max_abs": 0.0,
+  "Q20_minus_identity_max_abs": 0.0,
+  "constitutive_bilinear_input_lift_tested": false,
+  "canonical_seed_tested": false,
+  "tolerance": 1e-08
+}

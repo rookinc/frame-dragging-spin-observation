@@ -1,0 +1,247 @@
+\section{Native transport and the phase lost at an endpoint}
+\label{sec:native}
+
+Give every directed edge $e:x\to y$ of a graph a bijection
+$T_e:F_x\to F_y$ and require $T_{\bar e}=T_e^{-1}$. Compose successive
+maps from right to left. Reversing a path reverses their order and
+inverts each one. Thus $H_{\gamma^{-1}}=H_\gamma^{-1}$ for a loop at
+$x$. Applying the bijection $H=H_\gamma$ gives
+\[
+ Hs\ne H^{-1}s\quad\Longleftrightarrow\quad H^2s\ne s .
+\]
+An endpoint readout $o_x$ still has to separate $Hs$ from $H^{-1}s$.
+For example, the Euclidean norm identifies them for any isometry.
+A path-dependent receipt can retain order even if the endpoints agree.
+
+\paragraph{The native cover.}
+The native deck permutations $a,b,ab$ of $G_{60}$ are fixed-point-free
+commuting involutions. Their fifteen four-vertex orbits give
+$G_{15}\simeq L(\mathrm{Petersen})$ \cite[Theorems 3.2 and 4.2]{nativeklein}.
+A chosen representative in each fiber gives a $V_4$ voltage on every
+quotient edge. Changing representatives conjugates closed-loop transport
+at its base point, with no change to the voltage in this abelian group.
+For the specified native cover every loop and its reverse end at the
+same lifted point from the same start. A fresh lift from the edge list
+reproduces the ten trivial triangles, absence of quadrangles and twelve
+pentagons (six with $b$, six with $ab$). Each pentagon lifts to two
+ten-cycles. The richer action and its history extractor are separate
+constructions. In particular, the quadratic twist register and the
+integer winding in the September lock candidate belong to different
+domains \cite[Secs.~5, 7 and 19--20]{coverlock}. The source distinguishes
+the square of a finite actor from the cycle extracted from its receipt.
+
+\paragraph{Testing a correspondence.}
+On a connected graph let $R_e$ be bijections in a second system. Prescribe
+a comparison $P$ from the first base fiber to the second. A family
+$\Phi$ extending $P$ with $\Phi_y T_e=R_e\Phi_x$ exists precisely if
+$P T_\gamma=R_\gamma P$ for every loop based at the chosen root.
+Necessity follows by composition. For sufficiency, choose a path
+$p$ from the root to $x$ and set $\Phi_x=R_p P T_p^{-1}$. For any
+second path $q$, the loop $q^{-1}p$ gives the same map. Concatenation
+gives the edge identity. On a finite graph use tree paths to define
+$\Phi_x$ and check one orientation of each remaining edge. Injectivity
+or isometry has to be requested of $P$ and, for the latter, the
+transports must be isometries. For linear maps the zero solution always
+passes a bare intertwining equation.
+
+\subsection{A phase character on the native group}
+\label{sec:nativephase}
+Let $G^+$ denote the 240 flip-zero actors in the published sixty-point
+permutation certificate, using the coordinates $(\sigma,k,f)$ of the
+September phase paper \cite[Secs.~4--8 and App.~A]{nativephase}.
+Here $f=0$, $\sigma\in S_5$, and $k\in\mathbb Z/4$ has parity
+$\operatorname{sgn}(\sigma)$ in additive notation. The character
+$\chi(g)=i^{k(g)}$ has kernel $A_5$; the other primitive orientation
+is its complex conjugate. The commutator subgroup of $G^+$ is $A_5$.
+On the full 480-actor group, flip-one elements act on the phase plane
+by conjugation followed by rotation. In particular the residual
+$\rho_1=g_*^2$ has sign $-1$ in both primitive orientations. The
+source realizes $D_*=\langle s_*,t_*\rangle$ with $g_*=s_*t_*$
+and $\langle D_*,a_{\rm deck}\rangle\simeq D_8\times C_2$.
+Matching the history presentation still uses its inherited kernel-$a$
+identification. The phase plane identifies distinct native actors
+$\rho_1$ and $a_{\rm deck}$ in that comparison. In the extension by
+an integer $N\equiv k\pmod4$, $(\rho_1,2)^2=(1,4)$ retains a full
+turn; different resolved words may have the same finite endpoint.
+The integer increment uses an orientation convention. It supplies
+neither a clock nor an action in physical units.
+
+\paragraph{Theorem (exact phase completion on the sixty-point action).}
+Fix a start $x$ and admit every net actor $g\in G^+$. Then
+\[
+       g\longmapsto (gx,k(g))
+       \quad\text{is a bijection from }G^+\text{ onto }
+       V(G_{60})\times\mathbb Z/4 .
+       \label{eq:phasecompletion}
+\]
+Thus every observed endpoint is compatible with each of the four
+primitive phases, once each. Even a receipt of both start and endpoint
+cannot recover $\chi(g)$. Exactly four supplemental symbols (two
+fixed-width bits) suffice and are necessary when the encoder can read the
+net actor or accumulate $k$. They also recover the net actor at fixed
+start. Arbitrary words representing that actor need additional evidence
+for their winding or order.
+
+\emph{Proof.} In Audit 044 coordinates the stabilizer at vertex zero
+contains the following actors. Every entry fixes the same vertex.
+\begin{center}
+\begin{tabular}{lrrrr}
+certificate index & 0 & 3 & 2 & 5\\
+$k$               & 0 & 1 & 2 & 3\\
+$\chi$           & 1 & $i$ & $-1$ & $-i$
+\end{tabular}
+\end{center}
+The supplied permutations give orbit size 60, hence stabilizer size
+four. Conjugacy gives the same four character values on every point
+stabilizer because $k$ is an abelian quotient. For every $y$ pick $t$
+with $tx=y$. The four net actors with endpoint $y$ are the coset
+$t\operatorname{Stab}(x)$, and adding $k(t)$ permutes their four
+residues. This proves the bijection and the lower bound by collision.
+Our independent integer replay checks all 14,400 start--end--residue
+cells and all 57,600 products in $G^+$. The original source verifier
+also passes all 230,400 products of its 480 actors.
+
+\paragraph{Which intertwiner exists?}
+For the point action, a candidate $P:V(G_{60})\to\mathbb C$ obeying
+$P(gx)=\chi(g)P(x)$ must vanish. Already index 3 gives $P(0)=iP(0)$.
+On the completed carrier, the action
+$h(y,r)=(hy,r+k(h))$ has the exact observable
+$P(y,r)=i^r$ with $P(h(y,r))=\chi(h)P(y,r)$. At a chosen origin the
+completed action is the left regular action of $G^+$. This is an exact
+native comparison on retained group data. Whether a specified encounter
+accesses its increment and coherently transfers it to an arm of a
+detector is a further construction. The test concerns this action on
+sixty labels. A different graph connection or a restricted set of
+admitted actors changes the question. For example, compare an identity
+arm with an arm applying one of indices $0,3,2,5$ at vertex zero.
+The two point endpoints coincide in every case. If each arm also
+carries the character, equal coherent weights $a_L=a_R=1$ and a
+squared-norm detector predict $4,2,0,2$ respectively. A second
+reference shifted by a quarter-turn separates the two imaginary-phase
+alternatives as in Section~\ref{sec:coherent}. The finite data fix the
+four relative character values for this test. They do not determine
+arm weights, a position-dependent propagator, or which occurrence
+prepares the branches.
+
+\subsection{A comparison between two finite spatial descriptions}
+The preceding obstruction coexists with an invertible native comparison
+between two coordinate systems on $G_{1800}$. In the selected
+Audit~040 registrations with image axes $(ab,a,b)$, write $h$ for the
+order-five frame transport, $m$ for Audit~013's relabeling, and $q_j$
+for the pair quotient in frame $j$. In fixed native coordinates, put
+$[x,y]_a=\{(x,y),(ax,ay)\}$. The map
+\[
+   \Phi_j(q_j(x,y))=[m h^{-j}x,m h^{-j}y]_a
+\]
+respects both representatives because $m h^{-j}$ conjugates the frame
+deck to $a$. It is bijective and sends the quotient edges to the native
+quotient edges. If $U_j$ is the transport of both coordinates by $h$,
+then $\Phi_{j+1}U_j=\Phi_j$, including the wrap from frame 4.
+The within-frame turn is carried to
+$T[x,y]_a=[ab\,y,x]_a=[by,ax]_a$. The transported turn on the full
+carrier is $F(j,z)=(j+1\bmod5,Tz)$. We reran the independent integer
+crosswalk \cite{trc014} for all four registrations, checking in total
+twenty frame graphs with 1,800 vertices and 7,200 edges each. $F$ has
+450 cycles of length 20. The separately replayed NRR-043 rank-eight
+linear embedding of paired flux coordinates into functions on this
+carrier uses numerical rank selection (tolerance $10^{-8}$). Its
+seed is $(0,0)$; its smallest retained singular value is about
+$0.02942$. Neither construction specifies a spacetime connection.
+
+\paragraph{The decorated mixed sector.}
+In the twelve-section $S_3\times D_8$ closure model,
+$E\otimes W$ is the unique mixed irreducible of real dimension four.
+Its factor algebras $M_2(\mathbb R)\otimes I$ and
+$I\otimes M_2(\mathbb R)$ are real mutual commutants. The triality
+structure yields a pair $\{J,-J\}$ with $J^2=-I$ exchanged by odd
+sheet permutations \cite[Theorem 5.2 and Prop.~6.1]{mixedtriality}.
+This uses a decorated section registration. The graph alone has 960
+eligible registrations and 160 candidate projectors. Our replay checks
+the registered collision model, leaving its original connection
+reconstruction as an inherited premise. The complex two-space obtained
+by choosing $J$ does not supply a native action of spacetime rotations
+or a spin analyzer. A proposed quaternion action must pass the
+generator and readout tests in Section~\ref{sec:quat}.
+
+\section{What an oriented flux measurement retains}
+\label{sec:nativeflux}
+In the oriented-edge Euclidean metric, the signed, face-tagged orbit-19
+kernel gives $D=P_C K_{19}(P_U\otimes P_V)$ restricted to the
+two six-dimensional harmonic sectors. Write $\mathcal F$ for its
+four-dimensional coexact target. The rational projector denominators
+are $160,60,60$ for $P_U,P_V,P_C$ in these edge coordinates. The face
+label in the kernel is an unsigned context tag. We rebuilt the certificate byte-for-byte from six pinned Git blobs. The
+integer verifier gives $DD^*=(3/16)I_{\mathcal F}$ and
+$\|D\|_F^2=3/4$. Thus the kernel in $U\otimes V$ has dimension 32,
+the four nonzero singular values equal $\sqrt3/4$, and the responding
+projector is $(16/3)D^*D$. Known nonzero scaling preserves observation
+fibers \cite[Theorems 1--2 and Props.~1, 8--9]{fourflux}. The
+paired-register $Q(c,d)=(d,-c)$ preserves separations of jointly
+transported records. These statements supply no encounter selection
+rule or physical energy calibration. In this target the literal deck
+actions of indices 124 ($b$) and 65 ($ab$) both equal $-I$; index 326
+($a$) equals $I$. No flux-only readout distinguishes the first two
+actors on the same preparation.
+
+The November synthesis gives a reference-relative half-turn with a
+$2+2$ flux eigenspace split, an eight-step private-state return and a
+four-step visible return for its declared controller. Its Sec.~7
+certifies spanning by four product responses while leaving the specific
+half-turn matrix in that source basis uncomputed
+\cite{becomingsynth}. The later Thalion specification uses another
+marked history action and a held receiver frame \cite{thalionspec}.
+A product witness for that construction and the examples below do not
+identify every earlier half-turn or provide an autonomous physical
+preparation.
+
+\paragraph{Three different preparations.}
+For the lift-order test take $u=P_U e_0$, $v=P_V e_1$, prepare
+$v\otimes u$ and admit both orders of factor exchange and twisting
+the first factor by $ab$. The orbit-19 outputs have oriented edge~6
+equal to $\pm1/1920$ with squared norm $23/153600$
+\cite{fluxpackages}. Norm-only observation loses the control choice.
+This is a prepared ordered field. A point on a spatial orbit is a
+different input. Starting from vertex 848 the archived NRR-043 rows
+are zero along all twenty forward steps because its seed support is
+confined to the diagonal and twisted diagonal, absent on this orbit.
+A different prescribed spatial field, the projected oriented edge of
+an adjacent pair and zero elsewhere, yields edge~0 equal to
+$+1/30,-1/30$ at steps 5 and 15 from 848, both with squared norm
+$1/30$. The positive and negative results refer to different detectors.
+
+\paragraph{The vertex-8 calibration.}
+At vertex 8, order the two roots by the inverse spatial exchange at the
+terminal pair. For each orbit-19 tag, count first-edge endpoints in
+distance shell 1 of the first root, second-edge endpoints in shell 2
+of the second root, multiply the counts and their two input
+face-incidence signs, sum, and project on $U\otimes V$. The certified
+signed kernel is then applied. This admitted rule was selected in a shell
+search. The eight-element stabilizer fixes a one-dimensional flux
+space: its averaged projector on the target equals $f f^*/\|f\|^2$.
+The ordered rules $(1,2)$ and $(2,1)$ produce distinct rank-one
+tensors. Their responses obey $f=f_{12}$, $f_{21}=-2f$, with
+$f[6]=1/1920$, $\|f\|^2=1/15360$, and $\|f_{21}\|^2=1/3840$.
+Invariance singles out a line, while the rule and detector convention
+supply its orientation \cite{fluxpackages}.
+
+Let $b=0,1$ select the two rules. Positively rescale the second
+response by $1/2$. Let $t=0,1$ select 5 or 15 forward steps from
+vertex~8 (terminal IDs 0 and 488, both in frame zero). Under the
+inverse-exchange readout the complete normalized flux is
+$z=(-1)^{b+t} f$. Thus $(b,t)=(0,0),(1,1)$ give the same whole
+flux $f$ and different durations. Exactly one supplement bit is
+necessary and sufficient when only this flux and frame were retained.
+With $b$, decode $t=\mathbf1[z[6]<0]\mathbin{\oplus} b$. Recording
+the terminal spatial ID itself also separates these durations.
+
+A later native-reference construction uses signed shell-1 incidence
+at the first ordered root and unsigned shell-3 incidence at the
+second. The projected product gives $w=(-1)^t32 f$ at these two
+endpoints. Hence $\langle z,w\rangle=(-1)^b/480$ and the ordered
+readout of this pairing and edge~6 recovers $t$. This test adds a
+terminal-geometry reference to the apparatus. A separate all-cycles
+extension admits a spatial-class bit on departure, updates one latch
+by XOR, and reads it with terminal class; the replay checks both
+durations at every one of the 9,000 starts. Both constructions require
+access to their named inputs. Neither is implied by retaining a flux
+magnitude.

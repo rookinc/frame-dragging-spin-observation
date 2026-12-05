@@ -1,0 +1,100 @@
+{
+  "phase_order": [
+    "1",
+    "i",
+    "-1",
+    "-i"
+  ],
+  "J_1": [
+    4,
+    2,
+    0,
+    2
+  ],
+  "J_i": [
+    2,
+    4,
+    2,
+    0
+  ],
+  "J_1_plus_2i": [
+    8,
+    10,
+    4,
+    2
+  ],
+  "paired_plus_prob_independent": [
+    "1/2",
+    "1/2",
+    "0",
+    "0"
+  ],
+  "q8_order": 8,
+  "q8_scalar_characters": [
+    {
+      "image_A": [
+        1,
+        0
+      ],
+      "image_B": [
+        1,
+        0
+      ],
+      "image_central_minus_one": [
+        1,
+        0
+      ]
+    },
+    {
+      "image_A": [
+        1,
+        0
+      ],
+      "image_B": [
+        -1,
+        0
+      ],
+      "image_central_minus_one": [
+        1,
+        0
+      ]
+    },
+    {
+      "image_A": [
+        -1,
+        0
+      ],
+      "image_B": [
+        1,
+        0
+      ],
+      "image_central_minus_one": [
+        1,
+        0
+      ]
+    },
+    {
+      "image_A": [
+        -1,
+        0
+      ],
+      "image_B": [
+        -1,
+        0
+      ],
+      "image_central_minus_one": [
+        1,
+        0
+      ]
+    }
+  ],
+  "common_basis_two_path_checks": 4096,
+  "integral_norm_collision": [
+    1,
+    1
+  ],
+  "reference_plus_minus_sign": [
+    4,
+    0
+  ]
+}

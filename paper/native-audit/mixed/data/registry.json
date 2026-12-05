@@ -1,0 +1,20 @@
+{
+  "source": "Finite Relational Mechanics on AT4val[60,6], v2 lock-candidate manuscript, section 10.2, displayed twelve-section registry",
+  "source_file": "finite_relational_mechanics_v2_lock_candidate_overleaf__1_(2).pdf",
+  "square_convention": "(0,0)->0, (1,0)->1, (1,1)->2, (0,1)->3; antipode q->q+2 mod4",
+  "provenance_boundary": "Transcribed displayed registry, not a raw export of native audit192",
+  "rows": [
+    {"section":0,"sheet":0,"square_cyclic":0},
+    {"section":1,"sheet":0,"square_cyclic":2},
+    {"section":2,"sheet":1,"square_cyclic":2},
+    {"section":3,"sheet":0,"square_cyclic":1},
+    {"section":4,"sheet":1,"square_cyclic":0},
+    {"section":5,"sheet":0,"square_cyclic":3},
+    {"section":6,"sheet":2,"square_cyclic":1},
+    {"section":7,"sheet":2,"square_cyclic":2},
+    {"section":8,"sheet":2,"square_cyclic":0},
+    {"section":9,"sheet":2,"square_cyclic":3},
+    {"section":10,"sheet":1,"square_cyclic":1},
+    {"section":11,"sheet":1,"square_cyclic":3}
+  ]
+}

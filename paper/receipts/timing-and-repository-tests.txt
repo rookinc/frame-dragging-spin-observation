@@ -1,0 +1,7 @@
+PASS bounded swap 1680 receipt classifications
+PASS existing transducer: 189000 native digit/readout checks, 9000 zero/twenty aliases, exact rational labels 1/2, 1, 2.
+Native incidence transport replay only; no native coupling-matrix replay or physical Planck calibration.
+----------------------------------------------------------------------
+Ran 82 tests in 10.490s
+
+OK

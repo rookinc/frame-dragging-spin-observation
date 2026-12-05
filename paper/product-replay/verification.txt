@@ -1,0 +1,1 @@
+PASS {'g': 0, 'alpha': 1, 'sigma': -1, 'nonzero': True} 1/61440 {'cache_to_npz_vertices_and_full_signed_actions': 480, 'cache_to_npz_to_orbit19_selected': [[0, 0, 0], [3, 3, 3], [325, 325, 325], [2, 2, 2], [326, 326, 326]]}

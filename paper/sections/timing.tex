@@ -1,0 +1,27 @@
+\section{What the detector clocks establish}\label{sec:timing}
+Let a detector retain one persistent flag at each of two distinguishable ports. A read at elapsed deadline $D$ includes a registration at $D$. The clock origin, initial routing and run numbers are part of the apparatus. In a single run $t_+,t_-$ denote \emph{registration} times. With successful writes and no resets within the run, exactly one flag is set if and only if
+\[
+     \min(t_+,t_-)\le D<\max(t_+,t_-).
+\]
+The interval is empty at a tie. With both assignments of a fixed strict pair to the named directions and both wirings admitted, one decoder works exactly when the deadline is in this interval, the retained flags distinguish the two one-hit ports, and the wiring record distinguishes the two assignments \cite{ThalionPulse}. The last condition costs one reusable setup bit if the wiring is unknown and stable. Fixed known wiring may be built into the decoder.
+
+For example, at $D=1/4$, times $(1/8,3/8)$ with plus on A give flags $10$. Reversing the times and wiring also gives $10$, with the opposite sign of $t_+-t_-$. Reversing just the times keeps the hit count at one. Thus a reference pulse can settle the wiring question, while retaining just the count still loses which port fired. If physical arrivals are $p,m$ and their write delays are $2,0$ ticks, respectively, choosing $p=1,m=2$ gives registration times $3,2$. An order of completed writes can reverse an order of arrivals.
+
+\subsection{A physical exchange of routes}
+Reset the latches between runs, keep each nonnegative write delay attached to its physical port, and repeat the same pre-write arrivals relative to the trigger. Use known routing with plus on A first and on B second, and read at the same elapsed $D$. Write $a,b$ for the A and B delays. The ordered registration times at $(A,B)$ are $(p+a,m+b)$ and $(m+a,p+b)$. A changed A flag, for example $1\to0$, supplies $p+a\le D<m+a$ and hence $p<m$. The B comparison uses the opposite routing. For $e=\min(p,m)<l=\max(p,m)$ the union
+\[
+     [e+a,l+a)\ \cup\ [e+b,l+b)
+\]
+is exactly the set of deadlines yielding a changed port. Outside the union the two reads coincide. For such a deadline reversing the assignments of the strict arrivals exchanges two identical reads and preserves the entire four-flag record \cite{ThalionSwap}. A mere change of port names changes neither physical schedule.
+
+Take $(p,m,a,b)=(1,2,2,0)$. At $D=1,2,3$ the records are respectively $00\to01$, $01\to01$, and $11\to01$. At $D=2$ even two one-hit reads fit both strict orders, with the same delays. For a tie the repeatable strict decoder abstains. With \emph{known} response maps and $D$, a repeated pair certifies a tie precisely when the pair of thresholds isolates one admissible instant. On nonnegative integer ticks, $a=1,b=0,D=1$ makes $01\to01$ force $p=m=1$. Changing that side information changes the observation contract.
+
+\subsection{What survives a common interrun shift}
+Now admit integer arrivals with nonnegative times, and add the same signed shift $s$, $|s|\le\varepsilon$, to both arrivals in run two. Keep the public routing and deadline and the fixed, possibly unequal, physical-port delays. If \emph{every admissible history} has gap at least $G>0$, every attainable changed-port receipt certifies the strict order uniformly, over all such histories and deadlines, if and only if $\varepsilon\le G$ \cite{ThalionDrift,CaveRecovery}. With plus earlier by $g\ge G$, the arrival changes at A and B are $g+s$ and $s-g$. At equality a transition can disappear, and any surviving change retains its order. The theorem gives no guarantee of seeing a change at a chosen deadline.
+
+For sharpness take $0<g=G<\varepsilon$, $D=g$, delays $(0,g+1)$ and $s=+\varepsilon$. First arrivals $(g,2g)$ and $(g,0)$ yield $10\to00$ in both worlds, even if $s$, the delays and $g$ are disclosed. Some receipts remain decisive above this margin. If ties are possible and $\varepsilon\ge1$, the only attainable patterns certifying a \emph{strict} sign with unknown delays are $10\to01$ (plus earlier) and $01\to10$ (minus earlier). For the former, $p<m+s$ and $p+s<m$, so $m-p>|s|$. Determining which deadlines guarantee this receipt for every shift is a different calculation. For plus earlier at $x$ with gap $g$, the exact interval under this tie-admitting model is
+\[
+ \max(x+a,\,x+\varepsilon+b)\le D<
+ \min\big(\max(0,x-\varepsilon)+g+a,\,x+g+b\big).
+\]
+Each boundary is obtained by taking the extremal allowed time of a required or forbidden write. The sign classifier estimates no delay magnitude and attributes no cause.

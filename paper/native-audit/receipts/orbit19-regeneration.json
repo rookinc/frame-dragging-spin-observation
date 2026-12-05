@@ -1,0 +1,9 @@
+{
+  "source_commit": "36d83d8a3a6a74a46a9f9a4bbd5c17d204d1e0c1",
+  "six_input_blobs_verified": true,
+  "archived_sha256": "f95e81ebfe404b30bcba3c5be7b47d058795577d9dbdc1f035c582cae8ca8b92",
+  "regenerated_sha256": "f95e81ebfe404b30bcba3c5be7b47d058795577d9dbdc1f035c582cae8ca8b92",
+  "differing_fields": [],
+  "exact_arrays_identical": true,
+  "independent_exact_checks": 37
+}

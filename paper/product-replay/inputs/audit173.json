@@ -1,0 +1,232 @@
+{
+  "H16_reconstruction": {
+    "D8_V4_subgroups": [
+      [
+        0,
+        2,
+        320,
+        322
+      ],
+      [
+        0,
+        2,
+        323,
+        325
+      ]
+    ],
+    "D8_center_indices": [
+      0,
+      2
+    ],
+    "D8_order": 8,
+    "D8_order_profile": {
+      "1": 1,
+      "2": 5,
+      "4": 2
+    },
+    "Gamma_order": 16,
+    "r_squared_index": 2
+  },
+  "artifact_id": "xi_native_v4_d8_gamma16_expansion_173",
+  "boundary": {
+    "24_over_6_to_4_refiner_S4_interpretation": false,
+    "caprice_measure_defined": false,
+    "native_4_to_8": true,
+    "native_8_to_24": false,
+    "native_marked_8_to_16": true,
+    "physical_interpretation": false
+  },
+  "checks": {
+    "A021_D8_exact_order_profile": true,
+    "A021_D8_order8": true,
+    "A021_V4_index2_in_D8": true,
+    "A021_axis_swap_exact": true,
+    "A021_center_order2": true,
+    "A021_passed": true,
+    "A021_translation_subgroup_is_native_normal_V4": true,
+    "Aut_G60_order_480": true,
+    "H16_D8_center_order2": true,
+    "H16_D8_has_two_V4_subgroups": true,
+    "H16_D8_order_profile": true,
+    "H16_D8_presentation": true,
+    "H16_Gamma_order16": true,
+    "H16_constant_history_kernel_is_a": true,
+    "H16_internal_D8_times_C2": true,
+    "H16_r_squared_is_nontrivial_center": true,
+    "H16_reconstructed_D8_order8": true,
+    "H16_z_centralizes_D8": true,
+    "H16_z_order2": true,
+    "H16_z_outside_D8": true,
+    "constructive_marked_D8_isomorphism_count_4": true,
+    "constructive_marked_D8_isomorphism_exists": true,
+    "existing_marked_extension_crosswalk_passed": true,
+    "marked_V4_candidate_unique": true
+  },
+  "constructive_marked_isomorphisms": {
+    "count": 4,
+    "rows": [
+      {
+        "H_V4_candidates": [
+          [
+            0,
+            2,
+            320,
+            322
+          ]
+        ],
+        "R": [
+          2,
+          0,
+          3,
+          1
+        ],
+        "S": [
+          0,
+          2,
+          1,
+          3
+        ],
+        "center_preserved": true
+      },
+      {
+        "H_V4_candidates": [
+          [
+            0,
+            2,
+            320,
+            322
+          ]
+        ],
+        "R": [
+          2,
+          0,
+          3,
+          1
+        ],
+        "S": [
+          3,
+          1,
+          2,
+          0
+        ],
+        "center_preserved": true
+      },
+      {
+        "H_V4_candidates": [
+          [
+            0,
+            2,
+            320,
+            322
+          ]
+        ],
+        "R": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "S": [
+          0,
+          2,
+          1,
+          3
+        ],
+        "center_preserved": true
+      },
+      {
+        "H_V4_candidates": [
+          [
+            0,
+            2,
+            320,
+            322
+          ]
+        ],
+        "R": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "S": [
+          3,
+          1,
+          2,
+          0
+        ],
+        "center_preserved": true
+      }
+    ],
+    "unique_H16_V4_mapped_to_A021_translation_V4": [
+      0,
+      2,
+      320,
+      322
+    ]
+  },
+  "depends_on": {
+    "Audit021": {
+      "file": "/data/data/com.termux/files/home/dev/cori/research/mathematics/41-order-4-dodecahedral-residue/artifacts/json/s3_sign_v4_d8_local_system_audit_021.json",
+      "sha256": "e0b14cb81a3a28838b180e7bb0aacb17686b7d040171d3f90c59a713437008fa"
+    },
+    "H16": {
+      "file": "/data/data/com.termux/files/home/dev/cori/research/mathematics/41-order-4-dodecahedral-residue/artifacts/provenance/project41_history_carrier_d8xc2_identification_201h875a.v1.json",
+      "sha256": "e18927c96e2dec142e7ba5cfe7d2332e0aeb5357d58e9051e64c09a4b06812a4"
+    },
+    "marked_D8_crosswalk": {
+      "file": "/data/data/com.termux/files/home/dev/cori/research/mathematics/41-order-4-dodecahedral-residue/artifacts/provenance/project41_actor_old_slider_d8_marked_crosswalk_gate_108l.v1.json",
+      "sha256": "89f4f248a541cbf5d3eece9c64187b572f5f50bf75bd8dfe691a4836eed10dcc"
+    },
+    "native_automorphism_cache": {
+      "file": "/data/data/com.termux/files/home/dev/cori/research/mathematics/41-order-4-dodecahedral-residue/artifacts/json/native_g60_automorphism_deck_cache.v1.json",
+      "sha256": "9fb96894e7eee3c9184e44cf212d1d62a9870c74348eec41e3b20000d4a2ff37"
+    }
+  },
+  "keeper": "The four-state deck carrier expands twice by two, but the two additions are different. The first C2 acts on V4 by the native axis reflection fixing a and exchanging b with ab, producing D8. The second C2 is an independent central factor, producing the sixteen-element history carrier D8 x C2.",
+  "native_expansion": {
+    "stage_16": {
+      "central_factor_index": 324,
+      "construction": "D8 x C2",
+      "generators": {
+        "r_index": 3,
+        "s_index": 325,
+        "z_index": 324
+      },
+      "object": "registered history carrier Gamma",
+      "order": 16
+    },
+    "stage_4": {
+      "object": "native deck V4",
+      "order": 4
+    },
+    "stage_8": {
+      "axis_action": {
+        "a": "a",
+        "ab": "b",
+        "b": "ab"
+      },
+      "construction": "V4 semidirect C2 axis reflection",
+      "object": "marked native D8",
+      "order": 8,
+      "quotient_over_V4_order": 2
+    }
+  },
+  "next_target": "Return to the order24 branch. Require an independently defined order24 group containing this same marked D8 as an index-three subgroup. Mere 24-state systems or order24 groups without the marked D8 embedding do not count.",
+  "open_arithmetic": {
+    "24_over_6_equals_4_refiner_S4": false,
+    "2_to_4": "not sealed here",
+    "8_times_3_equals_24": false
+  },
+  "protected_arithmetic": {
+    "4_times_2_equals_8": true,
+    "8_times_2_equals_16": true,
+    "meaning": [
+      "V4 extended by native axis-reflection C2 gives D8",
+      "same marked D8 times independent central C2 gives Gamma16"
+    ]
+  },
+  "status": "theorem_candidate_pass",
+  "verdict": "the_native_deck_V4_extends_by_the_independently_derived_axis_swap_fixing_a_and_exchanging_b_ab_to_exact_D8_and_that_same_marked_D8_is_constructively_isomorphic_to_the_order8_dihedral_factor_of_the_registered_history_carrier_Gamma_which_is_an_internal_direct_product_D8_times_C2_of_order16",
+  "version": "1.0"
+}

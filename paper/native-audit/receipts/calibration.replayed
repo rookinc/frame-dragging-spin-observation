@@ -1,0 +1,37 @@
+{
+  "audit": "NRR-043",
+  "status": "spatial_quarter_turn_intertwiner",
+  "seed": [
+    0,
+    0
+  ],
+  "K_order": 240,
+  "lift_rank": 8,
+  "lift_norm": 0.08322055207870327,
+  "lift_smallest_singular_value": 0.029422908354469646,
+  "F_intertwining_max_abs": 0.0,
+  "K_covariance_max_abs": 5.204170427930421e-18,
+  "odd_history_max_abs": 0.0,
+  "Q2_plus_identity_max_abs": 0.0,
+  "Q10_plus_identity_max_abs": 0.0,
+  "Q20_minus_identity_max_abs": 0.0,
+  "constitutive_bilinear_input_lift_tested": false,
+  "canonical_seed_tested": false,
+  "tolerance": 1e-08
+}
+[ 0.  0.  0.  0. -0. -0. -0. -0.] [ 0.  0.  0.  0. -0. -0. -0. -0.]
+[('face_flux_basis', (20, 4)), ('face_flux_projector', (20, 20)), ('face_flux_representation', (480, 4, 4)), ('face_flux_character', (480,)), ('singular_values', (20,)), ('tolerance', (1,))]
+basis projector discrepancy 8.604228440844963e-16
+rank one, pivot 0 0 flux coordinate 6 1/1920 squared norm 1/15360 readout -330252508685525817955480761472387579786431536441219/2693839817928320258833031883662652861829814863213363200 -0.0001225954514769569
+other equal or negative False False
+PASS terminal inverse-exchange geometry, archived contraction, rank and stabilizer
+ratio -2
+[0, 1, 2, 7, 323, 324, 325, 326] 480 480 True
+tensor proportional? False
+second edge6 and norm squared -1/960 1/3840
+PASS fixed space projector equals normalized outer product, second flux equals minus twice first
+0 5 0 1/1920 0
+0 15 488 -1/1920 1
+1 5 0 -1/1920 0
+1 15 488 1/1920 1
+PASS full-vector collisions and calibrated recovery

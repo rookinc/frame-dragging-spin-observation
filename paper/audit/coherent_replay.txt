@@ -1,0 +1,1 @@
+PASS exact readouts, Q8, 4096 two-path checks; 1801 floating-point screen rows; no samples

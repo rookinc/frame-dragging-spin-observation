@@ -1,0 +1,641 @@
+{
+  "artifact_id": "integer_measurement_001",
+  "audit_pass": true,
+  "declarations": [
+    {
+      "axioms": [],
+      "is_theorem": true,
+      "name": "Thalion.IntegerGeometry.equal_count_different_histories"
+    },
+    {
+      "axioms": [],
+      "is_theorem": false,
+      "name": "Thalion.IntegerGeometry.integerLength"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "is_theorem": true,
+      "name": "Thalion.IntegerGeometry.integer_length_append"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "is_theorem": true,
+      "name": "Thalion.IntegerGeometry.integer_length_recovers_count"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "is_theorem": true,
+      "name": "Thalion.IntegerGeometry.positive_scale_preserves_count"
+    },
+    {
+      "axioms": [],
+      "is_theorem": false,
+      "name": "Thalion.IntegerGeometry.stepCount"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "is_theorem": true,
+      "name": "Thalion.IntegerGeometry.step_count_append"
+    },
+    {
+      "axioms": [],
+      "is_theorem": true,
+      "name": "Thalion.IntegerGeometry.step_count_has_no_history_decoder"
+    },
+    {
+      "axioms": [],
+      "is_theorem": false,
+      "name": "Thalion.MeasurementUnits.Whole"
+    },
+    {
+      "axioms": [],
+      "is_theorem": false,
+      "name": "Thalion.MeasurementUnits.completeReceipt"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "is_theorem": true,
+      "name": "Thalion.MeasurementUnits.complete_receipt_injective"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "is_theorem": true,
+      "name": "Thalion.MeasurementUnits.complete_reconstruction"
+    },
+    {
+      "axioms": [],
+      "is_theorem": true,
+      "name": "Thalion.MeasurementUnits.complete_remainder_bound"
+    },
+    {
+      "axioms": [],
+      "is_theorem": true,
+      "name": "Thalion.MeasurementUnits.count_is_whole"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "is_theorem": true,
+      "name": "Thalion.MeasurementUnits.count_normalizes"
+    },
+    {
+      "axioms": [],
+      "is_theorem": true,
+      "name": "Thalion.MeasurementUnits.counts_add"
+    },
+    {
+      "axioms": [],
+      "is_theorem": true,
+      "name": "Thalion.MeasurementUnits.counts_preserve_order"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "is_theorem": true,
+      "name": "Thalion.MeasurementUnits.lower_bound_does_not_force_whole"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "is_theorem": true,
+      "name": "Thalion.MeasurementUnits.no_decoder_from_quotient"
+    },
+    {
+      "axioms": [],
+      "is_theorem": false,
+      "name": "Thalion.MeasurementUnits.quotientReceipt"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "is_theorem": true,
+      "name": "Thalion.MeasurementUnits.quotient_collision"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "is_theorem": true,
+      "name": "Thalion.MeasurementUnits.quotient_collision_distinct"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "is_theorem": true,
+      "name": "Thalion.MeasurementUnits.rescale_preserves_quotient"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "is_theorem": true,
+      "name": "Thalion.MeasurementUnits.rescale_preserves_whole"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "is_theorem": true,
+      "name": "Thalion.MeasurementUnits.rescale_remainder"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "is_theorem": true,
+      "name": "Thalion.MeasurementUnits.three_halves_counterexample"
+    },
+    {
+      "axioms": [],
+      "is_theorem": true,
+      "name": "Thalion.MeasurementUnits.whole_add"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "is_theorem": true,
+      "name": "Thalion.MeasurementUnits.whole_count_iff"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "is_theorem": true,
+      "name": "Thalion.MeasurementUnits.whole_count_unique"
+    },
+    {
+      "axioms": [],
+      "is_theorem": true,
+      "name": "Thalion.MeasurementUnits.whole_iff_dvd"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "is_theorem": true,
+      "name": "Thalion.MeasurementUnits.whole_iff_readout_exact"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "is_theorem": true,
+      "name": "Thalion.MeasurementUnits.whole_iff_unique_count"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "is_theorem": true,
+      "name": "Thalion.MeasurementUnits.whole_iff_zero_remainder"
+    },
+    {
+      "axioms": [],
+      "is_theorem": false,
+      "name": "Thalion.IntegerGeometry.MinimumDistance.Point"
+    },
+    {
+      "axioms": [],
+      "is_theorem": false,
+      "name": "Thalion.IntegerGeometry.MinimumDistance.coordinate"
+    },
+    {
+      "axioms": [],
+      "is_theorem": false,
+      "name": "Thalion.IntegerGeometry.MinimumDistance.distance"
+    },
+    {
+      "axioms": [],
+      "is_theorem": true,
+      "name": "Thalion.IntegerGeometry.MinimumDistance.distance_symm"
+    },
+    {
+      "axioms": [],
+      "is_theorem": true,
+      "name": "Thalion.IntegerGeometry.MinimumDistance.distance_triangle"
+    },
+    {
+      "axioms": [],
+      "is_theorem": true,
+      "name": "Thalion.IntegerGeometry.MinimumDistance.distance_zero_iff"
+    },
+    {
+      "axioms": [],
+      "is_theorem": false,
+      "name": "Thalion.IntegerGeometry.MinimumDistance.instDecidableEqPoint"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "is_theorem": true,
+      "name": "Thalion.IntegerGeometry.MinimumDistance.minimum_does_not_force_whole_distances"
+    },
+    {
+      "axioms": [],
+      "is_theorem": true,
+      "name": "Thalion.IntegerGeometry.MinimumDistance.minimum_is_attained"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "is_theorem": true,
+      "name": "Thalion.IntegerGeometry.MinimumDistance.minimum_positive_distance"
+    },
+    {
+      "axioms": [],
+      "is_theorem": true,
+      "name": "Thalion.IntegerGeometry.MinimumDistance.nonwhole_distance"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "is_theorem": true,
+      "name": "Thalion.IntegerGeometry.MinimumDistance.nonwhole_distance_not_multiple"
+    },
+    {
+      "axioms": [],
+      "is_theorem": false,
+      "name": "Thalion.IntegerGeometry.Square.PositiveStep"
+    },
+    {
+      "axioms": [],
+      "is_theorem": false,
+      "name": "Thalion.IntegerGeometry.Square.cornerWalk"
+    },
+    {
+      "axioms": [],
+      "is_theorem": true,
+      "name": "Thalion.IntegerGeometry.Square.corner_squared_distance"
+    },
+    {
+      "axioms": [],
+      "is_theorem": true,
+      "name": "Thalion.IntegerGeometry.Square.corner_walk_count"
+    },
+    {
+      "axioms": [],
+      "is_theorem": true,
+      "name": "Thalion.IntegerGeometry.Square.corner_walk_displacement"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "is_theorem": true,
+      "name": "Thalion.IntegerGeometry.Square.diagonal_has_no_whole_length"
+    },
+    {
+      "axioms": [],
+      "is_theorem": false,
+      "name": "Thalion.IntegerGeometry.Square.displacement"
+    },
+    {
+      "axioms": [],
+      "is_theorem": false,
+      "name": "Thalion.IntegerGeometry.Square.instDecidableEqPositiveStep"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "is_theorem": true,
+      "name": "Thalion.IntegerGeometry.Square.no_nat_square_two"
+    },
+    {
+      "axioms": [],
+      "is_theorem": false,
+      "name": "Thalion.IntegerGeometry.Square.squaredEuclidean"
+    },
+    {
+      "axioms": [],
+      "is_theorem": true,
+      "name": "Thalion.IntegerGeometry.integerLength.eq_1"
+    },
+    {
+      "axioms": [],
+      "is_theorem": false,
+      "name": "Thalion.IntegerGeometry.MinimumDistance.Point._sizeOf_1"
+    },
+    {
+      "axioms": [],
+      "is_theorem": false,
+      "name": "Thalion.IntegerGeometry.MinimumDistance.Point._sizeOf_inst"
+    },
+    {
+      "axioms": [],
+      "is_theorem": false,
+      "name": "Thalion.IntegerGeometry.MinimumDistance.Point.casesOn"
+    },
+    {
+      "axioms": [],
+      "is_theorem": false,
+      "name": "Thalion.IntegerGeometry.MinimumDistance.Point.five"
+    },
+    {
+      "axioms": [],
+      "is_theorem": false,
+      "name": "Thalion.IntegerGeometry.MinimumDistance.Point.noConfusion"
+    },
+    {
+      "axioms": [],
+      "is_theorem": false,
+      "name": "Thalion.IntegerGeometry.MinimumDistance.Point.noConfusionType"
+    },
+    {
+      "axioms": [],
+      "is_theorem": false,
+      "name": "Thalion.IntegerGeometry.MinimumDistance.Point.ofNat"
+    },
+    {
+      "axioms": [],
+      "is_theorem": true,
+      "name": "Thalion.IntegerGeometry.MinimumDistance.Point.ofNat_toCtorIdx"
+    },
+    {
+      "axioms": [],
+      "is_theorem": false,
+      "name": "Thalion.IntegerGeometry.MinimumDistance.Point.rec"
+    },
+    {
+      "axioms": [],
+      "is_theorem": false,
+      "name": "Thalion.IntegerGeometry.MinimumDistance.Point.recOn"
+    },
+    {
+      "axioms": [],
+      "is_theorem": false,
+      "name": "Thalion.IntegerGeometry.MinimumDistance.Point.toCtorIdx"
+    },
+    {
+      "axioms": [],
+      "is_theorem": false,
+      "name": "Thalion.IntegerGeometry.MinimumDistance.Point.two"
+    },
+    {
+      "axioms": [],
+      "is_theorem": false,
+      "name": "Thalion.IntegerGeometry.MinimumDistance.Point.zero"
+    },
+    {
+      "axioms": [],
+      "is_theorem": true,
+      "name": "Thalion.IntegerGeometry.MinimumDistance.coordinate.eq_1"
+    },
+    {
+      "axioms": [],
+      "is_theorem": true,
+      "name": "Thalion.IntegerGeometry.MinimumDistance.coordinate.eq_2"
+    },
+    {
+      "axioms": [],
+      "is_theorem": true,
+      "name": "Thalion.IntegerGeometry.MinimumDistance.coordinate.eq_3"
+    },
+    {
+      "axioms": [],
+      "is_theorem": false,
+      "name": "Thalion.IntegerGeometry.MinimumDistance.coordinate.match_1"
+    },
+    {
+      "axioms": [],
+      "is_theorem": true,
+      "name": "Thalion.IntegerGeometry.MinimumDistance.distance.eq_1"
+    },
+    {
+      "axioms": [],
+      "is_theorem": true,
+      "name": "Thalion.IntegerGeometry.MinimumDistance.instDecidableEqPoint.proof_1"
+    },
+    {
+      "axioms": [],
+      "is_theorem": true,
+      "name": "Thalion.IntegerGeometry.MinimumDistance.instDecidableEqPoint.proof_2"
+    },
+    {
+      "axioms": [],
+      "is_theorem": false,
+      "name": "Thalion.IntegerGeometry.Square.PositiveStep._sizeOf_1"
+    },
+    {
+      "axioms": [],
+      "is_theorem": false,
+      "name": "Thalion.IntegerGeometry.Square.PositiveStep._sizeOf_inst"
+    },
+    {
+      "axioms": [],
+      "is_theorem": false,
+      "name": "Thalion.IntegerGeometry.Square.PositiveStep.casesOn"
+    },
+    {
+      "axioms": [],
+      "is_theorem": false,
+      "name": "Thalion.IntegerGeometry.Square.PositiveStep.east"
+    },
+    {
+      "axioms": [],
+      "is_theorem": false,
+      "name": "Thalion.IntegerGeometry.Square.PositiveStep.noConfusion"
+    },
+    {
+      "axioms": [],
+      "is_theorem": false,
+      "name": "Thalion.IntegerGeometry.Square.PositiveStep.noConfusionType"
+    },
+    {
+      "axioms": [],
+      "is_theorem": false,
+      "name": "Thalion.IntegerGeometry.Square.PositiveStep.north"
+    },
+    {
+      "axioms": [],
+      "is_theorem": false,
+      "name": "Thalion.IntegerGeometry.Square.PositiveStep.ofNat"
+    },
+    {
+      "axioms": [],
+      "is_theorem": true,
+      "name": "Thalion.IntegerGeometry.Square.PositiveStep.ofNat_toCtorIdx"
+    },
+    {
+      "axioms": [],
+      "is_theorem": false,
+      "name": "Thalion.IntegerGeometry.Square.PositiveStep.rec"
+    },
+    {
+      "axioms": [],
+      "is_theorem": false,
+      "name": "Thalion.IntegerGeometry.Square.PositiveStep.recOn"
+    },
+    {
+      "axioms": [],
+      "is_theorem": false,
+      "name": "Thalion.IntegerGeometry.Square.PositiveStep.toCtorIdx"
+    },
+    {
+      "axioms": [],
+      "is_theorem": false,
+      "name": "Thalion.IntegerGeometry.Square.displacement._sunfold"
+    },
+    {
+      "axioms": [],
+      "is_theorem": false,
+      "name": "Thalion.IntegerGeometry.Square.displacement.match_1"
+    },
+    {
+      "axioms": [],
+      "is_theorem": true,
+      "name": "Thalion.IntegerGeometry.Square.instDecidableEqPositiveStep.proof_1"
+    },
+    {
+      "axioms": [],
+      "is_theorem": true,
+      "name": "Thalion.IntegerGeometry.Square.instDecidableEqPositiveStep.proof_2"
+    },
+    {
+      "axioms": [],
+      "is_theorem": true,
+      "name": "Thalion.IntegerGeometry.MinimumDistance.Point.five.sizeOf_spec"
+    },
+    {
+      "axioms": [],
+      "is_theorem": true,
+      "name": "Thalion.IntegerGeometry.MinimumDistance.Point.two.sizeOf_spec"
+    },
+    {
+      "axioms": [],
+      "is_theorem": true,
+      "name": "Thalion.IntegerGeometry.MinimumDistance.Point.zero.sizeOf_spec"
+    },
+    {
+      "axioms": [],
+      "is_theorem": true,
+      "name": "Thalion.IntegerGeometry.Square.PositiveStep.east.sizeOf_spec"
+    },
+    {
+      "axioms": [],
+      "is_theorem": true,
+      "name": "Thalion.IntegerGeometry.Square.PositiveStep.north.sizeOf_spec"
+    }
+  ],
+  "fresh_kernel_build": true,
+  "lean_toolchain": "leanprover/lean4:v4.16.0",
+  "provisions_and_scope": {
+    "all_physical_lengths_assumed_rational": false,
+    "arithmetic": "exact unbounded natural numbers; no floating-point operations",
+    "coordinate_convention": "(p,q) encodes a nonnegative rational coordinate; q > 0",
+    "counts_recover_arbitrary_histories": false,
+    "diagonal_scope": "squared Euclidean norm 2 and no natural square 2; no real-square-root construction",
+    "floor_readout": "Nat division p/q; exact as a value only when the remainder is zero",
+    "integer_criterion": "exists n, p = q*n iff p mod q = 0",
+    "minimum_distance_countermodel": "finite metric on coordinates {0,2,5}, minimum distance 2, nonmultiple distance 3",
+    "physical_length_quantization_proved": false,
+    "physical_planck_calibration_proved": false,
+    "retained_receipt": "(p/q, p mod q), with the denominator q independently known",
+    "theorem_count": 41
+  },
+  "schema_version": 1,
+  "source_hash_algorithm": "sha256",
+  "source_hashes": {
+    "lean/AxiomAudit.lean": "ac42352b73bb736fa7d602bafa2150a2bcff07b0c7e00bae3581a09b1ae1cf39",
+    "lean/Thalion/IntegerGeometry.lean": "5a537b22ab7952bc70fca27081500965b99e2d1cca00d61beb94964fdb9da84c",
+    "lean/Thalion/MeasurementUnits.lean": "d432d3f9076bfb160011293a9bf9369220b24417d1521a7594be7383d5782fe3",
+    "lean/lake-manifest.json": "3eac0f9cc5d329216f28530a9dd3ebcb0afbefec90a7d5c6038fc38a0f630bc8",
+    "lean/lakefile.toml": "bfd064ac45c4b216058962415fc33fa9e7295d070175551156a4e3c8799ca29f",
+    "lean/lean-toolchain": "b3f7d43e005c36e7980721171c8809899ec3c0bc338f35568f54606beb7149a8",
+    "scripts/check_measurement_units.py": "d5baf553097008d61aaafb4c88a5fea704701e5568a5b3d8f53841c37888b146",
+    "scripts/check_measurement_units_termux.sh": "950e8a6e883b762f019db451568329590ae228fd79f0765467efbd2c228f1bfa",
+    "scripts/verify_lean.py": "b434c7b64bced93ecfb5be0668370244b126e9dbd9462cf6bfbf6b44dc16fa08"
+  },
+  "theorem_types": {
+    "Thalion.IntegerGeometry.MinimumDistance.Point.five.sizeOf_spec": "SizeOf.sizeOf Thalion.IntegerGeometry.MinimumDistance.Point.five = 1",
+    "Thalion.IntegerGeometry.MinimumDistance.Point.ofNat_toCtorIdx": "\u2200 (x : Thalion.IntegerGeometry.MinimumDistance.Point),\n  Thalion.IntegerGeometry.MinimumDistance.Point.ofNat x.toCtorIdx = x",
+    "Thalion.IntegerGeometry.MinimumDistance.Point.two.sizeOf_spec": "SizeOf.sizeOf Thalion.IntegerGeometry.MinimumDistance.Point.two = 1",
+    "Thalion.IntegerGeometry.MinimumDistance.Point.zero.sizeOf_spec": "SizeOf.sizeOf Thalion.IntegerGeometry.MinimumDistance.Point.zero = 1",
+    "Thalion.IntegerGeometry.MinimumDistance.coordinate.eq_1": "Thalion.IntegerGeometry.MinimumDistance.coordinate\n    Thalion.IntegerGeometry.MinimumDistance.Point.zero =\n  0",
+    "Thalion.IntegerGeometry.MinimumDistance.coordinate.eq_2": "Thalion.IntegerGeometry.MinimumDistance.coordinate\n    Thalion.IntegerGeometry.MinimumDistance.Point.two =\n  2",
+    "Thalion.IntegerGeometry.MinimumDistance.coordinate.eq_3": "Thalion.IntegerGeometry.MinimumDistance.coordinate\n    Thalion.IntegerGeometry.MinimumDistance.Point.five =\n  5",
+    "Thalion.IntegerGeometry.MinimumDistance.distance.eq_1": "\u2200 (left right : Thalion.IntegerGeometry.MinimumDistance.Point),\n  Thalion.IntegerGeometry.MinimumDistance.distance left right =\n    Thalion.IntegerGeometry.MinimumDistance.coordinate left -\n        Thalion.IntegerGeometry.MinimumDistance.coordinate right +\n      (Thalion.IntegerGeometry.MinimumDistance.coordinate right -\n        Thalion.IntegerGeometry.MinimumDistance.coordinate left)",
+    "Thalion.IntegerGeometry.MinimumDistance.distance_symm": "\u2200 (left right : Thalion.IntegerGeometry.MinimumDistance.Point),\n  Thalion.IntegerGeometry.MinimumDistance.distance left right =\n    Thalion.IntegerGeometry.MinimumDistance.distance right left",
+    "Thalion.IntegerGeometry.MinimumDistance.distance_triangle": "\u2200 (left middle right : Thalion.IntegerGeometry.MinimumDistance.Point),\n  Thalion.IntegerGeometry.MinimumDistance.distance left right \u2264\n    Thalion.IntegerGeometry.MinimumDistance.distance left middle +\n      Thalion.IntegerGeometry.MinimumDistance.distance middle right",
+    "Thalion.IntegerGeometry.MinimumDistance.distance_zero_iff": "\u2200 (left right : Thalion.IntegerGeometry.MinimumDistance.Point),\n  Thalion.IntegerGeometry.MinimumDistance.distance left right = 0 \u2194 left = right",
+    "Thalion.IntegerGeometry.MinimumDistance.instDecidableEqPoint.proof_1": "\u2200 (x y : Thalion.IntegerGeometry.MinimumDistance.Point), x.toCtorIdx = y.toCtorIdx \u2192 x = y",
+    "Thalion.IntegerGeometry.MinimumDistance.instDecidableEqPoint.proof_2": "\u2200 (x y : Thalion.IntegerGeometry.MinimumDistance.Point), \u00acx.toCtorIdx = y.toCtorIdx \u2192 x = y \u2192 False",
+    "Thalion.IntegerGeometry.MinimumDistance.minimum_does_not_force_whole_distances": "(\u2200 (left right : Thalion.IntegerGeometry.MinimumDistance.Point),\n    left \u2260 right \u2192 2 \u2264 Thalion.IntegerGeometry.MinimumDistance.distance left right) \u2227\n  (\u2203 left right, Thalion.IntegerGeometry.MinimumDistance.distance left right = 2) \u2227\n    \u00ac\u2200 (left right : Thalion.IntegerGeometry.MinimumDistance.Point),\n        \u2203 count, Thalion.IntegerGeometry.MinimumDistance.distance left right = 2 * count",
+    "Thalion.IntegerGeometry.MinimumDistance.minimum_is_attained": "Thalion.IntegerGeometry.MinimumDistance.distance Thalion.IntegerGeometry.MinimumDistance.Point.zero\n    Thalion.IntegerGeometry.MinimumDistance.Point.two =\n  2",
+    "Thalion.IntegerGeometry.MinimumDistance.minimum_positive_distance": "\u2200 (left right : Thalion.IntegerGeometry.MinimumDistance.Point),\n  left \u2260 right \u2192 2 \u2264 Thalion.IntegerGeometry.MinimumDistance.distance left right",
+    "Thalion.IntegerGeometry.MinimumDistance.nonwhole_distance": "Thalion.IntegerGeometry.MinimumDistance.distance Thalion.IntegerGeometry.MinimumDistance.Point.two\n    Thalion.IntegerGeometry.MinimumDistance.Point.five =\n  3",
+    "Thalion.IntegerGeometry.MinimumDistance.nonwhole_distance_not_multiple": "\u00ac\u2203 count,\n    Thalion.IntegerGeometry.MinimumDistance.distance\n        Thalion.IntegerGeometry.MinimumDistance.Point.two\n        Thalion.IntegerGeometry.MinimumDistance.Point.five =\n      2 * count",
+    "Thalion.IntegerGeometry.Square.PositiveStep.east.sizeOf_spec": "SizeOf.sizeOf Thalion.IntegerGeometry.Square.PositiveStep.east = 1",
+    "Thalion.IntegerGeometry.Square.PositiveStep.north.sizeOf_spec": "SizeOf.sizeOf Thalion.IntegerGeometry.Square.PositiveStep.north = 1",
+    "Thalion.IntegerGeometry.Square.PositiveStep.ofNat_toCtorIdx": "\u2200 (x : Thalion.IntegerGeometry.Square.PositiveStep),\n  Thalion.IntegerGeometry.Square.PositiveStep.ofNat x.toCtorIdx = x",
+    "Thalion.IntegerGeometry.Square.corner_squared_distance": "Thalion.IntegerGeometry.Square.squaredEuclidean\n    (Thalion.IntegerGeometry.Square.displacement Thalion.IntegerGeometry.Square.cornerWalk) =\n  2",
+    "Thalion.IntegerGeometry.Square.corner_walk_count": "Thalion.IntegerGeometry.stepCount Thalion.IntegerGeometry.Square.cornerWalk = 2",
+    "Thalion.IntegerGeometry.Square.corner_walk_displacement": "Thalion.IntegerGeometry.Square.displacement Thalion.IntegerGeometry.Square.cornerWalk = (1, 1)",
+    "Thalion.IntegerGeometry.Square.diagonal_has_no_whole_length": "\u00ac\u2203 count,\n    count * count =\n      Thalion.IntegerGeometry.Square.squaredEuclidean\n        (Thalion.IntegerGeometry.Square.displacement Thalion.IntegerGeometry.Square.cornerWalk)",
+    "Thalion.IntegerGeometry.Square.instDecidableEqPositiveStep.proof_1": "\u2200 (x y : Thalion.IntegerGeometry.Square.PositiveStep), x.toCtorIdx = y.toCtorIdx \u2192 x = y",
+    "Thalion.IntegerGeometry.Square.instDecidableEqPositiveStep.proof_2": "\u2200 (x y : Thalion.IntegerGeometry.Square.PositiveStep), \u00acx.toCtorIdx = y.toCtorIdx \u2192 x = y \u2192 False",
+    "Thalion.IntegerGeometry.Square.no_nat_square_two": "\u2200 (count : Nat), count * count \u2260 2",
+    "Thalion.IntegerGeometry.equal_count_different_histories": "[Bool.false, Bool.true] \u2260 [Bool.true, Bool.false] \u2227\n  Thalion.IntegerGeometry.stepCount [Bool.false, Bool.true] =\n    Thalion.IntegerGeometry.stepCount [Bool.true, Bool.false]",
+    "Thalion.IntegerGeometry.integerLength.eq_1": "\u2200 {\u03b1 : Type u} (unit : Nat) (word : List \u03b1),\n  Thalion.IntegerGeometry.integerLength unit word = unit * Thalion.IntegerGeometry.stepCount word",
+    "Thalion.IntegerGeometry.integer_length_append": "\u2200 {\u03b1 : Type u} (unit : Nat) (left right : List \u03b1),\n  Thalion.IntegerGeometry.integerLength unit (left ++ right) =\n    Thalion.IntegerGeometry.integerLength unit left +\n      Thalion.IntegerGeometry.integerLength unit right",
+    "Thalion.IntegerGeometry.integer_length_recovers_count": "\u2200 {\u03b1 : Type u} (unit : Nat),\n  0 < unit \u2192\n    \u2200 (word : List \u03b1),\n      Thalion.IntegerGeometry.integerLength unit word / unit =\n        Thalion.IntegerGeometry.stepCount word",
+    "Thalion.IntegerGeometry.positive_scale_preserves_count": "\u2200 {\u03b1 : Type u} (unit : Nat),\n  0 < unit \u2192\n    \u2200 (left right : List \u03b1),\n      Thalion.IntegerGeometry.integerLength unit left =\n          Thalion.IntegerGeometry.integerLength unit right \u2194\n        Thalion.IntegerGeometry.stepCount left = Thalion.IntegerGeometry.stepCount right",
+    "Thalion.IntegerGeometry.step_count_append": "\u2200 {\u03b1 : Type u} (left right : List \u03b1),\n  Thalion.IntegerGeometry.stepCount (left ++ right) =\n    Thalion.IntegerGeometry.stepCount left + Thalion.IntegerGeometry.stepCount right",
+    "Thalion.IntegerGeometry.step_count_has_no_history_decoder": "\u00ac\u2203 decode, \u2200 (word : List Bool), decode (Thalion.IntegerGeometry.stepCount word) = word",
+    "Thalion.MeasurementUnits.complete_receipt_injective": "\u2200 (p r q : Nat),\n  Thalion.MeasurementUnits.completeReceipt p q = Thalion.MeasurementUnits.completeReceipt r q \u2192\n    p = r",
+    "Thalion.MeasurementUnits.complete_reconstruction": "\u2200 (p q : Nat),\n  q * (Thalion.MeasurementUnits.completeReceipt p q).fst +\n      (Thalion.MeasurementUnits.completeReceipt p q).snd =\n    p",
+    "Thalion.MeasurementUnits.complete_remainder_bound": "\u2200 (p q : Nat), 0 < q \u2192 (Thalion.MeasurementUnits.completeReceipt p q).snd < q",
+    "Thalion.MeasurementUnits.count_is_whole": "\u2200 (q n : Nat), Thalion.MeasurementUnits.Whole (q * n) q",
+    "Thalion.MeasurementUnits.count_normalizes": "\u2200 (q n : Nat), 0 < q \u2192 Thalion.MeasurementUnits.quotientReceipt (q * n) q = n",
+    "Thalion.MeasurementUnits.counts_add": "\u2200 (q m n : Nat), q * (m + n) = q * m + q * n",
+    "Thalion.MeasurementUnits.counts_preserve_order": "\u2200 (q m n : Nat), 0 < q \u2192 (q * m \u2264 q * n \u2194 m \u2264 n)",
+    "Thalion.MeasurementUnits.lower_bound_does_not_force_whole": "\u00ac\u2200 (p q : Nat), 0 < q \u2192 q \u2264 p \u2192 Thalion.MeasurementUnits.Whole p q",
+    "Thalion.MeasurementUnits.no_decoder_from_quotient": "\u2200 (q : Nat),\n  1 < q \u2192 \u00ac\u2203 decode, \u2200 (p : Nat), decode (Thalion.MeasurementUnits.quotientReceipt p q) = p",
+    "Thalion.MeasurementUnits.quotient_collision": "\u2200 (q : Nat),\n  1 < q \u2192\n    Thalion.MeasurementUnits.quotientReceipt q q =\n      Thalion.MeasurementUnits.quotientReceipt (q + 1) q",
+    "Thalion.MeasurementUnits.quotient_collision_distinct": "\u2200 (q : Nat), q \u2260 q + 1",
+    "Thalion.MeasurementUnits.rescale_preserves_quotient": "\u2200 (p q s : Nat),\n  0 < s \u2192\n    Thalion.MeasurementUnits.quotientReceipt (s * p) (s * q) =\n      Thalion.MeasurementUnits.quotientReceipt p q",
+    "Thalion.MeasurementUnits.rescale_preserves_whole": "\u2200 (p q s : Nat),\n  0 < s \u2192 (Thalion.MeasurementUnits.Whole (s * p) (s * q) \u2194 Thalion.MeasurementUnits.Whole p q)",
+    "Thalion.MeasurementUnits.rescale_remainder": "\u2200 (p q s : Nat), s * p % (s * q) = s * (p % q)",
+    "Thalion.MeasurementUnits.three_halves_counterexample": "0 < 2 \u2227 2 \u2264 3 \u2227 \u00acThalion.MeasurementUnits.Whole 3 2",
+    "Thalion.MeasurementUnits.whole_add": "\u2200 (p r q : Nat),\n  Thalion.MeasurementUnits.Whole p q \u2192\n    Thalion.MeasurementUnits.Whole r q \u2192 Thalion.MeasurementUnits.Whole (p + r) q",
+    "Thalion.MeasurementUnits.whole_count_iff": "\u2200 (p q n : Nat), 0 < q \u2192 (p = q * n \u2194 Thalion.MeasurementUnits.quotientReceipt p q = n \u2227 p % q = 0)",
+    "Thalion.MeasurementUnits.whole_count_unique": "\u2200 (p q m n : Nat), 0 < q \u2192 p = q * m \u2192 p = q * n \u2192 m = n",
+    "Thalion.MeasurementUnits.whole_iff_dvd": "\u2200 (p q : Nat), Thalion.MeasurementUnits.Whole p q \u2194 q \u2223 p",
+    "Thalion.MeasurementUnits.whole_iff_readout_exact": "\u2200 (p q : Nat),\n  Thalion.MeasurementUnits.Whole p q \u2194 q * Thalion.MeasurementUnits.quotientReceipt p q = p",
+    "Thalion.MeasurementUnits.whole_iff_unique_count": "\u2200 (p q : Nat),\n  0 < q \u2192 (Thalion.MeasurementUnits.Whole p q \u2194 \u2203 n, p = q * n \u2227 \u2200 (m : Nat), p = q * m \u2192 m = n)",
+    "Thalion.MeasurementUnits.whole_iff_zero_remainder": "\u2200 (p q : Nat), Thalion.MeasurementUnits.Whole p q \u2194 p % q = 0"
+  },
+  "third_party_lean_dependencies": [],
+  "used_axioms": [
+    "Quot.sound",
+    "propext"
+  ]
+}

@@ -1,0 +1,5 @@
+18 0
+5 correct 9000
+15 correct 9000
+orbit partners [5, 4, 3, 2, 1, 0, 12, 14, 16, 13, 17, 15, 6, 9, 7, 11, 8, 10]
+PASS 450 cycles, all starts, invariant update and read

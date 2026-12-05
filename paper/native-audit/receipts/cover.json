@@ -1,0 +1,15 @@
+{
+  "vertices": 60,
+  "chambers": 15,
+  "holonomy_counts": {
+    "3": {
+      "1": 10
+    },
+    "4": {},
+    "5": {
+      "b": 6,
+      "ab": 6
+    }
+  },
+  "both_directions_all_four_starts": true
+}

@@ -1,0 +1,252 @@
+{
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "artifact_id": "frame_spin_observation_001",
+  "base_commit": "5221a4a656649c868d88b5ea14e1c1c17fc3f162",
+  "fresh_kernel_build": true,
+  "full_audit_sha256": "1aca7fe35a6bb3377c7833518b566076aa4efadc552dea0feb6d9158ca36fdec",
+  "full_spine_audited_safe_declarations": 3216,
+  "full_spine_theorems": 1191,
+  "new_source_theorem_count": 32,
+  "sha256": {
+    "lean/AxiomAudit.lean": "ac42352b73bb736fa7d602bafa2150a2bcff07b0c7e00bae3581a09b1ae1cf39",
+    "lean/Thalion.lean": "f57c0344caa7d5836cd5afd7174365e86c274d0a745a1a5b9c34b840a15c9643",
+    "lean/Thalion/AlternatingClock.lean": "9def600efac9b0211b006ce4738557b2f4a42d1ff966262838a4df647c4008d1",
+    "lean/Thalion/Distinction.lean": "f87825f47d370bf24af78eb59298edb38941d79a35bf2dc4f9bb2050f55892a8",
+    "lean/Thalion/FrameSpinNative.lean": "eb17c18f2d6bd5fd6db06a0f72150d8755ce04716fea6b7ee93e0bb7be8a5f75",
+    "lean/Thalion/FrameSpinObservation.lean": "cdcc85b4d78640f5fe206f46aa4111f7747ed3ee980cfff1a935424cc469f0e1",
+    "lean/Thalion/G9000Clock.lean": "d0905f69c802ae4c492dc56d571e34a60e0ec37707280a7b33436191cc0f379d",
+    "lean/Thalion/G9000Geometry.lean": "9aa32b93accc599c62a11c6f25c3fb25c536cbb1bf850f96c878e8e365f88a02",
+    "lean/Thalion/G9000OrbitData.lean": "07cb70aa74b20cacf11038a3ef06000d6bb052cb1beafb7ab87b6522538b66d4",
+    "verification/data/g9000/orbit19_exact_certificate.json": "f95e81ebfe404b30bcba3c5be7b47d058795577d9dbdc1f035c582cae8ca8b92"
+  },
+  "theorems": {
+    "Thalion.FrameSpinObservation.Path.reverse_transport": {
+      "source": "lean/Thalion/FrameSpinObservation.lean",
+      "transitive_axioms": [
+        "Quot.sound"
+      ],
+      "type": "\u2200 {V : Type u} {E : V \u2192 V \u2192 Type v} {x y : V} (F : V \u2192 Type w)\n  (T : {a b : V} \u2192 E a b \u2192 Thalion.FrameSpinObservation.Reversible (F a) (F b))\n  (p : Thalion.FrameSpinObservation.Path E x y),\n  (Thalion.FrameSpinObservation.Path.transport F (fun {a b} => T) p.reverse).f =\n    (Thalion.FrameSpinObservation.Path.transport F (fun {a b} => T) p).b"
+    },
+    "Thalion.FrameSpinObservation.Spatial.deck_bit": {
+      "source": "lean/Thalion/FrameSpinNative.lean",
+      "transitive_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "type": "\u2200 (p : Thalion.G9000Clock.Pair),\n  (Thalion.FrameSpinObservation.Spatial.phaseState (Thalion.G9000Clock.deck p)).snd =\n    !(Thalion.FrameSpinObservation.Spatial.phaseState p).snd"
+    },
+    "Thalion.FrameSpinObservation.Spatial.deck_phase": {
+      "source": "lean/Thalion/FrameSpinNative.lean",
+      "transitive_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "type": "\u2200 (p : Thalion.G9000Clock.Pair),\n  Thalion.FrameSpinObservation.Spatial.phase (Thalion.G9000Clock.deck p) =\n    Thalion.FrameSpinObservation.quarter\n      (Thalion.FrameSpinObservation.quarter (Thalion.FrameSpinObservation.Spatial.phase p))"
+    },
+    "Thalion.FrameSpinObservation.Spatial.deck_phase_changes": {
+      "source": "lean/Thalion/FrameSpinNative.lean",
+      "transitive_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "type": "\u2200 (p : Thalion.G9000Clock.Pair),\n  Thalion.FrameSpinObservation.Spatial.phase (Thalion.G9000Clock.deck p) \u2260\n    Thalion.FrameSpinObservation.Spatial.phase p"
+    },
+    "Thalion.FrameSpinObservation.Spatial.no_deck_invariant_read": {
+      "source": "lean/Thalion/FrameSpinNative.lean",
+      "transitive_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "type": "\u2200 {O : Type u_1} (obs : Thalion.G9000Clock.Pair \u2192 O),\n  (\u2200 (p : Thalion.G9000Clock.Pair), obs (Thalion.G9000Clock.deck p) = obs p) \u2192\n    Thalion.G9000Clock.Pair \u2192\n      \u00acThalion.Distinction.FactorsThroughImage obs Thalion.FrameSpinObservation.Spatial.phase"
+    },
+    "Thalion.FrameSpinObservation.Spatial.no_one_step": {
+      "source": "lean/Thalion/FrameSpinNative.lean",
+      "transitive_axioms": [
+        "propext"
+      ],
+      "type": "\u2200 (p : Thalion.G9000Clock.Pair), p \u2260 Thalion.G9000Clock.T p"
+    },
+    "Thalion.FrameSpinObservation.Spatial.no_three_steps": {
+      "source": "lean/Thalion/FrameSpinNative.lean",
+      "transitive_axioms": [
+        "propext"
+      ],
+      "type": "\u2200 (p : Thalion.G9000Clock.Pair),\n  p \u2260 Thalion.G9000Clock.T (Thalion.G9000Clock.T (Thalion.G9000Clock.T p))"
+    },
+    "Thalion.FrameSpinObservation.Spatial.no_two_steps": {
+      "source": "lean/Thalion/FrameSpinNative.lean",
+      "transitive_axioms": [
+        "propext"
+      ],
+      "type": "\u2200 (p : Thalion.G9000Clock.Pair), p \u2260 Thalion.G9000Clock.T (Thalion.G9000Clock.T p)"
+    },
+    "Thalion.FrameSpinObservation.Spatial.one_bit_for_deck_pairs": {
+      "source": "lean/Thalion/FrameSpinNative.lean",
+      "transitive_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "type": "\u2200 {O : Type u_1} (obs : Thalion.G9000Clock.Pair \u2192 O),\n  (\u2200 (p q : Thalion.G9000Clock.Pair), obs p = obs q \u2192 p = q \u2228 Thalion.G9000Clock.deck p = q) \u2192\n    Thalion.Distinction.FactorsThroughImage\n      (fun p => (obs p, (Thalion.FrameSpinObservation.Spatial.phaseState p).snd))\n      Thalion.FrameSpinObservation.Spatial.phase"
+    },
+    "Thalion.FrameSpinObservation.Spatial.rank_injective": {
+      "source": "lean/Thalion/FrameSpinNative.lean",
+      "transitive_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "type": "\u2200 (p q : Thalion.G9000Clock.Pair),\n  Thalion.FrameSpinObservation.Spatial.rank p = Thalion.FrameSpinObservation.Spatial.rank q \u2192 p = q"
+    },
+    "Thalion.FrameSpinObservation.Spatial.select_step": {
+      "source": "lean/Thalion/FrameSpinNative.lean",
+      "transitive_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "type": "\u2200 (a b c d : Nat),\n  a \u2260 b \u2192\n    a \u2260 c \u2192\n      a \u2260 d \u2192\n        b \u2260 c \u2192\n          b \u2260 d \u2192\n            c \u2260 d \u2192\n              Thalion.FrameSpinObservation.Spatial.select b c d a =\n                Thalion.r (Thalion.FrameSpinObservation.Spatial.select a b c d)"
+    },
+    "Thalion.FrameSpinObservation.Spatial.spatial_intertwines": {
+      "source": "lean/Thalion/FrameSpinNative.lean",
+      "transitive_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "type": "\u2200 (p : Thalion.G9000Clock.Pair),\n  Thalion.FrameSpinObservation.Spatial.phase (Thalion.G9000Clock.T p) =\n    Thalion.FrameSpinObservation.quarter (Thalion.FrameSpinObservation.Spatial.phase p)"
+    },
+    "Thalion.FrameSpinObservation.Spatial.spatial_turn": {
+      "source": "lean/Thalion/FrameSpinNative.lean",
+      "transitive_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "type": "\u2200 (p : Thalion.G9000Clock.Pair),\n  Thalion.FrameSpinObservation.Spatial.phaseState (Thalion.G9000Clock.T p) =\n    Thalion.r (Thalion.FrameSpinObservation.Spatial.phaseState p)"
+    },
+    "Thalion.FrameSpinObservation.axial_reference_noninjective": {
+      "source": "lean/Thalion/FrameSpinObservation.lean",
+      "transitive_axioms": [],
+      "type": "\u2200 (r : Thalion.State),\n  \u2203 s t,\n    s \u2260 t \u2227\n      Thalion.FrameSpinObservation.intensity (Thalion.FrameSpinObservation.phi r)\n          (Thalion.FrameSpinObservation.phi s) =\n        Thalion.FrameSpinObservation.intensity (Thalion.FrameSpinObservation.phi r)\n          (Thalion.FrameSpinObservation.phi t)"
+    },
+    "Thalion.FrameSpinObservation.equal_event_mass": {
+      "source": "lean/Thalion/FrameSpinObservation.lean",
+      "transitive_axioms": [
+        "Quot.sound"
+      ],
+      "type": "\u2200 {O : Type u_1} (w v : O \u2192 Nat),\n  (\u2200 (o : O), w o = v o) \u2192\n    \u2200 (test : O \u2192 Bool) (outcomes : List O),\n      Thalion.FrameSpinObservation.eventMass w test outcomes =\n        Thalion.FrameSpinObservation.eventMass v test outcomes"
+    },
+    "Thalion.FrameSpinObservation.equal_law_obstruction": {
+      "source": "lean/Thalion/FrameSpinObservation.lean",
+      "transitive_axioms": [
+        "propext",
+        "Classical.choice"
+      ],
+      "type": "\u2200 {X : Type u_1} {O : Type u_2} {Z : Type u_3} (w : X \u2192 O \u2192 Nat) (m : X \u2192 Z) (x y : X),\n  (\u2200 (o : O), w x o = w y o) \u2192\n    (\u2203 o, 0 < w x o) \u2192\n      m x \u2260 m y \u2192 \u00acThalion.Distinction.FactorsThroughImage (fun p => p.val.snd) fun p => m p.val.fst"
+    },
+    "Thalion.FrameSpinObservation.g9000_intertwines": {
+      "source": "lean/Thalion/FrameSpinObservation.lean",
+      "transitive_axioms": [
+        "propext"
+      ],
+      "type": "\u2200 (x : Thalion.G9000Clock.State \u00d7 Bool),\n  Thalion.FrameSpinObservation.decoratedPhi\n      (Thalion.AlternatingClock.advance Thalion.G9000Clock.F\n        (Thalion.AlternatingClock.carry Thalion.G9000Clock.color) x) =\n    Thalion.FrameSpinObservation.quarter (Thalion.FrameSpinObservation.decoratedPhi x)"
+    },
+    "Thalion.FrameSpinObservation.involution_readout": {
+      "source": "lean/Thalion/FrameSpinObservation.lean",
+      "transitive_axioms": [],
+      "type": "\u2200 {A : Type u_1} {O : Type u_2} (h : Thalion.FrameSpinObservation.Reversible A A) (obs : A \u2192 O),\n  (\u2200 (s : A), h.f (h.f s) = s) \u2192 \u2200 (s : A), obs (h.f s) = obs (h.b s)"
+    },
+    "Thalion.FrameSpinObservation.involution_to_quarter_zero": {
+      "source": "lean/Thalion/FrameSpinObservation.lean",
+      "transitive_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "type": "\u2200 {A : Type u_1} (t : A \u2192 A) (p : A \u2192 Int \u00d7 Int),\n  (\u2200 (s : A), t (t s) = s) \u2192\n    (\u2200 (s : A), p (t s) = Thalion.FrameSpinObservation.quarter (p s)) \u2192 \u2200 (s : A), p s = (0, 0)"
+    },
+    "Thalion.FrameSpinObservation.off_axis_reference": {
+      "source": "lean/Thalion/FrameSpinObservation.lean",
+      "transitive_axioms": [],
+      "type": "\u2200 (s t : Thalion.State),\n  Thalion.FrameSpinObservation.intensity (1, 2) (Thalion.FrameSpinObservation.phi s) =\n      Thalion.FrameSpinObservation.intensity (1, 2) (Thalion.FrameSpinObservation.phi t) \u2192\n    s = t"
+    },
+    "Thalion.FrameSpinObservation.quarter_invariant": {
+      "source": "lean/Thalion/FrameSpinObservation.lean",
+      "transitive_axioms": [
+        "propext"
+      ],
+      "type": "\u2200 (ref z : Int \u00d7 Int),\n  Thalion.FrameSpinObservation.intensity (Thalion.FrameSpinObservation.quarter ref)\n      (Thalion.FrameSpinObservation.quarter z) =\n    Thalion.FrameSpinObservation.intensity ref z"
+    },
+    "Thalion.FrameSpinObservation.real_reference_collision": {
+      "source": "lean/Thalion/FrameSpinObservation.lean",
+      "transitive_axioms": [],
+      "type": "Thalion.FrameSpinObservation.intensity (1, 0)\n      (Thalion.FrameSpinObservation.phi (Bool.true, Bool.false)) =\n    Thalion.FrameSpinObservation.intensity (1, 0)\n      (Thalion.FrameSpinObservation.phi (Bool.true, Bool.true)) \u2227\n  Thalion.FrameSpinObservation.phi (Bool.true, Bool.false) \u2260\n    Thalion.FrameSpinObservation.phi (Bool.true, Bool.true)"
+    },
+    "Thalion.FrameSpinObservation.reference_edge_iff": {
+      "source": "lean/Thalion/FrameSpinObservation.lean",
+      "transitive_axioms": [],
+      "type": "\u2200 {A : Type u_1} {X : Type u_2} {Y : Type u_3} {B : Type u_4} {U : Type u_5} {V : Type u_6}\n  (px : Thalion.FrameSpinObservation.Reversible A X)\n  (py : Thalion.FrameSpinObservation.Reversible A Y)\n  (qx : Thalion.FrameSpinObservation.Reversible B U)\n  (qy : Thalion.FrameSpinObservation.Reversible B V) (t : X \u2192 Y) (r' : U \u2192 V) (k : A \u2192 B),\n  (\u2200 (x : X), qy.f (k (py.b (t x))) = r' (qx.f (k (px.b x)))) \u2194\n    \u2200 (a : A), k (py.b (t (px.f a))) = qy.b (r' (qx.f (k a)))"
+    },
+    "Thalion.FrameSpinObservation.reflection_intertwines": {
+      "source": "lean/Thalion/FrameSpinObservation.lean",
+      "transitive_axioms": [],
+      "type": "\u2200 (s : Thalion.State),\n  Thalion.FrameSpinObservation.phi (Thalion.j s) =\n    Thalion.FrameSpinObservation.bar (Thalion.FrameSpinObservation.phi s)"
+    },
+    "Thalion.FrameSpinObservation.registered_reversal": {
+      "source": "lean/Thalion/FrameSpinObservation.lean",
+      "transitive_axioms": [],
+      "type": "\u2200 (s : Thalion.State),\n  Thalion.r s \u2260 Thalion.r (Thalion.r (Thalion.r s)) \u2227\n    Thalion.visible (Thalion.r s) = Thalion.visible (Thalion.r (Thalion.r (Thalion.r s)))"
+    },
+    "Thalion.FrameSpinObservation.reversal_iff": {
+      "source": "lean/Thalion/FrameSpinObservation.lean",
+      "transitive_axioms": [],
+      "type": "\u2200 {A : Type u_1} (h : Thalion.FrameSpinObservation.Reversible A A) (s : A),\n  h.f s \u2260 h.b s \u2194 h.f (h.f s) \u2260 s"
+    },
+    "Thalion.FrameSpinObservation.signed_reference_identity": {
+      "source": "lean/Thalion/FrameSpinObservation.lean",
+      "transitive_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "type": "\u2200 (a b c d : Int),\n  Thalion.FrameSpinObservation.intensity (a, b) (c, d) -\n      Thalion.FrameSpinObservation.intensity (a, b) (-c, -d) =\n    4 * (a * c + b * d)"
+    },
+    "Thalion.FrameSpinObservation.square_constraint": {
+      "source": "lean/Thalion/FrameSpinObservation.lean",
+      "transitive_axioms": [],
+      "type": "\u2200 {A : Type u_1} {B : Type u_2} (t : A \u2192 A) (r' : B \u2192 B) (phi : A \u2192 B),\n  (\u2200 (a : A), phi (t a) = r' (phi a)) \u2192 \u2200 (s : A), t (t s) = s \u2192 r' (r' (phi s)) = phi s"
+    },
+    "Thalion.FrameSpinObservation.supplemental_iff_embeddings": {
+      "source": "lean/Thalion/FrameSpinObservation.lean",
+      "transitive_axioms": [
+        "Classical.choice"
+      ],
+      "type": "\u2200 {X : Type u_1} {O : Type u_2} {Z : Type u_3} {K : Type u_4} (obs : X \u2192 O) (m : X \u2192 Z),\n  (\u2203 enc, Thalion.Distinction.FactorsThroughImage (fun x => (obs x, enc x)) m) \u2194\n    \u2200 (o : O),\n      \u2203 code, \u2200 (a b : Thalion.FrameSpinObservation.AnswersAt obs m o), code a = code b \u2192 a = b"
+    },
+    "Thalion.FrameSpinObservation.transcript_recovery_iff": {
+      "source": "lean/Thalion/FrameSpinObservation.lean",
+      "transitive_axioms": [
+        "propext",
+        "Classical.choice"
+      ],
+      "type": "\u2200 {X : Type u_1} {O : Type u_2} {Z : Type u_3} (w : X \u2192 O \u2192 Nat) (m : X \u2192 Z),\n  (Thalion.Distinction.FactorsThroughImage (fun p => p.val.snd) fun p => m p.val.fst) \u2194\n    \u2200 (x y : X) (o : O), 0 < w x o \u2192 0 < w y o \u2192 m x = m y"
+    },
+    "Thalion.FrameSpinObservation.turn_intertwines": {
+      "source": "lean/Thalion/FrameSpinObservation.lean",
+      "transitive_axioms": [],
+      "type": "\u2200 (s : Thalion.State),\n  Thalion.FrameSpinObservation.phi (Thalion.r s) =\n    Thalion.FrameSpinObservation.quarter (Thalion.FrameSpinObservation.phi s)"
+    },
+    "Thalion.FrameSpinObservation.two_axial_references": {
+      "source": "lean/Thalion/FrameSpinObservation.lean",
+      "transitive_axioms": [],
+      "type": "\u2200 (s t : Thalion.State),\n  Thalion.FrameSpinObservation.intensity (1, 0) (Thalion.FrameSpinObservation.phi s) =\n      Thalion.FrameSpinObservation.intensity (1, 0) (Thalion.FrameSpinObservation.phi t) \u2192\n    Thalion.FrameSpinObservation.intensity (0, 1) (Thalion.FrameSpinObservation.phi s) =\n        Thalion.FrameSpinObservation.intensity (0, 1) (Thalion.FrameSpinObservation.phi t) \u2192\n      s = t"
+    }
+  },
+  "toolchain": "leanprover/lean4:v4.16.0"
+}

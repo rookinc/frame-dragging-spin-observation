@@ -1,0 +1,39 @@
+\section{Which answers survive the observation?}\label{sec:recovery}
+An admissible history $x\in X$ includes the preparation, routing, histories of the apparatus and any nuisance parameters allowed to vary. A known, fixed setting can index the experiment. A setting that varies and is read belongs in $O(x)$. A promise restricts $X$. Treating an unknown setting as known changes the question.
+
+\begin{theorem}[Historical recovery on attainable receipts]\label{thm:recovery}
+Let $O:X\to Y$ and $M:X\to Z$. There exists a decoder on $O(X)$ with $D(O(x))=M(x)$ for every $x$ if and only if $M$ is constant on every fiber of $O$.
+\end{theorem}
+\begin{proof}
+Applying a decoder to equal inputs gives equal answers. Conversely the relation $\{(O(x),M(x)):x\in X\}$ assigns precisely one answer to each attained observation if $M$ is fiber-constant. Its graph defines the decoder, including when the image is empty.
+\end{proof}
+This is the criterion imported from the historical-recovery paper \cite[Theorem 1]{CaveRecovery}. A total extension to all possible receipt strings could require a default value. No speed bound follows from this proof. A finite enumerated domain with computable $O$ and $M$ and decidable equality on readings gives a table by inspection. The cost of building, storing and addressing the table must be paid in a computational model.
+
+\paragraph{Omitted calibration.}
+Suppose two allowed calibrations $k_1,k_2$ of the same run leave its complete record unchanged and give different answers in the requested units. Theorem~\ref{thm:recovery} rules out uniform exact recovery. The qualifier about different answers matters. At zero distance, two scale factors give the same length. Supplying a calibration alongside the receipt resolves that obstruction only if the augmented fibers are answer-constant. A unit convention alone creates no physical lattice, elementary clock or action quantum.
+
+\paragraph{How many extra symbols?}
+For finite nonempty $X$ write $Q_y=\{M(x):O(x)=y\}$. With an encoder that can inspect $x$, and a shared table that may depend on $y$, the least supplemental alphabet size is
+\[
+       K=\max_{y\in O(X)}|Q_y|.
+\]
+At a maximizing fiber, different answers need different labels. Conversely, number the distinct answers separately in each fiber and send their local index. The worst-case fixed-width cost is $\lceil\log_2 K\rceil$ bits. These statements charge storage of a supplemental field only. The earlier paper \cite[Section 5]{CaveRecovery} already gives this bound and the exact separation test for a particular supplemental record.
+
+\begin{theorem}[When the encoder itself has a restricted view]\label{thm:graph}
+Let $X$ be finite and nonempty. An encoder sees only $A(x)$ and sends $e(A(x))$. A decoder receives $(O(x),e(A(x)))$. Form a graph on $A(X)$ by joining $A(x)$ and $A(x')$ whenever $O(x)=O(x')$ and $M(x)\ne M(x')$. A self-loop makes exact recovery impossible for every message alphabet. Otherwise the least cardinality of a freely chosen message alphabet is the chromatic number of this graph.
+\end{theorem}
+\begin{proof}
+The characterization of a sufficient added record says exactly that the endpoints of each listed edge must receive distinct messages. A collision at a single encoder view cannot be separated. In the loop-free case every admissible labeling is a proper coloring, and every proper coloring separates all the required pairs. Apply Theorem~\ref{thm:recovery} to the two-field record.
+\end{proof}
+This theorem and its triangle example are imported from \cite[Appendix A]{CaveRecovery}. The graph formulation is also a single-use zero-error coding construction \cite{charpenay2024}. Take possible recorder readings $u,v,w$. Each receiver setting is one unordered edge $uv,vw,wu$, with its two endpoint histories requiring opposite answers. Each fiber contains just two answers. The recorder sees the endpoint alone, and the receiver sees the edge. All three endpoint pairs conflict, so three recorder symbols are necessary and sufficient. If the encoder also knows the edge, two symbols suffice. Local access can change the minimum even when the fiber sizes are unchanged. This finite combinatorial characterization supplies no physical mechanism for acquiring $A$.
+
+\paragraph{Probability laws and finite transcripts.}
+Fix a protocol, including choices of settings, common nuisance variables, adaptive controls, discarded outcomes and the information actually retained. Let $P_x$ be its normalized probability mass function on a finite transcript alphabet $T$. Exact identification from the law is Theorem~\ref{thm:recovery} applied with $O(x)=P_x$. Perfect identification from one transcript has a stronger criterion. For every $t$, all $x$ with $P_x(t)>0$ must require the same answer. Necessity follows by applying the decoder at $t$. Assigning that common answer on the union of the supports proves sufficiency.
+
+For two different requested answers with laws $p,q$ and equal prior weights, even a randomized decision rule has maximum success
+\[
+ \tfrac12\sum_{t\in T}\max(p(t),q(t))
+       =\tfrac12(1+\operatorname{TV}(p,q)),\qquad
+ \operatorname{TV}(p,q)=\tfrac12\sum_t|p(t)-q(t)|.
+\]
+At each $t$ choose the more likely hypothesis. A randomized choice is a convex combination of the two contributions. Equal laws limit success to one half, while partially overlapping distinct laws allow some inference. For independent repetitions of the same fixed law, an outcome with different probabilities yields a consistent frequency test by the law of large numbers. Independence must be supplied. Under one hypothesis let a fair bit be repeated twice and under the other let the second bit be its complement. Each run separately looks fair. The two-run supports $\{00,11\}$ and $\{01,10\}$ are disjoint, giving perfect identification. This is why an interferometer or Bell calculation must specify the whole repeated experiment.

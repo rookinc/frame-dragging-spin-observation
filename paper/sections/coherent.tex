@@ -1,0 +1,127 @@
+\section{Interference as a transported comparison}
+\label{sec:coherent}
+
+Fix a pure unit vector $s$ at the input, two coherent alternatives, and
+unitary maps $U_L(x),U_R(x)$ to the same detector fiber. Use the inner
+product conjugate-linear in its first slot. At screen position $x$, let
+$a_L(x),a_R(x)$ be independently specified scalar propagation amplitudes.
+The detector is linear in incident intensity and sums over unresolved
+internal components. Addition of complex amplitudes and the squared-norm
+rule are assumptions of this extension. These are familiar quantum
+rules \cite{feynman1948}. A native reversible action alone supplies neither.
+Expansion gives
+\begin{align}
+ \Psi(x)&=a_L U_Ls+a_R U_Rs, \\
+ I(x)&=|a_L|^2+|a_R|^2+
+ 2\operatorname{Re}\!\left[\overline{a_L}a_R\,c(x)\right],
+ & c(x)&=\langle s,U_L^\dagger U_Rs\rangle.  \label{eq:relative}
+\end{align}
+The overlap satisfies $|c|\leq 1$. If both maps arise from a common
+connection and paths with matching endpoints, $U_L^\dagger U_R$
+is transport around the loop obtained by following $R$ and returning on
+$L$. A comparison of two arbitrary control operations requires no such
+connection. For a nondegenerate adiabatically transported eigenline, one
+may assign a geometric phase to its connection under the hypotheses of
+Berry and Simon \cite{berry1984,simon1983}. In an action-based model the
+weight can contain $\exp(iS/\hbar)$ \cite{feynman1948}. In either case
+the bookkeeping must assign each phase once. Moving a scalar factor
+$e^{i\theta_j}$ into $U_j$ and $e^{-i\theta_j}$ into $a_j$ leaves the
+arm unchanged. No value of $\hbar$ is obtained by this reassignment.
+
+\paragraph{What can a reference identify?}
+For a repeatable preparation and the same unknown overlap $c$, subtract
+the calibrated backgrounds at settings $k$. The resulting ideal
+measurements have coordinates $2\operatorname{Re}(w_k c)$ with
+$w_k=\overline{a_{L,k}}a_{R,k}$. On the entire complex unit disk these
+measurements identify $c$ exactly if and only if the rows
+$(\operatorname{Re}w_k,-\operatorname{Im}w_k)$ span $\mathbb R^2$.
+Indeed, this row matrix acts on $(\operatorname{Re}c,\operatorname{Im}c)$.
+Rank two gives a left inverse. At smaller rank take zero and a sufficiently
+short nonzero vector in its kernel. Both are in the disk and have equal
+observations. This full-disk domain is physically attainable in the
+declared two-component model: take input $e_1$ and a unitary with first
+column $(c,\sqrt{1-|c|^2})$. The experiment determines only this matrix
+element. Even the entire complex overlap gives identical data for the
+distinct operations $I$ and $\operatorname{diag}(1,-1)$ on input $e_1$.
+With drifting preparations or unknown arm weights the row test does not
+apply.
+
+For general vectors $v,u$, direct expansion gives the exact identity
+\[
+    \|v+u\|^2-\|v-u\|^2=4\operatorname{Re}\langle v,u\rangle .
+\]
+A common final unitary preserves both norms, including a common phase.
+Changing input and output coordinates by $S,W$ sends $s$ to $Ss$ and
+$U_j$ to $WU_jS^\dagger$ and leaves the entire intensity fixed. Reversing
+one sign reverses the cross term. The change is visible at that setting
+exactly when its real part is nonzero. Orthogonal unresolved internal
+states give zero overlap. For arms of equal magnitude, varying only their
+relative phase gives visibility $(I_{\max}-I_{\min})/(I_{\max}+I_{\min})
+=|c|$, assuming nonzero throughput. Englert gives a visibility bound
+when a path marker is included \cite{englert1996}. Complete which-way
+information and loss of interference here refer to the specified
+unconditioned detector.
+
+\begin{center}
+\begin{tabular}{c|rr}
+relative setting $z$ & $J_1(z)$ & $J_i(z)$ \\ \hline
+$1$ & 4 & 2 \\
+$i$ & 2 & 4 \\
+$-1$ & 0 & 2 \\
+$-i$ & 2 & 0
+\end{tabular}
+\end{center}
+Here $J_r(z)=|r+z|^2$ in common ideal intensity units. With the phase
+alphabet restricted to the four rows, the pair of means distinguishes
+every setting. A bare norm gives the same answer for all four.
+One Cartesian reference leaves a pair unresolved. If the apparatus
+admits arbitrary calibrated references, even one can suffice on this
+finite domain: $r=1+2i$ gives $8,10,4,2$ respectively. The reference
+alphabet is part of the experiment. To make the sample/mean distinction
+concrete, take equal incident arms and a lossless balanced two-output
+recombiner. For unit $r,z$ its plus-port probability is $J_r(z)/4$.
+With independent pulses at $r=1,i$, the outcome $(+,+)$ occurs with
+probability $1/2$ under each of $z=1,i$. The distinct pairs of means
+do not supply zero-error decoding from these two clicks.
+
+\paragraph{A physical screen requires spatial propagation.}
+Take monochromatic, mutually coherent, uniformly illuminated rectangular
+slits of width $b$, center separation $d>b$, and a distant screen at
+$L$. In scalar Fraunhofer diffraction the slit integral of
+$e^{ik y\sin\theta}$ gives a common factor
+$\operatorname{sinc}(\pi b\sin\theta/\lambda)$ and opposite
+center phases $\pm\pi d\sin\theta/\lambda$.
+Here $k=2\pi/\lambda$ and $\operatorname{sinc}(t)=\sin(t)/t$ by
+continuity at zero. At small angles $\sin\theta\simeq x/L$.
+For an internal comparison that is uniform over the slits and constant
+across the plotted field, the intensity normalized to the aligned
+on-axis maximum is therefore
+\[
+ \frac{I(x)}{I_0}=
+ \tfrac12\operatorname{sinc}^2\!\left(\frac{\pi b x}{\lambda L}\right)
+ \left[1+\operatorname{Re}\!\left(e^{2\pi i d x/(\lambda L)}c\right)\right].
+\]
+For $c=1$ this is the ordinary double-slit prediction in flat spacetime
+\cite{openstaxoptics}. The fringe factor has pitch $\lambda L/d$.
+The finite envelope can shift actual local maxima and suppress an order
+altogether. The first envelope zeros occur at $x=\pm\lambda L/b$.
+With the sign convention displayed, a known phase $\arg c$ translates the
+fringe factor by $-(\lambda L/d)\arg(c)/(2\pi)$, while the envelope
+stays fixed. A phase label drawn from a native cyclic character could
+supply $c$ in an added, calibrated implementation. It contains no slit
+width, wavelength, illumination law, detector efficiency, or screen
+distance. A fitted shift alone cannot distinguish different sources of
+the same relative phase.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.91\linewidth]{figures/slit_screen.png}
+\caption{Predicted relative intensity for $\lambda=500$ nm, $L=4$ m,
+$d=0.20$ mm and $b=0.050$ mm. The fringe factor has a 10 mm pitch and
+the envelope first vanishes at 40 mm from the center. A relative minus
+sign moves fringes by half a period. An orthogonal internal marker
+removes them at this unresolved detector. The curves use prescribed
+optical parameters and are floating-point evaluations of the displayed
+model. No detection counts were sampled.}
+\label{fig:slits}
+\end{figure}

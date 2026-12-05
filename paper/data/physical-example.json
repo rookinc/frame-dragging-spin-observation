@@ -1,0 +1,13 @@
+{
+  "inputs": {
+    "G_SI": 6.6743e-11,
+    "J_kg_m2_s": 1e+41,
+    "M_kg": 2e+30,
+    "c_m_s": 299792458.0,
+    "r_m": 10000000.0
+  },
+  "kerr_delay_s": -2.076955941910239e-09,
+  "model": "prescribed examples, rounded IEEE binary64",
+  "schwarzschild_delay_s": -2.076955941910239e-09,
+  "schwarzschild_omega_rad_s": -1.485232053823733e-07
+}

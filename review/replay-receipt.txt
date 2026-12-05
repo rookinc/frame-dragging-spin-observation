@@ -1,0 +1,5 @@
+p8 PASS pulse calibration, 4198 rational cases, 4 binary encoders, 2 admit port decoding, 0 admit count-only decoding
+p9 PASS swapped ports, 6260 rational cases, 2560 decoded, 2848 opposite-order collisions, 852 ties
+p10 PASS bounded swap 1680 receipt classifications
+planck PASS existing transducer: 189000 native digit/readout checks, 9000 zero/twenty aliases, exact rational labels 1/2, 1, 2.
+Native incidence transport replay only; no native coupling-matrix replay or physical Planck calibration.

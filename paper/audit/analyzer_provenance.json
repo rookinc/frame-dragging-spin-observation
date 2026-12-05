@@ -1,0 +1,236 @@
+{
+  "input_pins": {
+    "A3 TOM-QM-025 PDF": {
+      "library_file_id": "libfile_fde3_f-3f10015dc14081919220c0ab37a0f410_49e008ebf4888191aa3c13bfa6801182",
+      "sha256": "99a34fe4c9562418997844b47a6eaf4f5f4013161d36dc4e94b47de2efd6a07b"
+    },
+    "A4 EPR paper v0.1": {
+      "library_file_id": "libfile_5da9253efa3c8191af193d1497e6a3a7",
+      "sha256": "00ce9a2ff05afbc2f138f4ff6cef376fb1c7e392a90af38545d4d595a5cc5598"
+    },
+    "Native EPR bridge checkpoint note": {
+      "library_file_id": "libfile_6cd762e9ba90819181836285e7ed4c87",
+      "sha256": "912cea10c0944fca2611533cf1fe834ac09474209652c25296b7a37e04a116c2"
+    },
+    "Native EPR bridge checkpoint archive": {
+      "library_file_id": "libfile_5ba2ad4e945c8191bde96b398ebef739",
+      "sha256": "9bd07ca9063b186b061d76bd221adea42bfc8779d29fcc14dc3237d94737f0be"
+    },
+    "QR Structure Sweep 2 full record": {
+      "library_file_id": "libfile_4cab86fa0d7481918cff7c213fe827c0",
+      "sha256": "af5edf4da5d02e25d9fbd58e818b2d059e742f3663bd27fbc5cac8d41f9168b8"
+    },
+    "QR terminology (Sept 24)": {
+      "filename": "qr_core_terms_2026-09-24.md",
+      "sha256": "275ba64f0e601a5d58b54873f918214fcd22019c6a32801be93dcd568a6f7f81"
+    },
+    "Sweep 2 review (archive authoritative)": {
+      "filename": "qr_sweep2_review_2026-09-24.md",
+      "sha256": "0b7e19bc0f918113a40ec1e02f38e8d5c0d2120c3dc3fe4dcb16862d3ea2c78c"
+    }
+  },
+  "snapshot_file_hashes_checked": [
+    {
+      "path": "NATIVE_TENSOR_GATE.json",
+      "bytes": 3276,
+      "sha256": "5ba983f24f98ba24f8b007b80d10d235b09ff76394ddcf7ca0c523f3cf845a15"
+    },
+    {
+      "path": "OPERATOR_GATE.json",
+      "bytes": 1004,
+      "sha256": "c8139707637ce5c93109bbc8290a22064fcd6cfed0d68a8b0a785baaac8e7fe1"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6063,
+      "sha256": "912cea10c0944fca2611533cf1fe834ac09474209652c25296b7a37e04a116c2"
+    },
+    {
+      "path": "RESULTS.json",
+      "bytes": 1940,
+      "sha256": "16570136e1346155b46754561b9785c8c2fa4f39ad04a965c4460959fb570d99"
+    },
+    {
+      "path": "exact_q5.py",
+      "bytes": 3766,
+      "sha256": "f680c8a62b8baa118ae4ddf738767c05e651c46d76aa346d88e42ababad0da01"
+    },
+    {
+      "path": "native_tensor_gate.py",
+      "bytes": 3676,
+      "sha256": "6554c3ac16aa72e5e33862c5953465dadbe6c465052bc041c4bfbfb3f8329542"
+    },
+    {
+      "path": "operator_gate.py",
+      "bytes": 3770,
+      "sha256": "a119e7d77bc63081848c685f5e2c60c79444704c750b190a370237761b8babf0"
+    },
+    {
+      "path": "registration_sources/21-gap-a-answer-pair-generator/artifacts/json/c_transition_block_order_derivation_021.v1.json",
+      "bytes": 12343,
+      "sha256": "d3351c6677188afb0db59e47929c5cfd7027d9c2e88c890641c5104a75d2cc46"
+    },
+    {
+      "path": "registration_sources/21-gap-a-answer-pair-generator/artifacts/json/native_rule_member_alignment_012.v1.json",
+      "bytes": 37617,
+      "sha256": "d1a5e475bd4c599948f7a7dfd3599ac1b6a0bea14afd667ec34cad7de5d504c2"
+    },
+    {
+      "path": "registration_sources/21-gap-a-answer-pair-generator/scripts/c_transition_block_order_derivation_021.py",
+      "bytes": 15862,
+      "sha256": "f7a6e95ee214a964f94e3bcffdb987f59a32efb83b92db6ef86ef767cd6e0fd9"
+    },
+    {
+      "path": "registration_sources/21-gap-a-answer-pair-generator/scripts/native_rule_member_alignment_012.py",
+      "bytes": 11131,
+      "sha256": "f0edd2846aef78ec6766f4dc873f41da2e8e03fca3679816c192498e0104224e"
+    },
+    {
+      "path": "registration_sources/41-order-4-dodecahedral-residue/artifacts/json/g1800_wxyzti_native_b_reused_pair_incidence_121.v1.json",
+      "bytes": 24081,
+      "sha256": "e19c2a925c8a22c0b9591014b2eb19225406002b8638833337ec7e9ea4374d84"
+    },
+    {
+      "path": "registration_sources/41-order-4-dodecahedral-residue/artifacts/provenance/project41_native_v4_deck_coordinate_corrected_201h808c.v1.json",
+      "bytes": 4055,
+      "sha256": "d8e81d010dbab446341afc2ff3f71aab98ae9b1c1f8b7c3ee8c37e25b58381ad"
+    },
+    {
+      "path": "registration_sources/41-order-4-dodecahedral-residue/artifacts/provenance/project41_native_v4_full_literal_naming_201h815.v1.json",
+      "bytes": 3199,
+      "sha256": "eb2598ac7bdbb65252309803ac1999192f9c862ccd77ab7f7da6b3e8b7bf7afb"
+    },
+    {
+      "path": "registration_sources/41-order-4-dodecahedral-residue/scripts/audit_g1800_wxyzti_native_b_reused_pair_incidence_121.py",
+      "bytes": 15696,
+      "sha256": "d1cd6ab783b1ad1c9ebb6a381f786c3de151382cddcb215c0743c16a722650b9"
+    },
+    {
+      "path": "registration_sources/41-order-4-dodecahedral-residue/scripts/project41_native_v4_deck_coordinate_corrected_201h808c.py",
+      "bytes": 10170,
+      "sha256": "62e1f02143bc04206f60a58b27084f1d24d7832c9d76855d127950e663c97314"
+    },
+    {
+      "path": "registration_sources/41-order-4-dodecahedral-residue/scripts/project41_native_v4_full_literal_naming_201h815.py",
+      "bytes": 8563,
+      "sha256": "f9f5929705e23b2092b99295a7e5e9dfb4e853203e56b5eb3d89be9a946af9f4"
+    },
+    {
+      "path": "registration_sources/41-order-4-dodecahedral-residue/sources/upstream/g60_native_generator_input_bundle_001.v1.json",
+      "bytes": 31101,
+      "sha256": "d9ad376911b03cad2aa0f9214b5372de78135ca6fa3b72e56da5f3478f9771ee"
+    },
+    {
+      "path": "sources/bundle.json",
+      "bytes": 31101,
+      "sha256": "d9ad376911b03cad2aa0f9214b5372de78135ca6fa3b72e56da5f3478f9771ee"
+    },
+    {
+      "path": "sources/native_actions.json",
+      "bytes": 17937025,
+      "sha256": "e5c71246c14e398f47465a27b8e479984cb8ded695c56be742f9a0d92f2738f9"
+    },
+    {
+      "path": "sources/native_projectors.json",
+      "bytes": 334649,
+      "sha256": "2b7c85cd43ee2d3865cf996938779e94ba441ef70d59624265ae3d2f23121482"
+    },
+    {
+      "path": "sources/previous_native.json",
+      "bytes": 5676,
+      "sha256": "050fd9fa9f452bf7d47e4b1759842b7274dabb9730480d4bcba544b30cb47692"
+    },
+    {
+      "path": "sources/projection.json",
+      "bytes": 4055,
+      "sha256": "d8e81d010dbab446341afc2ff3f71aab98ae9b1c1f8b7c3ee8c37e25b58381ad"
+    },
+    {
+      "path": "verify.py",
+      "bytes": 5021,
+      "sha256": "73466a2d28d361c7ba5bee94862c5c0d2a8cbb7819f3a57bce3b3fef0b949a03"
+    }
+  ],
+  "upstream_versioned_input_and_script_hashes": {
+    "rookinc/2_epr_joint_chiral_transduction@c01b80e4c27a4abb3ec0437c83d0a5e377e7c1d9/artifacts/json/epr_algebraic_assembly_lock_042.v1.json": "8aaf4cb894a3f8058af913e0e1727d4a6ec32149b3344b6394852e0e921752b5",
+    "rookinc/2_epr_joint_chiral_transduction@c01b80e4c27a4abb3ec0437c83d0a5e377e7c1d9/artifacts/json/epr_heralded_conditional_hilbert_table_035.v1.json": "8ee43a099ba38e302c0c02dd29975846e16dd9dce37225945d9164e90285ccfc",
+    "rookinc/2_epr_joint_chiral_transduction@c01b80e4c27a4abb3ec0437c83d0a5e377e7c1d9/artifacts/json/epr_heralded_local_table_obstruction_039.v1.json": "ebbfabf07a59add9f0ffd9f6dead668a65762f22225818e375562912e84617f8",
+    "rookinc/2_epr_joint_chiral_transduction@c01b80e4c27a4abb3ec0437c83d0a5e377e7c1d9/artifacts/json/epr_native_bilinear_kernel_uniqueness_037.v1.json": "e087f02cde50f66c39621bc1a519dc53a2f68a1415a181c31b2a1fb84d0c8db9",
+    "rookinc/2_epr_joint_chiral_transduction@c01b80e4c27a4abb3ec0437c83d0a5e377e7c1d9/artifacts/json/epr_native_joint_contraction_kernel_040b.v1.json": "e0e5743b3bf896b1383af8002558107b90ce70da881fa10ed5181ef3ac0418a4",
+    "rookinc/2_epr_joint_chiral_transduction@c01b80e4c27a4abb3ec0437c83d0a5e377e7c1d9/artifacts/json/epr_native_rank3_kernel_visibility_038.v1.json": "df26be78508103aa7aac685ffc22ddfb3f8421958a7b1848d9d11291851e5706",
+    "rookinc/2_epr_joint_chiral_transduction@c01b80e4c27a4abb3ec0437c83d0a5e377e7c1d9/artifacts/json/epr_native_symmetry_weighting_reduction_036.v1.json": "984646506f14b78db243c4e9544ad9d41efcd3c8c8da7d9f06480e2be71c8a4c",
+    "rookinc/2_epr_joint_chiral_transduction@c01b80e4c27a4abb3ec0437c83d0a5e377e7c1d9/artifacts/json/epr_unique_binary_weight_closure_041.v1.json": "4ce7fb0d8edda142ffdf42cfcd483b59a0dfcabe2d2efb226f8922f8c578b7fe",
+    "rookinc/2_epr_joint_chiral_transduction@c01b80e4c27a4abb3ec0437c83d0a5e377e7c1d9/scripts/audits/epr_algebraic_assembly_lock_042.py": "bfb4958c77c2ba1778c1027b91ba974736bb0d7fe7ca7ea1886243bbf61e47e7",
+    "rookinc/2_epr_joint_chiral_transduction@c01b80e4c27a4abb3ec0437c83d0a5e377e7c1d9/scripts/audits/epr_heralded_local_table_obstruction_039.py": "aa7d525a485cdcf2773c84805eac4bdc3ac2d4a2e152d04597cfc457aee11ce2",
+    "rookinc/3_registered_measure_correspondence@1bf0fa9dcf992e4d2bfda656d4c21717d48fb4ef/artifacts/json/registered_measure_bell_local_causal_boundary_018.v1.json": "8562f7a7e17b9d1e5ccc46a0170777b2d1370393ffa5a6d8b139dc1e03ca4099",
+    "rookinc/3_registered_measure_correspondence@1bf0fa9dcf992e4d2bfda656d4c21717d48fb4ef/artifacts/json/registered_measure_bounded_residual_frequency_witness_006.v1.json": "7aaca4def57147ac30dee2b3e91bd8380dbe5c9f2d2813b4acadc5e9459bb264",
+    "rookinc/3_registered_measure_correspondence@1bf0fa9dcf992e4d2bfda656d4c21717d48fb4ef/artifacts/json/registered_measure_contextual_multiplexing_016.v1.json": "d6142d73d167187227c1adf35ca11d8c6004b9f9221f7f10d6db9b71015855b7",
+    "rookinc/3_registered_measure_correspondence@1bf0fa9dcf992e4d2bfda656d4c21717d48fb4ef/artifacts/json/registered_measure_dihedral_carry_boundary_008.v1.json": "b07ee2c0a2d27c686dedb19cd7e275124192510ec071cedee3b83e322fc212df",
+    "rookinc/3_registered_measure_correspondence@1bf0fa9dcf992e4d2bfda656d4c21717d48fb4ef/artifacts/json/registered_measure_exact_sturmian_conjugacy_011.v1.json": "54cc68cd0798b0508dc32ff975b50f63f21f8aec980f0f839aa62a8853b4b3fe",
+    "rookinc/3_registered_measure_correspondence@1bf0fa9dcf992e4d2bfda656d4c21717d48fb4ef/artifacts/json/registered_measure_face_instrument_realization_boundary_020.v1.json": "34bead8d55d9127ce504401c2ca0ad75c7d56c728b8f93e81457954827eaff8e",
+    "rookinc/3_registered_measure_correspondence@1bf0fa9dcf992e4d2bfda656d4c21717d48fb4ef/artifacts/json/registered_measure_finite_count_obstruction_001.v1.json": "aec0b3d724f307ae8a771a3bc2a81117e8414922519fe67dd2bdec1217163bea",
+    "rookinc/3_registered_measure_correspondence@1bf0fa9dcf992e4d2bfda656d4c21717d48fb4ef/artifacts/json/registered_measure_finite_morphism_weight_witness_009.v1.json": "cd57efc2790a8d3d8f0d813730b00ff162cdf4cd0fc1cd4f7b93a148159f5468",
+    "rookinc/3_registered_measure_correspondence@1bf0fa9dcf992e4d2bfda656d4c21717d48fb4ef/artifacts/json/registered_measure_finite_rule_irrational_frequency_witness_002.v1.json": "dbcf4c75668182e60aa774aafe75ba4ec2b67fedde782e461c082338e1b637b4",
+    "rookinc/3_registered_measure_correspondence@1bf0fa9dcf992e4d2bfda656d4c21717d48fb4ef/artifacts/json/registered_measure_four_cell_toggle_lift_015.v1.json": "cef333e07575b78228024d9824d96b229c523b011c9c83b2316e3f34513506e1",
+    "rookinc/3_registered_measure_correspondence@1bf0fa9dcf992e4d2bfda656d4c21717d48fb4ef/artifacts/json/registered_measure_joint_pair_square_witness_003.v1.json": "97d2cf12b708ecc2d717dcc79c3804ca3348e1be98c36e2d6ad5c7cbf65b5229",
+    "rookinc/3_registered_measure_correspondence@1bf0fa9dcf992e4d2bfda656d4c21717d48fb4ef/artifacts/json/registered_measure_joint_registration_causal_boundary_017.v1.json": "95bf29ba636a3874771b8cc5fb1290942a1b53e4d609d889eb1bc3421b97850a",
+    "rookinc/3_registered_measure_correspondence@1bf0fa9dcf992e4d2bfda656d4c21717d48fb4ef/artifacts/json/registered_measure_local_projector_joint_interface_019.v1.json": "fb947a684ec808378cbd46c2888fbda7a3ab1dfe8f76cd27d32acf248da053e7",
+    "rookinc/3_registered_measure_correspondence@1bf0fa9dcf992e4d2bfda656d4c21717d48fb4ef/artifacts/json/registered_measure_mechanical_history_unification_010.v1.json": "95025f357582feef8b529d2a5982230bd9d817550a236328bca1b45369ea98d9",
+    "rookinc/3_registered_measure_correspondence@1bf0fa9dcf992e4d2bfda656d4c21717d48fb4ef/artifacts/json/registered_measure_native_accumulator_provenance_007.v1.json": "ccd59c86f29acd239ceef09a093fa09ba45d897b62d7576eedc2211556838359",
+    "rookinc/3_registered_measure_correspondence@1bf0fa9dcf992e4d2bfda656d4c21717d48fb4ef/artifacts/json/registered_measure_native_provenance_boundary_013.v1.json": "dff31f5b8f83c10e49f4464fcebb5ddf97955cbb5a7e7b80aa26db43438c30ab",
+    "rookinc/3_registered_measure_correspondence@1bf0fa9dcf992e4d2bfda656d4c21717d48fb4ef/artifacts/json/registered_measure_native_spectral_quadratic_register_005.v1.json": "2b9464bf3f88fd68c1bf61cc3a910ad10fd8a262f57c4c8fdf9d26bce4b39f8e",
+    "rookinc/3_registered_measure_correspondence@1bf0fa9dcf992e4d2bfda656d4c21717d48fb4ef/artifacts/json/registered_measure_pair_square_layer_placement_004.v1.json": "b2043ca92aea74b3b377a87cf2890c6dc707b3a61b0bd23661f25c598370015e",
+    "rookinc/3_registered_measure_correspondence@1bf0fa9dcf992e4d2bfda656d4c21717d48fb4ef/artifacts/json/registered_measure_path_history_provenance_limit_014.v1.json": "4ebea622a70aab7a8fad516656f187f13da584812e3bdbd75d5121db9dcab726",
+    "rookinc/3_registered_measure_correspondence@1bf0fa9dcf992e4d2bfda656d4c21717d48fb4ef/artifacts/json/registered_measure_program_reclosure_022.v1.json": "8c09179b48f97d5d05f5540f495b60fedcc4f17823e882f0cb7fde66fb3c9475",
+    "rookinc/3_registered_measure_correspondence@1bf0fa9dcf992e4d2bfda656d4c21717d48fb4ef/artifacts/json/registered_measure_static_binary_history_no_go_012.v1.json": "f3ed8f68fcfda77e07960ce18956df65f6472e28a2ea33cf66829cb3d19ae1b0",
+    "rookinc/3_registered_measure_correspondence@1bf0fa9dcf992e4d2bfda656d4c21717d48fb4ef/scripts/audits/registered_measure_contextual_multiplexing_016.py": "d65c726751659b2274a3da14d6049991278b056fd439dca7117a11084f2ce659",
+    "rookinc/3_registered_measure_correspondence@1bf0fa9dcf992e4d2bfda656d4c21717d48fb4ef/scripts/audits/registered_measure_face_instrument_realization_boundary_020.py": "a43156f747e166d8babefe94d7925106413070628dfced2f8f12994594baad57",
+    "rookinc/3_registered_measure_correspondence@1bf0fa9dcf992e4d2bfda656d4c21717d48fb4ef/scripts/audits/registered_measure_local_projector_joint_interface_019.py": "5619e99b60a22b089ad3849872b318e66acc229bc2f3e2fd61ddad0f4f1d7c0d",
+    "rookinc/3_registered_measure_correspondence@1bf0fa9dcf992e4d2bfda656d4c21717d48fb4ef/scripts/audits/registered_measure_program_reclosure_022.py": "acbf3151e9f0ea1a67873367849a5c40c7cee80f69cca24dafa56c14a49461a2",
+    "rookinc/3_registered_measure_correspondence@1bf0fa9dcf992e4d2bfda656d4c21717d48fb4ef/source/dihedral_receipt_carry_interface.v1.json": "4de003f0b6a4844c6ed84a3dc4ff8cddc26aaa38fbc9fd0c36be87b90b0aade6",
+    "rookinc/3_registered_measure_correspondence@1bf0fa9dcf992e4d2bfda656d4c21717d48fb4ef/source/program02_algebraic_epr_interface.v1.json": "5d5ae8b52b940513283fd125207696d72b9eb41cba5cc2acdd9ddbb7bf9f49fe",
+    "rookinc/3_registered_measure_correspondence@1bf0fa9dcf992e4d2bfda656d4c21717d48fb4ef/source/program02_bell_local_factorization_obstruction.v1.json": "c4a3c2430f4545ac9060a0e0f17c75a84e25e711e510f8da54da740cecd1a856",
+    "rookinc/3_registered_measure_correspondence@1bf0fa9dcf992e4d2bfda656d4c21717d48fb4ef/source/program02_event_ready_herald_interface.v1.json": "92727f67b37d33de977a6ceacef926318b02df1aafc6719d928cc2f02c7a2c69",
+    "rookinc/3_registered_measure_correspondence@1bf0fa9dcf992e4d2bfda656d4c21717d48fb4ef/source/program02_face_instrument_boundary_interface.v1.json": "536d1174ded3ac89c90941628e3c626176295acaabde471638ba901176f6c299",
+    "rookinc/3_registered_measure_correspondence@1bf0fa9dcf992e4d2bfda656d4c21717d48fb4ef/source/project41_binary_history_action_interface.v1.json": "f7b08974d267f5ad16ea4b127c7560d25ea97adc925530bf2a0e33e9252823d6",
+    "rookinc/3_registered_measure_correspondence@1bf0fa9dcf992e4d2bfda656d4c21717d48fb4ef/source/project41_path_history_recurrence_interface.v1.json": "9a18595669fd41aaaadf4f09beef72d739f0b0902f7647c94f01522a934c72f1",
+    "rookinc/3_registered_measure_correspondence@1bf0fa9dcf992e4d2bfda656d4c21717d48fb4ef/source/project41_row_context_selector_obstruction_interface.v1.json": "15a161eaee5987cec4abefb1f9485b01849706341346fede15a2bdd51ec34966",
+    "rookinc/3_registered_measure_correspondence@1bf0fa9dcf992e4d2bfda656d4c21717d48fb4ef/source/registered_history_native_interface.v1.json": "979c5a52706801f9f14893e4ec0bfbaf84f0f03f8a6a678aa5fe6ae8cc257269",
+    "rookinc/5_structure_registry@35ff8090124cc9327fe37c5746b6a103ccdb4987/registry/provenance/inputs/draft6/data/generated/history_reconstruction_report.json": "d00a8edb50aae55b16953dee2f19ddaa95765a1e23ef3c435f7dd60101671d0a",
+    "rookinc/5_structure_registry@35ff8090124cc9327fe37c5746b6a103ccdb4987/registry/provenance/inputs/native_epr_history_control.md": "912cea10c0944fca2611533cf1fe834ac09474209652c25296b7a37e04a116c2",
+    "rookinc/5_structure_registry@35ff8090124cc9327fe37c5746b6a103ccdb4987/registry/provenance/inputs/thalean_registered_history_clifford_measure_audit.json": "fa23fa1970727c850744923c123ed468bd912ffed4e88b304c079e13e92675b1",
+    "rookinc/5_structure_registry@35ff8090124cc9327fe37c5746b6a103ccdb4987/registry/provenance/inputs/thalean_registered_history_conference_operator_audit.json": "44794eabcff785ee48ea1def5661a00af1b5e34c2a94feccd21837d05949fa96"
+  },
+  "sweep2_snapshot_files": {
+    "signed_crown/rotation_orientation.json": "fca20a11f11c0559d1b4502980ca05dccf8944eb8591324e755bb0767aec73d6",
+    "signed_crown/lifts_and_Gram.json": "803b8c474bbbc0058a7331e5d6383dea83e3feea0f7545a507795843307be194",
+    "signed_crown/complement_and_cells.json": "53df44f1ac967d35f271b7ea9139e6784e695a6680d4250a374649e033b9bad6",
+    "native/replayed_actions.json": "20007a204a8e9d705f4a3814ae4f7e1ff84b5f8891fe228a69cc157244da8a93",
+    "modules/paired24_unamended_grading.json": "c2801d4ea5e0a8599fee77628edfdaefb4c866e532f4064cc17e38289e3816be",
+    "modules/paired24_mode_coupled_grading.json": "b5189eaa22b5c49b0f1d8f3e009c28e0e62293e1a2f941b4f8382906855a38bd",
+    "modules/native_paired_modes.json": "033f09ec2825b250c06b270cdea5c60abc58c65fb4bf915b2610d5018b01a122",
+    "modules/REL047_single_mode_1.json": "90f2e80fc97b6ea3403fde57ac28f7070eada8ee3f0be5ea870a6b10db34e82f",
+    "modules/REL047_single_mode_0.json": "363e2fd4b61db3fb32a1291ed4e4cea7754b9cbd7e72931dac3764c1bd48c084",
+    "compatibility/two_history_copies.json": "79477d38e5c1ec994900bb9720df5355bc45ead9861996dea40f76fa2d59f475",
+    "compatibility/current_descent.json": "f72f58ba9e28f004e918740266248f56bf8ae2233b07d2f263460350c1d47bf3"
+  },
+  "project_input": {
+    "archive": "data/analyzer_witnesses.json.gz",
+    "sha256": "019a0a3adecc9299e2d3985c0ed7609c35e0737665e46a984574f06d548a4ac5",
+    "origin": "Deterministic reduction retaining exact witness arrays and source-file hashes. The original receipt archive is identified separately."
+  },
+  "python_analyses": {
+    "September snapshot outputs": {
+      "RESULTS.json": "16570136e1346155b46754561b9785c8c2fa4f39ad04a965c4460959fb570d99",
+      "OPERATOR_GATE.json": "c8139707637ce5c93109bbc8290a22064fcd6cfed0d68a8b0a785baaac8e7fe1",
+      "NATIVE_TENSOR_GATE.json": "5ba983f24f98ba24f8b007b80d10d235b09ff76394ddcf7ca0c523f3cf845a15"
+    },
+    "original_sweep2_witness_verifier": [
+      "RESULT_WITNESSES_VERIFIED=true",
+      "VERIFIER_CHECK_COUNT=105",
+      "CP_STATUS_SOURCE=Saved solver receipts; solver not rerun by this verifier."
+    ],
+    "normalized_output_sha256": "0b90cf70a4aee3e697701e16bf24e1e040cf34fab489fdc1baea03abf99d9f32"
+  },
+  "missing_file": "rookinc/3_registered_measure_correspondence@1bf0fa9dcf992e4d2bfda656d4c21717d48fb4ef/artifacts/json/registered_measure_nonamplification_boundary_021.v1.json"
+}

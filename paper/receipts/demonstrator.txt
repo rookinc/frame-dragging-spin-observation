@@ -1,0 +1,24 @@
+PASS finite encoders and transcript laws
+PASS routed receivers, fixed write delays, drift and clock
+PASS all native G60 endpoint and character fibers
+PASS 1,800 native spatial positions
+PASS {'g': 0, 'alpha': 1, 'sigma': -1, 'nonzero': True} 1/61440 {'cache_to_npz_vertices_and_full_signed_actions': 480, 'cache_to_npz_to_orbit19_selected': [[0, 0, 0], [3, 3, 3], [325, 325, 325], [2, 2, 2], [326, 326, 326]]}
+PASS independent rational column-projection and 480-row signed orbit sum; all 360 factor and response coordinates agree; norm squared = 3/81920
+PASS exact readouts, Q8, 4096 two-path checks; 1801 floating-point screen rows; no samples
+PASS Kerr delay collision (rounded SI example)
+PASS independent counterchecks including actual conference matrix
+PASS all 255 nonempty binary observation/encoder/target relation tables; optimal Bayes decision by exhaustive decoder enumeration on 225 ordered pairs of normalized 3-point laws (quarter-grid); exact-byte manuscript observation receipt match.
+PASS check_cover.py
+PASS check_phase_fibres.py
+PASS orbit19 source reconstruction
+PASS phase verifier (72 exact checks)
+PASS mixed verifier (87 exact checks)
+PASS audit.py
+PASS replay_nrr043.py
+PASS witness
+PASS g9000
+PASS calibration
+PASS ref
+PASS all
+PASS finite analyzer and actor intertwiners
+No random draws. The frequency laws are exact predictions. The screen curve and SI example are illustrative.
