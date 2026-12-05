@@ -3,6 +3,8 @@
 **Transport, Registered History, and Observable Correlations in the Thalion**  
 Scott Allen Cave · Center of Recursive Inquiry · December 5, 2026
 
+Reserved Zenodo DOI: [10.5281/zenodo.24868800](https://doi.org/10.5281/zenodo.24868800).
+
 GitHub reading edition. The [typesetting sources](../paper/main.tex) and [Overleaf archive](../dist/frame-dragging-spin-observation-overleaf.zip) are authoritative for equation layout and numbering. Copyright © 2026 Rook Services Inc. All rights reserved.
 
 # Abstract

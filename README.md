@@ -1,5 +1,7 @@
 # Frame Dragging, Spin, and the Conditions of Observation
 
+Reserved Zenodo DOI: [10.5281/zenodo.24868800](https://doi.org/10.5281/zenodo.24868800).
+
 **Transport, Registered History, and Observable Correlations in the Thalion**  
 Scott Allen Cave · Center of Recursive Inquiry (CoRI) · December 5, 2026
 
@@ -20,4 +22,4 @@ bash proofs/verify-portable.sh
 
 The portable Lean checks run on Lean 4.16.0. The full upstream proof receipts are in [artifacts/json](artifacts/json). Commands in the paper README for the original repository-wide test suite refer to the upstream Thalion checkout. This public repository contains the paper-specific project and its replay inputs.
 
-The archive is unchanged from Thalion revision `ce2347919d21931c3fa74c9d5588cec1a5b3efb1`. Its [SHA-256 checksum](dist/frame-dragging-spin-observation-overleaf.zip.sha256) can be verified from the dist directory.
+The original research package came from Thalion revision `ce2347919d21931c3fa74c9d5588cec1a5b3efb1`. Its [SHA-256 checksum](dist/frame-dragging-spin-observation-overleaf.zip.sha256) can be verified from the dist directory.

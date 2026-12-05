@@ -1,5 +1,7 @@
 # Frame Dragging, Spin, and the Conditions of Observation
 
+Reserved Zenodo DOI: [10.5281/zenodo.24868800](https://doi.org/10.5281/zenodo.24868800).
+
 Upload **frame-dragging-spin-observation-overleaf.zip** as a new Overleaf project. Its main file is **main.tex** at the archive root. Use pdfLaTeX and BibTeX. The numerical tools and Lean are used only for reproducing research results. They are not required for typesetting.
 
 The [handoff](HANDOFF.md) states the strongest result, the obstruction and the next proposed test. Use the [claim ledger](CLAIM-LEDGER.md), [source inventory](SOURCE-INVENTORY.md) and [adversarial review](audit/adversarial-review.md) to audit individual claims. The manuscript follows the December 5 CoRI quantitative paper's author block, imprint, territory, working-paper status and numeric bibliography. The historical specification is preserved at its cited revision.
